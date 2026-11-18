@@ -1,29 +1,36 @@
 # Requirements: Potato-Growing Service as Action Project
 
 **Project title (from the Action Proposal):** Educating children about food security and sustainable farming through a semester-long potato-growing project.
-**Type:** IB MYP Service as Action (SA), planned by students and supervised by a teacher.
-**Location / setup:** **indoors**, in a classroom of about 15 m² at a school in Poland (Europe/Warsaw). 6 pots on one table or wheeled trolley, under an LED grow light.
-**Period:** December 2026 to June 2027 (7 months).
-**Version:** 1.1, 18 Nov 2026 (revised after the teacher's decisions; see the Change Log).
-**Related documents:** `action-architecture.md` (how the project is organised), `goals.md` (aims, SMART objectives, IB mapping), `workshop-plan.md` (detailed session plans, written separately), `research-guide.md` (research topics and sources, written separately).
+**Type:** IB MYP Service as Action (SA). The project is student-planned and teacher-supervised.
+**Workshops:** **two 2-hour workshops** per class: **W1 "Theory and planting day"** (Mar) and **W2 "Harvest and results"** (Jun). That is 4 sessions in total.
+**Location / setup:** **indoors**, in a classroom of about 15 m² at a school in Poland (Europe/Warsaw). There are **7 pots in one row along a wall** (about 2.1 m × 35 cm), under two LED grow light bars.
+**Community:** **two MYP 1–2 classes** (Class A and Class B), split into **6 groups**. Each group owns one pot.
+**Period:** December 2026 – June 2027 (7 months).
+**Version:** 1.2, 18 Nov 2026. This version was revised after the teacher's second set of decisions (see the Change Log).
+**Related documents:** `action-architecture.md` (how the project is organised), `goals.md` (aims, SMART objectives, IB mapping), `workshop-plan.md` (session plans), `research-guide.md` (research topics and sources).
 
-> **How to read this document.** Every requirement has an ID (for example `REQ-F-09`) and an **acceptance criterion**, which is the check that proves it was met. "Must" = required for success. "Should" = strongly wanted. "Could" = stretch or optional. IDs marked *(retired)* are kept so the numbering stays stable.
+> **How to read this document.** Every requirement has an ID (e.g. `REQ-F-09`) and an **acceptance criterion**, which is the check that proves it was met. "Must" = required for success. "Should" = strongly wanted. "Could" = stretch or optional. IDs marked *(removed)* are kept so that numbering stays stable. IDs marked *(revised)* changed in meaning in this version.
 
-### Change Log v1.0 → v1.1
+### Change Log v1.1 → v1.2
 | Change | Affected IDs |
 |---|---|
-| Moved from outdoor grow bags (10–12) to **6 indoor 10 L pots** on one table (3 robot, 3 children) | REQ-F-09, F-10, F-14, F-20, CON-05, A-04, A-09 |
-| **Frost protection** replaced by **indoor environment** (LED grow light, temperature). Frost rule BR-02 becomes a temperature rule. | REQ-F-13, BR-02, RSK-03 |
-| Robot redesigned: **servo arm sweeping 180°** over 3 pots in an arc. Waters the soil, never the leaves. Covers weekends and holidays. | REQ-F-15…18 |
-| Robot deadline moved from 31 Mar to **26 Feb 2027**. Planting moved to **1–12 Mar 2027**. Harvest moved to **1–11 Jun 2027** (buffer to 18 Jun). | REQ-F-14, F-16, F-09, BR-03 |
-| A **stage-based watering schedule** is now shared by children and robot | REQ-F-11, F-17, BR-09 (new) |
-| New: **monthly care-team rotation** with one-page **handover sheets** | REQ-F-32 (new), BR-11 (new) |
-| New: **every child chits a tuber**. The best 6 go into the class pots and the rest go home. | REQ-F-07, F-33 (new) |
-| New: **plant-health care** (aphids, fungus gnats, overwatering) and **peek windows** | REQ-F-31 (new), BR-12 (new) |
-| New: **classroom space and housekeeping** NFR. Electrical rule updated for the mains-powered grow light. | REQ-NF-13 (new), REQ-NF-03 |
-| Budget recalculated (fewer pots, plus light, timer and servo) | §8, CON-04, A-05 |
-| Rain, frost and covered-spot assumptions removed. Holiday watering is now decided by a rule. | old OQ-01 and OQ-06 resolved, RSK-06 repurposed |
-| Workshop detail moved to `workshop-plan.md`. Research detail moved to `research-guide.md`. | §1, action-architecture §4 |
+| Setup changed from 6 pots on a 100 × 70 cm table to **7 pots in one row along a wall**: A1 A2 A3 **R** B1 B2 B3, spacing about 30 cm, on a low bench/shelf or on a mat on the floor | REQ-F-09, F-13, NF-04, NF-13, CON-05, A-04; A-12 removed; OQ-07 closed |
+| Community grew from 1 cohort in monthly care teams to **2 classes × 3 groups** (5–8 children each). **Each group owns one pot all season.** | ACT-03, REQ-F-11, F-32 *(revised)*, BR-11 *(revised)*, DEP-11 *(revised)*, A-02 |
+| **Monthly team rotation and handover sheets removed.** They are replaced by **pairs taking turns** inside each group, a **pot logbook**, and a **weekly IB leader check**. | REQ-F-32 *(revised)*, BR-11 *(revised)*, NF-11, glossary |
+| Robot simplified to a **fixed design** (no servo arm, no 180° sweep) that waters **one pot, R**. The old static fallback is now the main design. The fallback is now algorithm-manual only. | REQ-F-15 *(revised)*, F-16 *(revised)*, F-18, BR-03 *(revised)*; RSK-18 removed |
+| The comparison is now **R vs the 6 children's pots** (mean and range), plus **class vs class and group vs group** as a friendly competition. **n = 1 robot is a demonstration.** | REQ-F-20…23 *(revised)*, F-35 *(new)* |
+| Chitting: **the IB group chits 21 labelled tubers in early February** (3 per group + 3 for R). **At W1, each group picks its best one** using BR-13. The robot's tuber is picked by the same rule. **All 7 chosen tubers are 40–60 g and matched by mass.** Take-home is now optional. | REQ-F-07 *(revised)*, F-10, F-33 *(revised, now Could)*, BR-13 *(revised)* |
+| **Workshops cut from 6 × 40 min to TWO 2-hour workshops**: **W1 "Theory and planting day"** (1–12 Mar 2027) and **W2 "Harvest and results"** (1–11 Jun 2027, buffer to 18 Jun). **W3–W6 are removed.** Each runs once per class, giving **4 two-hour sessions** (2 if a joint A+B session is possible in a large room). The **baseline quiz and survey move to the start of W1**. **The IB group does the chitting before W1.** Dec–Feb is IB-group-only time. Between W1 and W2 there are pair care visits, earthing up supervised by an IB leader, and Monday heights on a wall progress chart. *(An interim 3-session version was replaced in the same revision.)* | REQ-F-01…08, F-12, F-14, F-19, F-21, F-23, F-24, F-29, F-33, F-35, NF-01, NF-04…06, BR-07, BR-13, BR-16 *(created and removed within v1.2)*, DEP-02, DEP-07, DEP-11, RSK-10, RSK-21, RSK-24 *(new)* |
+| Light: **two LED bars of about 100–120 cm each on one timer**, 12–14 h/day (unchanged from the coordinator's edit). A light check is done at every pot. | REQ-F-13 |
+| Soil changed to 70 L (2 × 50 L compost + perlite + slow-release fertiliser). Expected harvest is about 2–3.5 kg in total. | REQ-F-09, F-14 |
+| **New budget (cap 450 PLN) and a funding plan** | §8, REQ-NF-07, CON-04, A-05, REQ-F-36…40 *(new)*, REQ-NF-14 *(new)*, BR-14, BR-15 *(new)*, DEP-04, DEP-13…15 *(new)*, RSK-20, RSK-23 *(new)* |
+| Risks and open questions updated | RSK-05, 06, 17, 19 *(revised)*; RSK-21, 22 *(new)*; OQ-12…16 *(new)* |
+| *Kept from the coordinator's v1.1 edits:* light 12–14 h/day (Plantenga et al., 2016; research-guide.md Topic 2); variety 'Vineta' or 'Impresja'; robot demo + predictions (now at W1) | REQ-F-10, F-13, F-19 |
+
+<details><summary>Earlier history (v1.0 → v1.1)</summary>
+
+v1.1 moved the project from outdoor grow bags to an indoor 6-pot table. It introduced a servo-arm robot, the 26 Feb robot gate, planting on 1–12 Mar and harvest on 1–11 Jun, the stage watering schedule (BR-09), monthly care teams, take-home tubers, plant-health care (F-31), the housekeeping NFR (NF-13), and the frost rule being replaced by a temperature rule (BR-02).
+</details>
 
 ---
 
@@ -31,9 +38,9 @@
 
 MYP 1–2 students (ages 11–13) mostly see food as something that comes from a shop. Few have planted, cared for and harvested a crop. They also don't know how a staple crop like the potato connects to **food security**, meaning whether people can reliably get enough food. The students' Action Proposal states the need as *"practical knowledge regarding the growth of potatoes, how to grow your own food"*, because *"in the near future growing our own food could be useful."*
 
-The project's answer is a series of workshops from December to June. In them, the children grow potatoes **indoors in clear-sided pots**, so they can actually see the tubers form. They **compare their own care with a watering robot** built by the student group. That comparison is the *Scientific and Technical Innovation* element. Children care for the plants in rotating monthly teams. Every child also chits their own seed potato, and those not chosen for the class pots go home to be planted with family.
+The project's response is a series of workshops from December to June for **two MYP 1–2 classes**. **Each group of 5–8 children owns one potato pot** for the whole season. They chit, choose, plant, water, earth up and harvest it themselves. The IB student group builds a **simple watering robot** that cares for a seventh pot in the middle of the row. Children compare their care with the robot's, and the groups and classes compete in a friendly way. This is the *Scientific and Technical Innovation* element. As the AP asks, the group also **finds a way to get the materials**, through a funding plan with the parents' council, donations and a school sale.
 
-**Why it matters:** the potato is one of the world's most important food crops and a traditional staple in Poland. The students check the exact facts and sources in `research-guide.md` (A-10). Growing it teaches food security, sustainability and the scientific method in a concrete way that children can see and touch.
+**Why it matters:** the potato is one of the world's most important food crops and a traditional staple in Poland. The students check the exact facts and sources in `research-guide.md` (A-10). Growing it teaches food security, sustainability and the scientific method in a way children can see and touch.
 
 ---
 
@@ -41,53 +48,59 @@ The project's answer is a series of workshops from December to June. In them, th
 
 | ID | Actor | Role / goals | Interest |
 |----|-------|--------------|----------|
-| ACT-01 | **Student group** (project owners; assumed 4 students, A-01) | Plan and run the workshops, build the robot, coordinate care teams, collect data, keep the process journal, present | Meet the SA learning outcomes and deliver real benefit |
-| ACT-02 | **Supervising teacher** (SA supervisor) | Approve plans, budget and safety. Be present at sessions. Sign off consent and publication. | Safety, quality, IB compliance |
-| ACT-03 | **MYP 1–2 students** (beneficiaries; 20–25 children in **care teams of 4–5**) | Take part in workshops. Chit their own tuber. Care for group C pots in their team's month. Log and hand over. Do the quizzes. Give feedback. | Learn how to grow food, have fun, see results |
-| ACT-04 | **MYP 1–2 teachers** | Give lesson time. Supervise the care team's 5–10 min visits. Give feedback on sessions. | Lesson time used well, children safe and engaged |
-| ACT-05 | **Specialist** (optional) | Recorded interview. Optionally review the growing plan. | Share expertise |
-| ACT-06 | **Parents / guardians** | Give or refuse photo and publication consent. Plant the take-home tuber with their child (optional). Receive the safety note. | Child safety, privacy, family involvement |
-| ACT-07 | **School leadership / MYP coordinator / caretaker** | Approve budget, classroom space and use of the mains socket. Approve online publication. | Reputation, safety, curriculum fit |
+| ACT-01 | **Student group** (project owners; 4 students assumed, A-01) | Plan and run 4 two-hour sessions (2 workshops × 2 classes), chit the tubers, raise funds, build the robot, check group logbooks weekly, collect data, keep the process journal, present | Meet the SA learning outcomes and deliver real benefit |
+| ACT-02 | **Supervising teacher** (SA supervisor) | Approve plans, budget, funding requests and safety. Be present at sessions. Sign off consent and publication. Handle money with the parents' council. | Safety, quality, IB compliance |
+| ACT-03 *(revised)* | **MYP 1–2 students**: **Class A and Class B**, each split into **3 groups of 5–8** (6 groups, about 30–48 children) | Take part in 2 two-hour workshops. Each group picks its best tuber from the 3 the IB group chitted for it, then plants and cares for **its own pot** (A1–A3, B1–B3). Pairs take turns on care visits and write in the pot logbook. Do the quizzes and give feedback. | Learn to grow food, have fun, see results, win the friendly competition |
+| ACT-04 | **MYP 1–2 teachers** (Class A and Class B) | Give lesson time (2 two-hour slots per class). Supervise care visits. Give feedback. | Lesson time used well, children safe |
+| ACT-05 | **Specialist** (optional) | Recorded interview | Share expertise |
+| ACT-06 | **Parents / guardians** | Photo and publication consent. Optional: plant a spare tuber at home, donate to the crowdfunding, buy at the school sale. | Safety, privacy, involvement |
+| ACT-07 | **Headteacher / MYP coordinator / caretaker / IT department** | Approve the space, wall and sockets, online publication and **written permission for any school sale**. The IT department **lends the micro:bit**. | Reputation, safety, legality |
 | ACT-08 | **Next year's SA group** | Receive the handover pack | Continuity |
+| ACT-09 *(new)* | **Parents' council (Rada Rodziców)** | Decides on a funding request. May hold the funds or the crowdfunding money. | Supports school projects |
+| ACT-10 *(new)* | **Donors and sponsors**: local garden centre or seed supplier, crowdfunding donors, programme funders (e.g. Fundacja ORLEN) | Give money or materials in exchange for thanks on the poster | Community goodwill, visibility |
 
 ---
 
 ## 3. Scope
 
 ### 3.1 In Scope
-1. Six workshops (30–40 min each) for MYP 1–2 students, December 2026 to June 2027. Session detail is in `workshop-plan.md`.
-2. An **indoor growing system**: 6 clear 10 L pots wrapped in removable black paper, 1 certified seed tuber each, on one table of about 100 × 70 cm (or a wheeled trolley), with drip trays, a plastic mat and one LED grow light bar on a timer.
-3. A sprouting experiment (January). **Every child chits a seed tuber** (February) and keeps a weekly sprout log. The best 6 tubers are planted in class. **The others go home** with a parent planting and safety guide.
-4. A low-voltage **watering robot** with a servo-driven arm sweeping 180° over the 3 robot pots (group R).
-5. **Monthly rotating care teams** of 4–5 children for the 3 children's pots (group C), with a one-page **handover sheet** between teams. If there are 24 or more children, a separate data team (Team 6) works all season.
-6. A **comparison experiment**: children's care vs robot care, measuring plant height, soil moisture, water used, tubers seen through the peek windows, and harvest mass.
-7. Assessment tools: an 8-question pre/post quiz, a pre/post survey and session feedback.
-8. A **specialist interview** (stretch goal), published only with consent and approval.
-9. A harvest event (June), the student group's final SA presentation, a process journal, reflections, and a handover pack for next year.
+1. **Two 2-hour workshops** per class: **W1 "Theory and planting day"** (1–12 Mar 2027: about 50 min theory, a break, then about 60 min of planting in 3 rotating stations) and **W2 "Harvest and results"** (1–11 Jun 2027: rotating stations, results, presentations). Each runs once for Class A and once for Class B (or jointly in a large room), giving **4 sessions**. Detail is in `workshop-plan.md`. **December–February is IB-group-only time** (research, funding, chitting, robot).
+2. An **indoor growing system**: **7 identical 10 L pots** in one row along a classroom wall (A1 A2 A3 R B1 B2 B3; about 2.1 m × 35 cm including trays). The pots stand on a low bench/shelf or on a mat on the floor, with drip trays, and have two LED grow light bars on one timer.
+3. **Chitting by the IB group** in early February: 21 labelled tubers (3 per group, A1–A3 / B1–B3, + 3 for R), with a weekly sprout log in each pot logbook. These are shown at W1 ("inside a potato"). **At W1, each group picks its best tuber** (BR-13). Spare chitted tubers may go home (optional).
+4. A **fixed, low-voltage watering robot** (borrowed micro:bit, moisture sensor, 5 V pump, switch module, fixed tubing, 5 L bottle reservoir) that waters **pot R**, including weekends and holidays.
+5. **Group care**: each group owns its pot all season. **Pairs take turns** on 2–3 care visits per week and record everything in the **pot logbook**. An IB student leader does a **weekly check**.
+6. A **comparison and friendly competition**: R vs the 6 children's pots (mean and range), Class A vs Class B, and group vs group. Measures are height, water given, harvest mass, tuber count and water productivity.
+7. A **funding plan and budget** (cap 450 PLN), including permission, donation thanks and transparent records.
+8. Assessment (8-question pre/post quiz, survey, feedback), an optional specialist interview, the harvest event, the final SA presentation, a process journal, reflections and a handover pack.
 
 ### 3.2 Out of Scope
-- Outdoor growing at school (beds, grow bags, polytunnel). Weather, rain and frost management at school.
-- Cooking or eating the harvest at school. Taking it home is allowed only if the school approves (OQ-04).
-- More than 6 class pots, or crops other than potatoes (a possible extension for next year).
-- Robot internet or Wi-Fi connection. Any robot part running on mains voltage.
-- Planting the take-home tubers *at* school, and checking or supervising home growing. Families report back only if they want to.
-- Statistically conclusive claims. With 3 pots per group this is a **teaching experiment**.
+- Outdoor growing at school. Weather or frost management at school.
+- Cooking or eating the harvest at school. Taking the harvest home only with school approval (OQ-04).
+- A servo arm or any moving robot parts (removed in v1.2). A robot that waters more than pot R. Wi-Fi or internet. Robot parts on mains voltage.
+- Monthly care-team rotation and team-to-team handover sheets (removed in v1.2).
+- Any workshop other than W1 (Mar) and W2 (Jun). The former W3–W6 are removed in v1.2. Earthing up and mid-season measuring happen during care visits.
+- Children chitting tubers in class (the IB group chits them before W1).
+- Statistical claims about robot vs children. **n = 1 robot pot is a demonstration**, not proof.
+- Supervising or checking home growing of spare tubers.
+- **Public collections** (street, door-to-door, or outside school grounds). Children handling money. Children owning the crowdfunding account (BR-15).
 - Care during the summer holidays. Everything ends by 25 June 2027.
 
 ### 3.3 Glossary (unified terms)
 | Term | Meaning |
 |---|---|
-| **Group R** | The 3 pots watered only by the robot (R1–R3) |
-| **Group C** | The 3 pots watered only by the children's care teams (C1–C3) |
-| **Care team** | 4–5 MYP 1–2 children responsible for group C during one calendar month (Team 1 = Feb … Team 5 = Jun) |
-| **Data team** | Team 6, only if the cohort has 24 or more children. Records the weekly comparison data for all 6 pots. |
-| **Handover sheet** | One-page sheet passed from one care team to the next (watering log summary, heights, problems, tips) |
-| **Handover pack** | The end-of-project folder passed to *next year's* SA group (REQ-F-30). Not the same as a handover sheet. |
-| **Stage volume** | The amount of water per pot per watering for the current growth stage (BR-09 table) |
-| **Dry test** | Children: finger 2–3 cm into the soil feels dry. Robot: sensor reading below the calibrated threshold. Same rule, different "sensor". |
-| **Peek window** | The clear pot wall, shown by briefly removing the black paper wrap |
-| **W1–W6** | The six workshops |
-| **G0–G4** | Project gates (milestones), see `action-architecture.md` §5 |
+| **Class A / Class B** | The two participating MYP 1–2 classes, taught separately |
+| **Group** | 5–8 children from one class who **own one pot** all season (Groups A1–A3, B1–B3) |
+| **Pair** | 2 children (or 3 if the group size is odd) from one group who do one care visit together. Pairs take turns. |
+| **Children's pots** | A1, A2, A3, B1, B2, B3, each cared for only by its own group |
+| **Pot R** | The single pot watered only by the robot, placed in the middle of the row |
+| **Pot logbook** | One booklet per pot, kept next to it: sprout log, every care visit (date, pair, dry yes/no, ml, notes), heights, earthing up, problems. **It is the handover tool between pairs.** |
+| **IB leader check** | A weekly check of all 7 logbooks and pots by an IB student (growing & care lead), signed in each logbook |
+| **Stage volume** | Water per pot per watering for the current growth stage (BR-09) |
+| **Dry test** | For children: a finger 2–3 cm into the soil feels dry. For the robot: the sensor reading is below the calibrated threshold. |
+| **Peek window** | The clear pot wall, uncovered by briefly removing the black paper (only if clear pots are used, see REQ-F-09) |
+| **W1, W2 / W1-A, W1-B** | The two 2-hour workshops. **W1** = theory and planting day (Mar). **W2** = harvest and results (Jun). The suffix shows the class run. W3–W6 are removed. |
+| **G0, GF, G1–G4** | Project gates. GF is the funding gate (see `action-architecture.md` §5). |
+| **Handover pack** | The end-of-project folder for *next year's* SA group (REQ-F-30) |
 
 ---
 
@@ -97,65 +110,76 @@ The project's answer is a series of workshops from December to June. In them, th
 
 | ID | Priority | Requirement | Acceptance criterion |
 |----|----------|-------------|----------------------|
-| REQ-F-01 | Must | The student group delivers **6 workshops** of **30–40 minutes** each to the same MYP 1–2 cohort: W1 Dec, W2 Jan, W3 Feb (chitting), W4 early Mar (planting), W5 May (care, earthing up, measuring, peek), W6 Jun (harvest). Topics and timings are in `workshop-plan.md`. | Attendance register for 6 dated sessions. Each lasted 30–40 min (start and end recorded). |
-| REQ-F-02 | Must | Each workshop has a written lesson plan (objective, timings, materials, safety notes, roles), approved by the supervising teacher **at least 5 school days** before the session. | 6 lesson plans with approval dates at least 5 school days before each session |
-| REQ-F-03 | Must | Each workshop is **interactive**: at least 1 hands-on or game activity, and active time of at least 50% of the session. | The lesson plan's timed blocks show at least 50% active time. The teacher's session check confirms it. |
-| REQ-F-04 | Must | A **knowledge quiz** of exactly **8 questions** (1 point each, max 8) is given at the start of W1 (pre) and in W6 (post), with identical questions. Children use personal codes, not names. | Pre and post data exist. A matched-pairs table is produced (REQ-NF-11). |
-| REQ-F-05 | Should | A **pre-survey** (W1) and **post-survey** (W6), each with at most 5 questions on a 1–5 smiley scale, on interest in and confidence about growing food | Both collected. Mean per question reported. |
-| REQ-F-06 | Must | **Sprouting experiment** (W2, January) with at least 2 conditions (for example light vs dark). Children predict, then observe for at least 3 weeks. | Set up in W2. At least 3 dated observations per condition. Discussed in W3. |
-| REQ-F-07 | Must | **Chitting** (W3, starting 1–12 Feb 2027): **every child present gets 1 labelled certified seed tuber** and chits it in an egg box in a light, cool place (about 10–15 °C) for **4–6 weeks**. Care Team 1 keeps the **weekly sprout log** for all tubers (number of sprouts, longest sprout in mm). There are **at least 4 weekly entries** before planting. | At least 90% of children present at W3 have a labelled tuber. Sprout log has 4 or more weekly entries. |
-| REQ-F-08 | Must | **Two-way learning**: every workshop ends with a 2–3 min feedback activity. There are **at least 2 documented changes** to later sessions or care routines that came from children's feedback, questions or handover sheets. | Feedback collected in 6 of 6 sessions. The change log shows 2 or more changes, each with its trigger. |
+| REQ-F-01 *(revised v1.2)* | Must | The IB group delivers **exactly 2 workshops of 120 min each** (including a break). **W1 "Theory and planting day", 1–12 Mar 2027**: Part 1 is about 50 min of theory, then a break, then Part 2 is about 60 min of planting in **3 rotating stations**. **W2 "Harvest and results", 1–11 Jun 2027** (buffer to 18 Jun), uses **3 rotating stations** plus a whole-class results part. Each workshop runs **once per class**, giving **4 two-hour sessions**. A joint A+B run is allowed only in a large room (OQ-17). At the pot row, groups come **in turns** (REQ-NF-04). *(W3–W6 are removed.)* Detail is in `workshop-plan.md`. | Attendance registers for 4 dated sessions (or 2 if joint). Each lasted 110–130 min. |
+| REQ-F-02 *(revised)* | Must | **One lesson plan per workshop** (2 plans), used for both classes. Each plan is approved by the supervising teacher **≥ 5 school days before its first run**. | 2 approved plans with dates |
+| REQ-F-03 *(revised)* | Must | Each workshop is **interactive**, with **3 rotating stations** (W1 Part 2, W2), each with ≥ 1 hands-on activity. W1 Part 1 theory includes ≥ 3 interactive elements (for example showing chitted potatoes, a question game, written predictions). **Active time ≥ 60%** of each session. | Timed plan blocks. Teacher's check. |
+| REQ-F-04 *(revised)* | Must | **8-question quiz** (max 8). **Pre** at the **start of W1, before any teaching**. **Post** in **W2**. Identical items, personal codes. | Matched-pairs table per class and pooled (REQ-NF-11) |
+| REQ-F-05 *(revised)* | Should | Pre-survey (start of W1) and post-survey (W2), ≤ 5 questions each, 1–5 smiley scale | Both collected. Means per question per class. |
+| REQ-F-06 *(revised: was sprouting experiment)* | Should | **Chitting demonstration** in W1 Part 1 ("inside a potato": tuber, eyes, chitting). The IB group shows tubers it chitted in **light vs dark** (≥ 2 tubers per condition, chitted from early February), plus 1 un-chitted tuber, so the children can see the difference. | Demo tubers and photos of both conditions in the W1 plan |
+| REQ-F-07 *(revised: chitting owner = IB group)* | Must | **Chitting by the IB group, starting 1–5 Feb 2027**: **21 certified seed tubers** (40–60 g), 3 per group, **labelled A1–A3 / B1–B3**, plus 3 labelled R. They sit in egg boxes in a light, cool place (about 10–15 °C) for 4–6 weeks until W1. The IB group writes a **weekly sprout log** (number of sprouts, longest sprout in mm) in each pot logbook, with **≥ 4 weekly entries** before W1. *(Children no longer chit in class.)* | 21 labelled tubers. ≥ 4 sprout-log entries in 7 of 7 logbooks by W1. |
+| REQ-F-08 *(revised)* | Must | **Two-way learning**: every workshop session ends with 5 min of feedback, and children's logbook notes count as feedback too. **≥ 2 documented changes** come from children's feedback, questions or logbook notes. | Feedback in 4 of 4 sessions. Change log ≥ 2. |
 
 ### 4.2 Indoor Growing System
 
 | ID | Priority | Requirement | Acceptance criterion |
 |----|----------|-------------|----------------------|
-| REQ-F-09 | Must | **Exactly 6 pots** of **10 L** (about 25 cm diameter × 25 cm tall) made of **clear plastic with drainage holes**, each wrapped in removable black paper. Each pot stands in its own drip tray, on a plastic mat on one table of about 100 × 70 cm (or a wheeled trolley). The **soil mix** is about 70% universal potting compost, about 20% perlite or coarse sand, and about 10% organic compost or slow-release fertiliser. All pots use the same mix from one batch. Each pot is first filled to about 12–15 cm, then **1 chitted tuber** is planted about 10 cm deep, sprouts up. Children plant during **W4, 1–12 March 2027**. | Planting record: pot ID, group (R/C), tuber code, tuber mass (g), date, planting team. All 6 pots planted between 1 and 12 Mar 2027. |
-| REQ-F-10 | Must | Seed tubers are **certified seed potatoes** of **one** early or very early variety (**'Vineta' or 'Impresja'**, both in the COBORU variety list; one variety only, so variety is not an extra variable), bought **by 29 Jan 2027**. Quantity: 1 per child + at least 6 spares (about 30 tubers, about 1.5–2 kg). Supermarket potatoes are allowed **only** in the sprouting experiment. | Receipt or label showing the variety and certification, dated on or before 29 Jan 2027. Count ≥ cohort size + 6. |
-| REQ-F-11 | Must | Group C is watered **only** by the month's **care team**. The team makes **2–3 visits per school week** of **5–10 min** each. At each visit they do the dry test, and if it is dry they give the **stage volume** (BR-09) to the soil, never the leaves. They empty the drip trays 30 min later (a team member or MYP 1–2 teacher does this). Every visit is logged: date, pot, dry yes/no, ml given, initials or code. | The watering log covers at least 80% of the planned visits from planting until watering stops. Every entry has a date and ml (0 if not dry). |
-| REQ-F-12 | Must | **Earthing up** (adding compost mix around the stems so only the top leaves show) happens **2–3 times**, each time when the stems have grown about **15 cm** above the soil, until the pot is full to about 2 cm below the rim. The first earthing up is done by Team 3 in April. | Earthing-up log shows 2 or more entries per pot. No tuber visible at the soil surface at harvest without a logged action. |
-| REQ-F-13 | Must | **Indoor environment** (replaces frost protection). (a) **One LED grow light bar**, full-spectrum white, long enough to cover all 6 pots (bar about 90–120 cm, or as the light check in (d) allows). It hangs **40–60 cm above the plant tops** and is raised as the plants grow (plants reach about 80–100 cm including the pot). (b) A **plug-in timer** runs it **12–14 h/day** (not longer: in LED studies long days delayed tuber formation in some potato types; see research-guide.md, Topic 2). (c) The table is **at least 1 m from radiators** and kept at **15–20 °C**. Room temperature is read and logged on **every care visit** with a min/max thermometer. (d) **Light check** at planting and monthly: phone lux reading at each pot's soil level. The weakest pot reaches **at least 70% of the strongest**; if not, the light is adjusted. | Timer setting photo. Light height log (weekly). Temperature log. Monthly light check sheet with all pots within 70%. |
-| REQ-F-14 | Must | **Harvest** in **W6, 1–11 June 2027**, with a buffer to 18 June. Watering stops **10–14 days before** the harvest date (BR-09). For each pot, record the total tuber mass (g, scale with 5 g resolution or better), the number of tubers, and the number of green or damaged tubers. Green tubers are thrown away (REQ-NF-01). Expected yield is about **0.3–0.5 kg per pot**. | Harvest table complete for 6 of 6 pots, including any 0 g pot. Harvest date between 1 and 18 June 2027. |
-| REQ-F-31 | Must | **Plant-health care** on every care visit: check for aphids (undersides of leaves) at least **weekly**. Let the topsoil dry 2–3 cm between waterings to avoid fungus gnats. Water never left standing in trays for more than 30 min. Yellow sticky traps may be used. No chemical pesticides. Any problem is written on the handover sheet. | The care log has a weekly "pest check: yes/no + notes" entry. Any pest found has a logged action (wipe or rinse leaves, trap). |
-| REQ-F-32 | Must | **Care-team rotation**: children are split into **teams of 4–5** (Team 1–5; Team 6 = data team if the cohort has 24 or more children). Each team owns one month: **Feb Team 1** (chitting + sprout log), **Mar Team 2** (planting + first watering), **Apr Team 3** (watering + first earthing up), **May Team 4** (earthing up + height measuring), **Jun Team 5** (harvest, weighing, presenting). At the end of its month, each team fills a **one-page handover sheet** (water given, heights, problems, tips) and hands it to the next team in a 5 min handover meeting. Every child belongs to exactly one team. | Team list covering 100% of the cohort. **4 handover sheets** (Feb→Mar, Mar→Apr, Apr→May, May→Jun), each dated within 3 school days of the month change. |
-| REQ-F-33 | Should | **Take-home tubers**: at W4 the **best 6** chitted tubers are chosen for the class pots, using the published rule in BR-13. **All other children's tubers go home** in a labelled paper bag with a **one-page parent guide**. The guide says: keep chitting in a light, cool place; plant in a pot indoors or outside **after mid-April**; follow the solanine safety rules (REQ-NF-01); optionally send a photo or drawing of the harvest by 25 June 2027 (consent applies). Each child whose tuber was chosen may take a spare tuber home instead. | Take-home list: number of tubers sent home (≥ cohort − 6) and number of guides handed out. Count of families who report back. |
+| REQ-F-09 *(revised)* | Must | **Exactly 7 pots of 10 L** (about 25 cm diameter × 25 cm), **all of the same type**, with drainage holes. Each pot has a drip tray. They stand in **one row along a classroom wall, in the order A1 A2 A3 R B1 B2 B3**, with **about 30 cm between pot centres**. The row is about **2.1 m long × about 35 cm deep** including trays, on a **low bench/shelf or on a plastic mat on the floor**. *Preferred pot:* clear plastic wrapped in removable black paper (peek windows). *Allowed:* reused food-grade buckets, but only if **all 7 are the same type**. If the buckets are opaque, peek counts (REQ-F-21) and BR-12 are dropped. **Soil:** one batch from 2 × 50 L universal potting compost, plus perlite (about 20%) and slow-release fertiliser per the label. About 70 L is needed. Each pot is filled to about 12–15 cm, then **1 chitted tuber** is planted about 10 cm deep. Planting is in **W1 Part 2, 1–12 Mar 2027**. Each group plants its own pot, and **the IB group plants and calibrates R the same day**. | Planting record: pot ID, group, tuber code, mass (g), date. 7 pots planted 1–12 Mar 2027 in the specified order. Photo of the row. |
+| REQ-F-10 *(revised)* | Must | **Certified seed potatoes** of **one** early or very early variety (**'Vineta' or 'Impresja'**, both in the COBORU variety list; one variety only, so variety is not an extra variable). Buy **about 3 kg** (≥ 30 tubers of 40–60 g: 21 for chitting + spares) **by 29 Jan 2027**. Supermarket potatoes are allowed **only** in the sprouting experiment. | Receipt or label with variety and certification, dated ≤ 29 Jan 2027. ≥ 21 tubers of 40–60 g. |
+| REQ-F-11 *(revised)* | Must | **Each group waters only its own pot.** **Pairs take turns** on **2–3 care visits per school week** of **5–10 min**. On each visit, the pair reads the logbook, does the dry test, and **if dry** gives the **stage volume** (BR-09) to the soil, never the leaves. They empty the tray after about 30 min (or an adult does) and **write the visit in the pot logbook** (date, pair, dry yes/no, ml, notes). | Per pot: logbook covers ≥ 80% of planned visits from planting until watering stops. Each entry has a date, the pair and ml (0 if not dry). |
+| REQ-F-12 *(revised)* | Must | **Earthing up** 2–3 times (April–May), each time when the stems are about **15 cm** above the soil, until the pot is full to about 2 cm below the rim. It is done **during the pair's care visit, supervised by an IB leader** (no separate May workshop). Each group earths up its own pot. The IB group earths up R on the **same day** as the children's pots. | Each logbook shows ≥ 2 earthing-up entries |
+| REQ-F-13 *(revised)* | Must | **Indoor environment.** (a) **Two LED grow light bars** (full-spectrum white, about **100–120 cm each**) mounted end to end above the 2.1 m row, at **40–60 cm above the plant tops**, and raised as the plants grow (up to about 80–100 cm including the pot). (b) **One plug-in timer** runs both bars at **12–14 h/day**. Not longer, because in LED studies long days delayed tuber formation in some potato types (see research-guide.md, Topic 2). (c) The row is **≥ 1 m from radiators** and kept at **15–20 °C**. A min/max thermometer at the row is read at every IB leader check and logged. (d) **Light check at each pot** at planting and monthly, with a phone lux reading at soil level. The **weakest pot must be ≥ 70% of the strongest.** If not, the bars are adjusted, or reflective card is added at the row ends. | Timer photo. Weekly light-height entries. Temperature log. Monthly light-check sheet with 7 readings within the 70% rule. |
+| REQ-F-14 *(revised)* | Must | **Harvest** in **W2, 1–11 June 2027** (buffer to 18 June), with each group harvesting its own pot in turns. Watering stops **10–14 days before** harvest (BR-09). **Per pot**: total tuber mass (g, scale ≤ 5 g resolution), tuber count, and green or damaged count. Green tubers are discarded (REQ-NF-01). Expected yield is about **0.3–0.5 kg per pot** (about 2–3.5 kg total). | Harvest table complete for 7 of 7 pots, including any 0 g pot. Date between 1 and 18 June 2027. |
+| REQ-F-31 | Must | **Plant-health care**: an aphid check (undersides of leaves) on ≥ 1 visit per week per pot. Let the topsoil dry 2–3 cm between waterings (to avoid fungus gnats). No standing water in trays for more than 30 min. Sticky traps allowed. No chemical pesticides. Problems are written in the logbook. | Weekly "pest check" entry in each logbook. Every pest finding has a logged action. |
+| REQ-F-32 *(revised: was monthly team rotation)* | Must | **Pot ownership and pair turns.** Each class is split into **3 groups of 5–8** (6 groups in total), agreed with the class teacher. Every child is in exactly one group, and **every child is in a pair**. Each group **owns one pot** (A1–A3, B1–B3) from W1 (choosing and planting) to W2 (harvest). Group and pot assignment is announced at the start of W1. Inside the group, **pairs take turns** on care visits following a **pair rota** written on the logbook cover. **The pot logbook is the handover tool:** before acting, each pair reads the last entry. An **IB student leader checks all 7 logbooks and pots weekly** (≤ 15 min), signs each logbook, and notes missed visits or problems. | Group and pair list covering 100% of children in both classes. Pair rota in 6 of 6 logbooks. IB leader signature in each logbook for ≥ 90% of weeks from planting to harvest. |
+| REQ-F-33 *(revised, now Could)* | Could | **Spare chitted tubers** (the 2 not chosen per group, plus leftover spares) may go home at **W1** with children who want them. Each comes with a **bilingual one-page parent guide**: keep chitting in light and cool; plant in a pot indoors or outdoors **after mid-April**; follow the solanine rules (REQ-NF-01); optionally send a photo by 25 June (consent applies). | Take-home list. Guides handed out, 1 per tuber sent home. |
 
 ### 4.3 Watering Robot
 
 | ID | Priority | Requirement | Acceptance criterion |
 |----|----------|-------------|----------------------|
-| REQ-F-15 | Must | The group builds a **watering robot**: a **fixed column** with a **servo-driven arm** that **sweeps 180°** over the **3 group R pots arranged in an arc** (arm reach about 30 cm). It uses a micro:bit or Arduino-compatible controller, at least 1 **capacitive soil-moisture sensor** (target: 1 per R pot), a **5 V mini submersible pump** in a **5–10 L lidded reservoir**, and **silicone tubing** to a **nozzle just above the pot rim**, pointing at the soil. **Control rule:** at least every 60 min, read moisture. If a pot is "dry", move the arm to that pot and pump that pot's stage volume. Each pot is watered at most once per 24 h. With only 1 sensor, the sensor pot's reading decides for all 3 pots, and the design must declare this. The robot uses **at most 85 × 45 cm** of the table. | Wiring diagram, code listing and photo are in the journal. Demo: a dry test pot triggers arm movement and pumping, and a wet pot does not. Footprint measured at 85 × 45 cm or less. |
-| REQ-F-16 | Must | **"Working" by 26 Feb 2027** (end of February) means it passes a **bench test of at least 7 consecutive days** on 3 test pots. That requires: (a) **at least 3 correct triggers**; (b) **0 false triggers**; (c) the arm reaches each pot position with water landing **inside the pot rim in 10 of 10 test runs**; (d) **0 drops on leaves** (tested with a leafy test plant or paper "leaves" at 10 cm above the soil); (e) no leaks onto the electronics; (f) the power source lasts at least 7 days, or a swap routine is defined. | Bench-test log signed by the supervising teacher on or before 26 Feb 2027 |
-| REQ-F-17 | Must | The robot's watering is **recorded**: the code counts runs per pot. A student reads the counter **every school day**, and also on the first school day after any weekend or holiday. Water volume = runs × calibrated ml per run per pot. The **stage volume setting** is updated on the same day the stage changes (BR-09), and this is logged. | Robot log covers at least 90% of school days from planting to the watering stop. Calibration (3 runs per pot, mean ml) in the journal. Stage changes logged. |
-| REQ-F-18 | Must | Accuracy: each R pot gets within **±20%** of its target stage volume per run (measured with a jug, 3 runs per pot). **0 ml lands outside the pots or trays** (checked with a dry paper towel on the table during the test). | Distribution and spill test recorded before planting (by 26 Feb), and re-checked after any hardware change |
-| REQ-F-19 | Should | In W4 the robot is **explained to the children** as an "if–then" rule card (sensor → decision → arm → pump), compared with the children's own dry test. Children predict which group will grow better. | W4 plan includes an explainer of at least 5 min. Predictions tally recorded. |
-| REQ-F-34 | Must | **Holiday and weekend cover**: the robot runs continuously, including weekends and breaks (for example Easter 25–30 Mar 2027). On the last school day before any break of 2 or more days, the reservoir is filled to full. The reservoir must hold at least **1.5 × the expected robot water use** for that break. | Reservoir log shows a "filled before break" entry for every break of 2 days or more. The first-day-back reading shows no empty-reservoir event. |
+| REQ-F-15 *(revised: servo arm removed)* | Must | **Fixed watering robot for pot R**: a **borrowed micro:bit**, **1 capacitive soil-moisture sensor** in pot R, a **5 V mini submersible pump** in a **5 L bottle reservoir**, a **switch module (MOSFET or relay)** and **silicone tubing fixed above the soil**. The tube outlet is held about 2–3 cm above the soil surface and **≥ 5 cm from the stem**, so it waters the soil and never the leaves. **Control rule:** at least every 60 min, read the sensor. If it reads "dry" and R has not been watered in the last 24 h, pump R's stage volume. **No moving parts** (no servo or arm). The reservoir and electronics stay within pot R's place in the row and the space directly under or behind it. | Wiring diagram, code and photo in the journal. Demo: dry soil triggers pumping, wet soil does not. |
+| REQ-F-16 *(revised)* | Must | **"Working" by 26 Feb 2027** = passes a **bench test of ≥ 7 consecutive days** on a test pot: (a) ≥ 3 correct triggers; (b) 0 false triggers; (c) water lands inside the pot in **10 of 10** runs; (d) **0 drops on leaves** (leafy test plant or paper "leaves" 10 cm above the soil); (e) no leaks onto the electronics; (f) power lasts ≥ 7 days, or a swap routine is defined. *(The former arm-positioning test has been removed.)* | Bench-test log signed by the supervising teacher ≤ 26 Feb 2027 |
+| REQ-F-17 | Must | **Robot watering record**: the code counts pump runs. A student reads the counter **every school day** and on the first school day after any break. Water = runs × calibrated ml per run. The stage volume setting is updated on the stage-change day (BR-09) and logged. All of this goes in **R's logbook**. | R logbook covers ≥ 90% of school days from planting to watering stop. Calibration (3 runs, mean) recorded. |
+| REQ-F-18 | Must | **Accuracy**: each run delivers within **±20%** of the stage volume (jug, 3 runs). **0 ml outside the pot or tray** (paper-towel test). | Test recorded by 26 Feb and repeated at each stage change |
+| REQ-F-19 *(revised)* | Should | **Robot explained to the children in W1**. Part 1 covers "the robot and the big question" and the fair test, and children write their **predictions** ("Who will grow bigger potatoes: the robot or us?"). In Part 2, the **robot station at pot R** does the finger test vs the sensor reading on the micro:bit, and an **unplugged "robot rules" activity** (children act out the if–then rule). A rule card is posted at R. Detail is in `workshop-plan.md`. | W1 plan includes both parts. Prediction sheets collected (both classes). Rule card at R. |
+| REQ-F-34 | Must | **Holiday and weekend cover for R**: the robot runs continuously, including weekends and breaks (e.g. Easter, about 25–30 Mar 2027). The 5 L reservoir is **filled on the last school day before any break of ≥ 2 days**. It must hold **≥ 1.5 × the expected use** for that break (at peak, about 0.4 L/day, so 5 L covers about 12 days). | "Filled before break" entry in R's logbook for every break of ≥ 2 days. No empty-reservoir event. |
 
-### 4.4 Comparison Experiment (Children vs Robot)
+### 4.4 Comparison Experiment and Friendly Competition
 
 | ID | Priority | Requirement | Acceptance criterion |
 |----|----------|-------------|----------------------|
-| REQ-F-20 | Must | **Fair test design:** the 6 chosen tubers (all one variety, 40–60 g) are sorted by mass into **3 pairs** of similar mass. In each pair, a **coin toss** decides which tuber goes to group R and which to group C. Both groups have the same pot type, soil batch, planting depth, stage volumes (BR-09), dry-test logic and light (REQ-F-13 d). **Differences on purpose:** who checks and how often (robot: at least hourly, all week; children: 2–3 times per school week), and who the carer is (robot: always the same; children: a different team each month). | Assignment record with pair masses and coin-toss results. Light check sheet. |
-| REQ-F-21 | Must | **Weekly measurements** from emergence to harvest, for every pot: height of the tallest stem (cm), soil moisture (same sensor model or handheld meter, same depth), water given that week (ml, from the logs), and room temperature (min/max). In addition, **monthly from May**: tubers visible through the peek window (count), with a peek of 2 min or less (BR-12). Recorded by the data team (Team 6) or, if there is no Team 6, by the current care team with the data lead. | Data sheet with a reading for every pot for every week from emergence until harvest, with "missing" written where there is none. At least 1 peek count per pot in May. |
-| REQ-F-22 | Must | **Analysis:** for each group, mean height per week, total water used (L), mean yield per pot (g), and **water productivity (g of potatoes per L of water)**. A note on how each care team followed the schedule (percentage of planned visits done). At least 2 charts. A conclusion naming at least 2 limitations (for example 3 pots per group, team changes, position differences). | Analysis and charts in the journal. Conclusion lists 2 or more limitations. |
-| REQ-F-23 | Must | Results are **presented to the children** in W6 by Team 5 with the student group, in a child-friendly way. At least 1 discussion question is used, for example "Is the robot a better gardener? What happened when the team changed?" | W6 slides or poster include the results. Discussion question recorded. |
+| REQ-F-20 *(revised)* | Must | **Fair set-up**: all 7 chosen tubers are 40–60 g and **matched by mass** (target: heaviest minus lightest ≤ 15 g). All 7 pots use the same pot type, soil batch, planting depth, stage volumes (BR-09) and dry-test logic, and pass the light check (REQ-F-13 d). **R sits in the middle of the row** so its light is comparable. **Intended differences:** R is checked by the robot at least hourly, 7 days a week, by one consistent "carer". Children's pots are checked 2–3 times per school week by rotating pairs. | Selection sheet with 7 masses (spread recorded). Light-check sheet. Row-order photo. |
+| REQ-F-21 *(revised)* | Must | **Weekly measurements** (during care visits and the IB leader check, since there are no sessions between W1 and W2) from emergence to harvest for **all 7 pots**: tallest-stem height (cm), water given that week (ml, from logbooks), and row temperature (min/max). Optional: soil moisture. **Monthly from May**, if clear pots are used: tubers visible through the peek window (BR-12). Done by the IB data lead with the pair on duty. **Heights are measured every Monday** (or the first school day of the week) and added to a **wall progress chart** (height per pot, plus water so far), starting the first Monday after emergence. | Data sheet with a reading for every pot every week ("missing" if not taken). Weekly chart photos. |
+| REQ-F-22 *(revised)* | Must | **Analysis**: (1) **R vs the children's pots**, comparing R's value with the **mean and range (min–max) of the 6 children's pots** for height, total water (L), harvest mass (g), tuber count and **water productivity (g per L)**. (2) **Class A vs Class B** (means of 3 pots each). (3) **Group vs group** ranking. (4) Each group's **visit completion** (% of planned visits). (5) A conclusion stating that **R is n = 1, a demonstration and not proof**, and naming ≥ 2 further limitations (e.g. pair changes, position along the row). | Analysis sheet, ≥ 2 charts, conclusion with the n = 1 statement and ≥ 2 other limitations |
+| REQ-F-23 *(revised)* | Must | **Results reveal in W2** (each class, or jointly). **Pot R is revealed and harvested in front of the class.** A data station has children calculate **total water and g per L** from their own logbook, followed by a **results table**. **Each group gives a short presentation** (≤ 3 min) of its pot's story. ≥ 1 discussion question (e.g. "Is the robot a better gardener? What did people notice that the robot couldn't?") | W2 slides or results table. 6 of 6 group presentations. Discussion question recorded. |
+| REQ-F-35 *(new)* | Should | **Friendly competition**: a results table ranks the 6 groups and the 2 classes on **harvest mass** and **water productivity**, with R shown as "robot benchmark". **Every group receives at least one award** from a published list (e.g. biggest harvest, most water-efficient, best logbook, best teamwork, closest prediction). Awards are announced kindly, and no group is labelled as "last". | Award list published at W1. Every group receives ≥ 1 award at W2. |
 
 ### 4.5 Specialist Interview (Stretch)
 
 | ID | Priority | Requirement | Acceptance criterion |
 |----|----------|-------------|----------------------|
-| REQ-F-24 | Could | Record a **10–20 min interview** with a specialist, using at least 6 prepared questions, at least 2 of them from the MYP 1–2 children | Question list (children's questions marked) + recording |
-| REQ-F-25 | Could | **Publish** it online by **31 May 2027**, only with the specialist's signed consent, approval from the teacher and school, and subtitles or a transcript. No minors appear without publication consent. | Consent + approval + URL + subtitle or transcript file |
+| REQ-F-24 *(revised)* | Could | A **10–20 min interview** with ≥ 6 questions, ≥ 2 of them from children (collected at W1 or via the class teachers). The video is shown at the **W2 "specialist interview + food security" station**. If there is no interview, that station uses other approved material from `research-guide.md`. | Question list + recording. W2 station plan. |
+| REQ-F-25 | Could | **Publish** it by **31 May 2027**, only with the specialist's consent, teacher/school approval and subtitles or a transcript | Consent + approval + URL + transcript |
 
 ### 4.6 Presentation, Evidence and Handover
 
 | ID | Priority | Requirement | Acceptance criterion |
 |----|----------|-------------|----------------------|
-| REQ-F-26 | Must | **Harvest celebration** (part of W6): Team 5 weighs the harvest live and records it on a results poster. Every child gets a "potato grower" certificate. | Poster or photo (consent rules apply). Certificates for all W6 attendees. |
-| REQ-F-27 | Must | **Final SA presentation** by the student group by **25 June 2027** (or the school's earlier SA deadline): need, actions, data (quiz, harvest, robot comparison, team rotation), reflection, SA outcomes | Delivered on a recorded date. Deck stored. |
-| REQ-F-28 | Must | **Process journal / evidence log**: at least 1 entry per month per member (Dec–Jun), plus all plans, logs, handover sheets, data, photos (consent rules apply) and receipts | 7 or more monthly entries per member. Evidence index complete (`action-architecture.md` §6). |
-| REQ-F-29 | Must | **Group reflection after each session**, written within **3 school days** | 6 or more dated reflections, each on time |
-| REQ-F-30 | Should | **Handover pack** for next year's group by 25 June 2027: lesson plans, quiz with key, robot code, wiring and parts list, data and handover-sheet templates, lessons learned. The robot, light and pots are stored labelled. | Pack in a shared school folder. Inventory of stored equipment. |
+| REQ-F-26 *(revised)* | Must | **Harvest celebration** (W2): live weighing per pot, group presentations, results poster, competition awards (F-35), certificates for every child | Poster or photo (with consent). Certificates for all attendees of both classes. |
+| REQ-F-27 | Must | **Final SA presentation** by **25 June 2027** (or the earlier SA deadline), covering need, actions, **funding**, data, reflection and SA outcomes | Date recorded. Slide deck stored. |
+| REQ-F-28 | Must | **Process journal**: ≥ 1 entry per month per member (Dec–Jun), plus plans, logbook scans, data, photos (with consent), receipts and funding records | ≥ 7 monthly entries per member. Evidence index complete. |
+| REQ-F-29 *(revised)* | Must | **Group reflection after each session run** within **3 school days**, plus a **monthly reflection** in each month with no session (Dec, Jan, Feb, Apr, May) | 4 session reflections + 5 monthly reflections, each on time |
+| REQ-F-30 | Should | **Handover pack** by 25 June 2027, including the **funding contacts and lessons learned** (including a note to check the next EkoCzynni round, BR-14). Equipment is stored labelled. | Pack in a shared folder. Inventory. |
+
+### 4.7 Budget and Funding *(new section; the AP action "figure out a way to acquire the materials")*
+
+| ID | Priority | Requirement | Acceptance criterion |
+|----|----------|-------------|----------------------|
+| REQ-F-36 *(new)* | Must | **Funding plan**: by **4 Dec 2026** the group writes a one-page funding plan listing each source (§8.2), the amount or items requested, the owner, the deadline and the status. It follows the **"ask first"** order: parents' council, IT department loan, garden centre or seed supplier donation. Then a school sale, then crowdfunding or a participatory budget as needed. | Funding plan approved by the supervising teacher by 4 Dec 2026 |
+| REQ-F-37 *(new)* | Must | **Funding secured**: cash plus in-kind items (valued at the §8.1 estimate) **≥ the 450 PLN cap**, or ≥ the actual planned spend if lower, **by 15 Jan 2027** (gate GF). Prize money that could arrive later (e.g. "Być jak Ignacy") **does not count** toward this gate. | Funding tracker on 15 Jan 2027 showing secured ≥ planned spend, with written confirmations (email, letter or minutes) |
+| REQ-F-38 *(new)* | Must | **Permission for any sale**: a bake sale or seedling sale is held **only on school grounds, only among the school community**, and **only with the headteacher's written permission** obtained before any advertising. Money is collected and held by an adult (teacher or parents' council), never by MYP 1–2 children. | Signed or emailed permission dated before the sale. Cash count signed by 2 adults. |
+| REQ-F-39 *(new)* | Must | **Thanks and transparency**: every donor or sponsor appears on a **thank-you list**, with consent for their name to be shown, on the results poster and in the final presentation. Each gets a thank-you note or email **within 10 school days** of the donation. A **spending report** (income, spend, balance) is shared with the parents' council and the crowdfunding donors by **25 June 2027**. Any surplus use is agreed with the funder. | Thank-you list. Sent-notes log. Spending report. |
+| REQ-F-40 *(new)* | Could | **Extra funding**: (a) an **online crowdfunding page on zrzutka.pl** (free), owned and run by an **adult** (teacher or parents' council), with a clear goal, project description, no children's personal data or photos without consent, and a spending update. (b) A **school or city participatory budget** (Szkolny/Uczniowski Budżet Obywatelski) proposal, if a round is open. (c) Joining the **Fundacja ORLEN "Być jak Ignacy"** programme (cash prizes for schools up to 8,000 zł; joining is possible at any time; evaluation runs until 7 May 2027; the teacher must verify the current rules), with documentation submitted in time for that evaluation. | For each option used: page URL or proposal or registration confirmation, plus status in the funding tracker |
 
 ---
 
@@ -163,46 +187,36 @@ The project's answer is a series of workshops from December to June. In them, th
 
 | ID | Category | Requirement | Acceptance criterion |
 |----|----------|-------------|----------------------|
-| REQ-NF-01 | **Safety: solanine / food** | Potato **leaves, stems, flowers, berries and green tubers contain solanine and must never be eaten**. This is briefed at W2, W3, W4, W5 and W6, shown on a poster at the table, and printed in the take-home parent guide. Nothing from the plants is eaten at school. | Briefing in each relevant lesson plan. Poster photo. Parent guide approved. 0 incidents. |
-| REQ-NF-02 | **Safety: hygiene** | Nitrile (latex-free) gloves are offered for all soil work. **Handwashing with soap** happens after touching soil, fertiliser or plants. Fertiliser is mixed into the soil only by the student group or adults, before children handle the mix. | Handwashing step in plans and care-visit card. Teacher check. |
-| REQ-NF-03 | **Safety: electrical** | **Robot:** at most 6 V DC (5 V pump, 5 V servo, controller) from a USB power bank or a certified (CE) 5 V USB adapter. Electronics in a closed, splash-proof box **above the reservoir water level**, with a drip loop on every cable. **Grow light:** the **only mains (230 V) device**. It must be CE-marked, plugged via a CE plug-in timer into a wall socket (RCD-protected if available) **at least 1 m from the reservoir and trays, or above them**. No extension leads on the floor. The supervising teacher or caretaker inspects everything before first use and after any change. Children never handle powered electronics or plugs. | Signed inspection checklist before W4. Photos of the enclosure, cable routing and socket. 0 incidents. |
-| REQ-NF-04 | **Safety: supervision, handling, load** | An adult is present for **100%** of workshops and care visits. During workshops there is **at least 1 helper per 6 children**. Only child-safe tools are used. A full pot (about 7–8 kg) is **not lifted by children**, and pots are moved only by adults or by 2 group members together. The table or trolley must be rated for **at least 80 kg** (6 pots at about 45–50 kg + reservoir up to 10 kg + robot + trays). Trolley wheels are locked while in use. | Register. Helper ratio in the plans. Table or trolley load rating recorded. |
-| REQ-NF-05 | **Age-appropriateness (11–13)** | Short sentences, pictures, and a glossary (tuber, chitting, solanine, sensor, servo, fair test, earthing up). Activity blocks of **at most 10 min**. Care-visit card with **at most 5 picture steps**. Quiz checked by an MYP 1–2 teacher. | Teacher sign-off on the quiz, the care card and 1 worksheet |
-| REQ-NF-06 | **Time** | Workshops of 30–40 min, on dates agreed at least 2 weeks in advance. Care visits of **5–10 min, 2–3 times per school week**, done only by the month's care team. Each child is busy with care for about one month. Student group workload is about 2 h per member per week on average. | Calendar agreed by 4 Dec 2026. Visit durations checked in March. Hours tally in the journal. |
-| REQ-NF-07 | **Budget** | Total spending at most **800 PLN** (A-05 updated; see §8), approved before any purchase. Every purchase has a receipt. Borrow or reuse before buying. | Budget sheet + receipts. Total ≤ approved amount. |
-| REQ-NF-08 | **Consent and data protection (GDPR / RODO)** | Photos and video only of children with image consent. Publication needs explicit publication consent. Quiz data uses codes and is stored only in the school account. The code list is handed to the teacher at the end. Photos sent from home by families are used only with consent. | Consent list checked before each session with photos. 0 breaches. |
-| REQ-NF-09 | **Inclusion** | Every child is in exactly one care team and has a hands-on role in every workshop (rotating roles: waterer, measurer, recorder, pest checker). Key sheets, the care card and the parent guide are in **English and Polish**. Allergy and needs check with the MYP 1–2 teachers before W1. Table-height work for children with mobility needs. Children whose tuber is not chosen still get the take-home pack (REQ-F-33). | Team list, role rota, bilingual sheets, needs check record |
-| REQ-NF-10 | **Sustainability of the project itself** | Peat-free or low-peat compost where it costs at most 1.5 × standard compost. Pots, trays, light, timer and robot are reused next year. Leftover compost goes to earthing up, then to families or the school garden. Spent soil is composted. Water use is measured (REQ-F-22). LED (not other lamp types) and a timer limit energy use. | Purchase list with reasons. End-of-project inventory. |
-| REQ-NF-11 | **Data quality** | Same instrument, method and depth every week (height: soil surface to the tip of the tallest stem; moisture: same depth). Quiz analysis uses **matched pairs only**. Missing data is written as "missing", never guessed. Every handover sheet uses the same template. | Protocol card. No blank cells. Same handover template used 4 of 4 times. |
-| REQ-NF-12 | **Accessibility of outputs** | Video subtitles or a transcript. Slides with at least 24 pt text and colour-blind-safe charts. | Checked before publication or presentation |
-| REQ-NF-13 | **Classroom space and housekeeping** *(new)* | The whole setup stays on **one table of about 100 × 70 cm** (or a trolley of the same size), plus the light stand or hanger. The reservoir may sit on a lower trolley shelf or under the table. Nothing blocks doors, escape routes or walkways (at least 80 cm clear). Cables run off the floor. Drip tray under every pot, and a plastic mat under all of them. A spill cloth is kept by the table. The grow light is mounted or shielded so it does not shine into seated pupils' eyes. Plants are supported with stakes or rings so foliage (40–50 cm spread) stays out of the robot arm's path and the walkway. | Photo of the setup with the clear route marked. Weekly care card has "floor dry / cables off floor / arm path clear" ticks. |
+| REQ-NF-01 | **Safety: solanine** | Leaves, stems, flowers, berries and green tubers **must never be eaten**. This is briefed in W1 Part 1 and in W2 in both classes, and at the first care visit of each pair, shown on a poster at the row, written in each logbook and in the parent guide. Nothing from the plants is eaten at school. Bake-sale food is kept completely separate from the plants (REQ-NF-14). | Briefings in plans. Poster photo. 0 incidents. |
+| REQ-NF-02 | **Safety: hygiene** | Nitrile gloves offered for soil work. Handwashing with soap after every soil, fertiliser or plant contact (this is step 1 and the last step on the care card). Fertiliser is handled only by the IB group or adults. | Care card. Teacher's check. |
+| REQ-NF-03 *(revised)* | **Safety: electrical** | **Robot:** ≤ 6 V DC (micro:bit + 5 V pump) from batteries, a power bank or a CE 5 V USB adapter. Electronics in a closed, splash-proof box **above the reservoir water level**, with drip loops. **Grow lights:** the **two CE-marked LED bars and one CE timer are the only mains (230 V) devices**. They plug into **one wall socket** (RCD-protected if available) located **≥ 1 m from the pots and reservoir, or above them**. No cables or extension leads on the floor along the row. The teacher or caretaker inspects everything before first use and after changes. Children never handle plugs or powered electronics. | Inspection checklist signed before W1 (planting). Photos of the socket and cable routing. 0 incidents. |
+| REQ-NF-04 *(revised)* | **Safety: supervision, handling, room capacity** | An adult is present at **100%** of the sessions and of all care visits. During hands-on work, ≥ 1 helper per 6 children. **At the pot row (15 m² room) at most 1 group plus 1 IB helper at a time** during W1 Part 2 and W2. The other groups are at the other stations. Full pots (about 7–8 kg) are **not lifted by children**. A bench or shelf, if used, is rated **≥ 70 kg** (7 pots of about 8 kg + reservoir). Floor-level pots are in a marked zone. | Registers. Rota for groups coming in turns. Bench rating, or a photo of the floor zone. |
+| REQ-NF-05 | **Age-appropriateness (11–13)** | Short sentences, pictures, a glossary. In the 2-hour sessions: **each station ≤ 30 min**, with **≥ 2 different activity types** per station, and **a 10-min break** with movement in the middle. Care card with ≤ 5 picture steps. Quiz checked by an MYP 1–2 teacher. | Teacher sign-off on the quiz, care card and 1 station plan |
+| REQ-NF-06 *(revised)* | **Time** | **4 two-hour sessions** (2 per class), in **double-lesson slots** agreed with **both** class teachers by 4 Dec 2026 and confirmed ≥ 2 weeks ahead. This keeps the load on the class teachers to 2 slots each. **Care visits of 5–10 min, 2–3 per school week per pot.** With 3–4 pairs per group, each child does about **1 visit every 1–2 weeks**. IB group workload is about 2–2.5 h per member per week on average (4 sessions, chitting, weekly checks, robot, funding; Dec–Feb and Apr–May have no sessions). | Calendar with 4 two-hour slots agreed by 4 Dec 2026. Visit durations checked in March. Hours tally. |
+| REQ-NF-07 *(revised)* | **Budget** | Total spending **≤ 450 PLN** (§8.1), approved before each purchase. Every purchase has a receipt. **Reuse and borrow first** (micro:bit, food-grade buckets, trays, scale, thermometer, jug). | Budget sheet and receipts. Total ≤ 450 PLN. |
+| REQ-NF-08 | **Consent and data protection (GDPR / RODO)** | Photos only with image consent. Publication needs publication consent. Quiz data is coded. **No children's names or photos on crowdfunding or donor materials without publication consent.** Donor names are shown only with the donor's consent. | Consent list checked. 0 breaches. |
+| REQ-NF-09 *(revised)* | **Inclusion** | Every child is in one group and one pair. Groups are mixed by the class teacher (not self-picked), so no child is left out. Rotating roles within the pair (waterer or recorder). Bilingual EN/PL care card, logbook template and parent guide. Allergy and needs check (including **food allergens for any bake sale**). Table-height or floor-zone access adapted for mobility needs. | Group list. Bilingual sheets. Needs check record. |
+| REQ-NF-10 | **Sustainability** | Reused food-grade buckets or pots where possible. Peat-free compost if it costs ≤ 1.5 × standard. Pots, lights, timer and robot reused next year. Spent soil composted. Water productivity measured. LED lights on a timer. | Purchase list. Inventory. |
+| REQ-NF-11 *(revised)* | **Data quality** | Same method every week. Quiz analysed as matched pairs only. Missing data marked "missing". **All 7 logbooks use the same template.** | Protocol card. Template used 7 of 7 times. |
+| REQ-NF-12 | **Accessibility of outputs** | Subtitles or transcript for video. Slides ≥ 24 pt with colour-blind-safe charts. Crowdfunding text in Polish (and English). | Check before publication |
+| REQ-NF-13 *(revised)* | **Classroom space and housekeeping** | The row occupies **about 2.1 m × 35 cm along one wall**, plus the light mounting. It must **not block doors, escape routes, windows that must open, or radiators**, and must leave **≥ 80 cm clear walkway** in front. Mat under the whole row. Drip tray under every pot. Spill cloth at the row. Cables off the floor. Lights mounted or shielded so they don't shine into seated pupils' eyes. Stakes or rings keep the foliage (40–50 cm spread) from crossing into the walkway. | Photo with the walkway measured. Weekly "floor dry / cables up / walkway clear" tick in the IB leader check. |
+| REQ-NF-14 *(new)* | **Fundraising ethics and legality** | Participation and donation are **voluntary**. There is no pressure on families, and no child is named as a donor or non-donor. Only **non-public collections** are held: a sale among students on school grounds with the headteacher's permission. Nothing on the street, door to door, or outside school without the legally required procedure. Money is handled by adults with a **2-person cash count**. Bake-sale food is labelled for allergens and follows school food rules. **The crowdfunding account belongs to an adult.** | Permission letter. Cash-count sheets. Allergen labels. Spending report. 0 complaints. |
 
 ---
 
 ## 6. Business Rules (project rules)
 
-- **BR-01:** Leaves, stems, flowers, berries and green tubers are never eaten, tasted, or taken home as food.
-- **BR-02 (revised, temperature):** If the logged room temperature is above 25 °C on 2 or more consecutive care visits, then the setup is moved away from the heat source or sunny window, or the room is ventilated, and the action is logged. Above about 25 °C few tubers form. If it is below 12 °C, the teacher is told and the setup is moved to a warmer spot.
-- **BR-03:** If the robot is not "working" (REQ-F-16) by **26 Feb 2027**, these fallbacks are used in order. (1) **Static fallback:** the same controller, sensor and pump, but fixed tubes from a T-manifold to each R pot, with no arm. It is still automatic and must pass REQ-F-16 tests (a, b, d, e, f) within 5 school days. (2) **Algorithm-manual:** a group member applies the robot's exact rule by hand every school day, logged as "algorithm-manual". The weekend and holiday cover is then lost, and this is reported as a limitation. The comparison continues, and the change is reported honestly.
-- **BR-04:** If the robot fails after planting, group R is watered by algorithm-manual **on the same school day it is noticed**. Downtime days are recorded.
+- **BR-01:** Leaves, stems, flowers, berries and green tubers are never eaten, tasted or taken home as food.
+- **BR-02:** If the row temperature is above 25 °C at 2 consecutive checks, move the lights up, ventilate or shade, and log it. Below 12 °C, tell the teacher.
+- **BR-03 *(revised)*:** If the robot is not "working" (REQ-F-16) by **26 Feb 2027**, the fallback is **algorithm-manual**: an IB group member waters R by the robot's exact rule (read the sensor value, and if it is below the threshold give the stage volume, at most once every 24 h) on every school day, logging it as "algorithm-manual" in R's logbook. Weekend and holiday cover is then lost and is reported as a limitation. The robot may be switched back in after it passes a new 7-day test. *(The former static-manifold fallback is now the main design.)*
+- **BR-04:** If the robot fails after planting, water R by algorithm-manual **the same school day** and record the downtime.
 - **BR-05:** A child without image consent is not photographed but takes full part.
-- **BR-06:** If the pre-quiz mean is above 6.15 / 8, the quiz target becomes "post mean ≥ 7.0 / 8".
-- **BR-07:** A cancelled workshop is rescheduled within 10 school days, or merged into the next one, and the change is logged.
-- **BR-08:** Nothing is published online without the teacher's written approval and the consent required by REQ-NF-08.
-- **BR-09 (new, watering schedule; same for children and robot; per 10 L pot; only if the dry test says "dry"; soil only):**
-
-  | Stage | Approx. period | Stage volume | Max. frequency |
-  |---|---|---|---|
-  | Just planted (weeks 1–2) | early–mid March | 0.3 L | once per week |
-  | Leaf growth | late March–April | 0.5 L | every 2–3 days |
-  | Flowering / tuber formation (**most critical**) | May | 0.5–0.75 L (0.75 L if dry within 2 days) | every 2 days |
-  | Leaves yellowing | late May–early June | reduce to 0.3 L, once per week | then **stop 10–14 days before harvest** |
-
-  Expected use: about 1–2 L per pot per week at peak, about 20–25 L per pot per season (about 150 L for 6 pots). **The stage changes for both groups on the same day.** The data lead decides it from the plants (first flower buds = flowering stage; more than 50% of the leaves yellow = yellowing stage) and logs it. **Harvest date = the watering stop + 10–14 days.** If the leaves are still green on 28 May 2027, watering stops on 28 May anyway, so that harvest happens by 11 June (latest 18 June).
-- **BR-10 (new, breaks for group C):** On the last school day before a break of 3 or more days, the care team does a visit and gives the full stage volume if the dry test says dry. If a break is longer than the stage's maximum interval **plus 2 days** during the leaf-growth or flowering stages (for example the Corpus Christi long weekend, 27–30 May 2027), a group member or the teacher does **one bridging visit** on a day the school is open, if there is one, using the same rule and logged as "adult". If no such day exists, the gap is logged as a known limitation. Robot pots are covered by REQ-F-34.
-- **BR-11 (new):** A new care team starts only after it has received the handover sheet. If a sheet is missing, the data lead writes it from the logs within 2 school days, and the gap is logged as a finding of the experiment.
-- **BR-12 (new, peek windows):** The black paper is removed **only** during an observed peek of **2 minutes or less**, **at most once per week per pot**, and is put back straight away. Light turns tubers green, which produces solanine.
-- **BR-13 (new, choosing the best 6):** At W4 the chitted tubers are ranked by a published rule: (1) firm, no rot or mould; (2) 40–60 g; (3) 2–5 strong, short (5–25 mm) dark sprouts; (4) if still tied, draw lots. The rule is shown to the children **before** selection, at W3. Selection is anonymous (by tuber code).
+- **BR-06:** If the pooled pre-quiz mean is > 6.15/8, the quiz target becomes post-quiz mean ≥ 7.0/8.
+- **BR-07 *(revised)*:** A cancelled workshop is rescheduled within 10 school days. **W1 must still happen by 19 Mar 2027.** If that is impossible for a class, the IB group plants that class's 3 pots by 19 Mar, with one pair per group present during a care-visit slot. The W1 theory is then delivered as two short blocks (≤ 45 min each) in normal lessons, and this is logged. If **W2** cannot be rescheduled by 18 Jun, the groups harvest during care-visit slots, and the results and presentations are given in a single lesson by 25 Jun.
+- ~~**BR-16**~~ *(removed in v1.2)*: the interim "S1 merged into S2" 2-session fallback is superseded, because the 2-workshop plan *is* that merge. Cancellation is covered by BR-07.
+- **BR-13 *(revised)*:** At W1 (Part 2, "plant your pot" station), **each group picks its best tuber from its own 3**, and the IB group picks R's tuber from its 3, **using the same rule**: (1) firm, no rot or mould; (2) 40–60 g; (3) 2–5 strong, short (5–25 mm) dark sprouts; (4) if still tied, draw lots. **Mass matching:** if the 7 chosen tubers spread by more than 15 g, the group whose tuber is furthest from the median may swap to its next-best tuber if that passes (1)–(3). The rule is explained in W1 Part 1.
+- **BR-14 *(new, funding shortfall)*:** If secured funding is less than the planned spend on 15 Jan 2027 (gate GF), apply these steps in order until the plan fits: (1) reuse free food-grade buckets (all 7 the same, REQ-F-09) and free trays; (2) borrow every tool (scale, thermometer, jug); (3) cheaper compost; (4) **one LED bar instead of two**, with the row moved to a bright **window wall**. This last step is allowed only if the window wall meets REQ-NF-13, the light check (REQ-F-13 d) still passes, and the BR-02 temperature rule is followed. Then go back to a second ask (school sale, zrzutka.pl). EkoCzynni (up to 10,000 zł) closed on 23 Oct 2026. It is noted in the handover pack for next year.
+- **BR-15 *(new)*:** No child under 18 holds, counts alone, or transports money. Crowdfunding and any account are owned by an adult. Every request letter is checked by the supervising teacher before it is sent.
 
 ---
 
@@ -210,64 +224,74 @@ The project's answer is a series of workshops from December to June. In them, th
 
 | ID | Constraint |
 |----|-----------|
-| CON-01 | **Indoor conditions:** short winter daylight means the LED grow light is required. Classroom heating and radiators can push temperatures above 25 °C, and sunny windows in May–June can too. Ideal is 15–20 °C. |
-| CON-02 | **School calendar:** Christmas break (about 23 Dec–1 Jan). **Winter holidays (2 weeks, mid-January to end of February, depending on the voivodeship)** may overlap with W2, W3, chitting and the robot gate. Easter break (about 25–30 Mar 2027). 1 and 3 May. Corpus Christi (27 May 2027). Last school day **25 June 2027**. |
-| CON-03 | **Crop biology:** very early varieties need about 10–12 weeks (indoors, allow up to about 14) from planting to an early harvest. Planting 1–12 Mar gives harvest 1–11 Jun. Chitting takes 4–6 weeks before that. Plants reach about 80–100 cm including the pot, with a 40–50 cm leaf spread. The 3 main failure causes are too little light, overwatering, and drying out during tuber formation. |
-| CON-04 | **Budget:** at most 800 PLN (A-05). |
-| CON-05 | **Space:** classroom about 15 m². One table about 100 × 70 cm (or a trolley), of which the robot zone is at most 85 × 45 cm. The load is about 60–70 kg when everything is full. A wall socket for the light. Water from a tap in or near the classroom (about 150 L over the season, carried in 5 L bottles or cans). |
-| CON-06 | **Time:** 6 workshops of 30–40 min. Care visits of 5–10 min, 2–3 times a week, for the current team only. |
-| CON-07 | **IB:** the project must be student-initiated and show the IPARD stages (Investigation, Preparation, Action, Reflection, Demonstration) and the SA learning outcomes. |
-| CON-08 | **Law and policy:** GDPR / RODO, the school image policy, and school health and safety rules for electrical equipment in classrooms. |
+| CON-01 | **Indoor conditions:** short daylight in winter means LED lights are needed. Heating, radiators and sunny windows can push temperature above 25 °C. 15–20 °C is ideal. |
+| CON-02 | **School calendar:** Christmas break. **Winter holidays (2 weeks between mid-January and the end of February, depending on the voivodeship).** Easter (about 25–30 Mar 2027). 1 and 3 May. Corpus Christi (27 May 2027). Last school day 25 June 2027. **Two classes have separate timetables.** |
+| CON-03 | **Crop biology:** very early varieties need about 10–12 weeks (indoors, allow about 14) from planting to an early harvest. Chitting takes 4–6 weeks. Plants grow to about 80–100 cm including the pot, with a 40–50 cm leaf spread. The main causes of failure are too little light, overwatering, and drying out during tuber formation. |
+| CON-04 *(revised)* | **Budget:** ≤ 450 PLN (§8.1). |
+| CON-05 *(revised)* | **Space:** a classroom of about 15 m². **One wall section ≥ 2.1 m long** with ≥ 80 cm free in front of it, ≥ 1 m from radiators, and a wall socket for the lights. Water from a tap nearby (about 150–175 L over the season). |
+| CON-06 *(revised)* | **Time:** 4 two-hour sessions (double lessons) for the IB group, 2 per class teacher. There are no sessions in Dec–Feb or Apr–May. Care visits of 5–10 min, 2–3 per school week per pot. Class B (or whichever class is not in the room) needs access to the room for its visits (OQ-13). |
+| CON-07 | **IB:** student-initiated, IPARD stages, SA learning outcomes. |
+| CON-08 | **Law and policy:** GDPR / RODO, the school image policy, health and safety rules for electrical equipment. |
+| CON-09 *(new)* | **Fundraising rules:** public collections need a legal procedure, so the project uses only non-public options (a sale among students on school grounds with the headteacher's permission), donations, crowdfunding run by an adult, and programmes. School rules on food sales apply. *(The teacher or headteacher confirms the current rules; A-13.)* |
 
 ---
 
-## 8. Indicative Budget (to be confirmed, see OQ-02)
+## 8. Budget and Funding *(new structure)*
 
-| Item | Qty | Est. cost (PLN) |
-|------|-----|-----------------|
-| Clear plastic 10 L pots or containers (drilled for drainage) | 6 | 70 |
-| Black paper or card for the wraps + clips | — | 10 |
-| Drip trays (about 28 cm) | 6 | 35 |
-| Plastic table mat | 1 | 25 |
-| Universal potting compost, 50 L (peat-free if within REQ-NF-10) | 2 | 70 |
-| Perlite (10 L) or coarse sand | 1 | 25 |
-| Organic or slow-release potato fertiliser | 1 | 20 |
-| Certified seed potatoes, one variety (about 2 kg, about 30 tubers) | — | 35 |
-| **LED grow light bar** (full-spectrum, 90–120 cm, with adjustable hangers) | 1 | 140 |
-| **Plug-in timer** (CE) | 1 | 25 |
-| Light stand or hanging frame (or borrow a lab stand / use a shelf) | 1 | 0–50 |
-| Microcontroller (micro:bit or Arduino; **borrow** from school) | 1 | 0 (100 if bought) |
-| **Servo** (metal gear, 5 V, for a 30 cm arm) | 1 (+1 spare) | 50 |
-| Capacitive soil-moisture sensors | 3 (+1 spare) | 40 |
-| 5 V mini submersible pump (+1 spare) + MOSFET/relay module + silicone tubing + nozzle | 1 set | 60 |
-| Column and arm material (wood, aluminium strip, or 3D-printed at school) | — | 30 |
-| Splash-proof electronics box | 1 | 25 |
-| Power bank or CE 5 V adapter (**borrow** if possible) | 1 | 0–30 |
-| Lidded 5–10 L water reservoir | 1 | 20 |
-| Min/max thermometer, ruler, measuring jug, labels (scale **borrowed**) | — | 40 |
-| Gloves, printing (care cards, handover sheets, parent guides, certificates), paper bags, stakes or rings, sticky traps | — | 55 |
-| **Total** | | **≈ 775 if the controller, scale, lab stand and power bank are borrowed (≈ 855 if the stand and power bank are bought) → cap 800; ≈ 730 without spares** |
+### 8.1 Budget estimate (the teacher will verify prices)
 
-**Descope order if over budget:** spare servo/pump/sensor (about −45) → peat-free to standard compost (about −15) → cheaper light bar of the same length (about −40) → interview costs (stretch).
+| Item | Qty | Est. cost (PLN) | Save money by |
+|------|-----|-----------------|-----------|
+| Certified seed potatoes 'Vineta' or 'Impresja' | about 3 kg | 20–40 | Ask a seed supplier or garden centre to donate |
+| Universal potting compost | 2 × 50 L | 30–50 | Donation |
+| Perlite | 1 bag | 10–15 | — |
+| Slow-release fertiliser | 1 | about 10 | — |
+| Pots / food-grade buckets, 10 L (all 7 the same; drill drainage holes) | 7 | 0–70 | **Reuse free food-grade buckets** (canteen, bakery) |
+| Drip trays | 7 | 0–30 | Bucket lids or old saucers |
+| **2 LED grow light bars (about 100–120 cm) + 1 timer** | 2 + 1 | 120–240 | Borrow from the biology department. Step 4 of BR-14. |
+| Robot parts: sensor, 5 V pump, MOSFET/relay, tubing, box, battery holder (**micro:bit borrowed** from IT; if bought, +100–130) | 1 set | 40–70 | Borrow the micro:bit |
+| Printing (logbooks, care cards, certificates, parent guides, posters) | — | about 20 | School printer |
+| Small items (black paper, gloves, labels, stakes): school stock assumed; thermometer, jug and scale borrowed | — | 0 (assumed) | — |
+| **Total** | | **about 250–450 PLN in the teacher's estimate.** The sum of all upper ends is 545, so **≥ 95 PLN must be saved by reusing or borrowing** (e.g. free buckets and trays) to stay **≤ 450**. | |
+
+**Budget cap: 450 PLN** (REQ-NF-07). If the micro:bit cannot be borrowed (+100–130), a funding top-up or BR-14 step 4 is needed.
+
+### 8.2 Funding plan (in order)
+
+| # | Source | What we ask for | Owner | Ask by | Decision needed by | Notes |
+|---|---|---|---|---|---|---|
+| 1a | **Parents' council (Rada Rodziców)** | Cash, e.g. 200–300 PLN, for the lights and soil | Data & funding lead + supervising teacher | 4 Dec 2026 (letter) | 15 Jan 2027 | Present the project at a council meeting |
+| 1b | **IT department** | Loan of a micro:bit (+ USB cable, battery pack) | Robot lead | 4 Dec 2026 | 8 Jan 2027 | Saves 100–130 PLN |
+| 1c | **Local garden centre or seed supplier** | Seed potatoes, compost, perlite, trays (in kind) | Growing & care lead | 11 Dec 2026 | 15 Jan 2027 | **Thank-you on the results poster** (REQ-F-39) |
+| 2 | **School sale** (bake sale, or seedlings later in spring) | About 100–200 PLN | Whole group | Permission requested by 4 Dec 2026 | Sale held before 15 Jan 2027 (e.g. a Christmas fair) | Among students, on school grounds, with **written headteacher permission** (REQ-F-38). Not a public collection. |
+| 3 | **Crowdfunding on zrzutka.pl** (free, no fee) | Top-up for families and the community | Adult page owner (teacher or council) | Launch by 14 Dec 2026, if needed after 1–2 | 15 Jan 2027 | REQ-F-40 (a), NF-08, NF-14 |
+| 4 | **School or city participatory budget** (Szkolny/Uczniowski Budżet Obywatelski) | Only if a round is open | Data & funding lead | Per the round's calendar | Per the round | Often too slow for 15 Jan, so it may fund next year |
+| 5 | **Bonus: Fundacja ORLEN "Być jak Ignacy"** | Prize (up to 8,000 zł for schools) | Supervising teacher (registers the school) | Join any time, ideally by March 2027 | Evaluation until 7 May 2027 | **Not counted for GF.** Prize could fund next year. Verify the rules. |
+| — | *EkoCzynni* (up to 10,000 zł) | — | — | Closed 23 Oct 2026 | — | **Note for next year** in the handover pack |
+
+The funding tracker (one sheet) lists, per source: requested, promised, received (cash or in-kind value), date, thank-you sent (yes/no).
 
 ---
 
 ## 9. Dependencies
 
-| ID | Depends on | Needed by | What "delivered" means (contract) | If it fails |
-|----|-----------|-----------|-----------------------------|-------------|
-| DEP-01 | Supervising teacher approves the plan, budget and safety | 4 Dec 2026 | Signed approval | W1 slips to January; W1 and W2 merged |
-| DEP-02 | MYP 1–2 teachers give 6 slots + care-visit time | 4 Dec 2026 | Dates in the shared calendar, and teams formed by W2 | Lunchtime club slot |
-| DEP-03 | School approves the classroom spot, the table or trolley (rated ≥ 80 kg), and use of the wall socket for the light | 12 Feb 2027 | Named room and spot. Caretaker OK for the socket. | Another room with a socket. A borrowed lab trolley. |
-| DEP-04 | Funding available | 15 Jan 2027 | Amount confirmed | Descope order (§8) |
-| DEP-05 | Certified seed potatoes on sale | 29 Jan 2027 | About 30 tubers bought and stored cool (4–8 °C), dark | Order online. Any certified very early variety. If late, chitting starts by 12 Feb at the latest (still 4 weeks before planting on 12 Mar). |
-| DEP-06 | Robot parts delivered | 15 Jan 2027 (order by 8 Jan) | All items on the parts list received | Second supplier. School stock. Static fallback design (BR-03). |
-| DEP-07 | Parental consent forms | Before W1 | Consent list from the MYP 1–2 teacher | Hands and plants only in photos |
-| DEP-08 | Specialist available | 30 Apr 2027 | Date confirmed | Stretch goal dropped |
-| DEP-09 | Stable room temperature (heating, sun) | Mar–Jun 2027 | 15–20 °C at the table | BR-02 |
-| DEP-10 | Water access | Mar–Jun 2027 | Tap in or near the classroom | Group members bring water in 5 L bottles |
-| DEP-11 *(new)* | Cohort split into care teams | W2 (Jan 2027) | Team list (Team 1–5, plus Team 6 if 24+ children) agreed with the MYP 1–2 teacher | Group forms the teams at W3 |
-| DEP-12 *(new)* | LED light and timer bought and inspected | 26 Feb 2027 | Light working on its timer before planting | Borrow a lab grow light. Delay planting to 12 Mar at the latest. |
+| ID | Depends on | Needed by | What "delivered" means | If it fails |
+|----|-----------|-----------|-----------|-------------|
+| DEP-01 | Supervising teacher approves the plan, budget and funding plan | 4 Dec 2026 | Signed approval | Planning continues; W1 is not until March |
+| DEP-02 *(revised)* | **Both** class teachers give **3 double-lesson (2 h) slots each**, plus room access for care visits | 4 Dec 2026 | Shared calendar with 4 two-hour slots | BR-07 (rescheduling, planting by 19 Mar) |
+| DEP-03 *(revised)* | School approves the **wall section, the bench or floor zone, and a socket** for the 2 lights | 12 Feb 2027 | Named wall, checked against REQ-NF-13 | Another wall or room |
+| DEP-04 *(revised)* | **Funding secured ≥ planned spend** | 15 Jan 2027 (GF) | Funding tracker plus written confirmations | BR-14 scale-down, then a second ask |
+| DEP-05 | Certified seed potatoes on sale | 29 Jan 2027 | About 3 kg bought and stored cool and dark | Order online. Chitting starts by 12 Feb at the latest. |
+| DEP-06 | Robot parts delivered | 15 Jan 2027 (order by 8 Jan) | Parts list complete | Second supplier. School stock. |
+| DEP-07 | Parental consent forms (both classes) | Before W1 | Consent list | Hands and plants only in photos |
+| DEP-08 | Specialist available | 30 Apr 2027 | Date confirmed | Drop the stretch goal |
+| DEP-09 | Stable room temperature | Mar–Jun 2027 | 15–20 °C at the row | BR-02 |
+| DEP-10 | Water access | Mar–Jun 2027 | Tap nearby | 5 L bottles carried in |
+| DEP-11 *(revised)* | **Both classes split into 3 groups each, with pairs**, agreed with the class teachers | 26 Feb 2027 (before W1) | Group and pair list, with pot assignment | Groups formed at the start of W1 with the teacher |
+| DEP-12 *(revised)* | **2 LED bars + 1 timer** bought or borrowed and inspected | 26 Feb 2027 | Lights working on the timer | Borrow lab lights. BR-14 step 4. |
+| DEP-13 *(new)* | **Headteacher's written permission** for the school sale | Before advertising the sale (≤ 11 Dec 2026) | Signed or emailed permission | No sale. Rely on sources 1, 3 and 4. |
+| DEP-14 *(new)* | **Parents' council decision** | 15 Jan 2027 | Minutes or a letter with the amount | Crowdfunding top-up. BR-14. |
+| DEP-15 *(new)* | **micro:bit loan from IT** | 8 Jan 2027 | micro:bit handed over, loan noted | Buy one (+100–130 PLN), funded by the council or zrzutka |
 
 ---
 
@@ -275,67 +299,80 @@ The project's answer is a series of workshops from December to June. In them, th
 
 | ID | Risk | Likelihood | Impact | Mitigation | Owner |
 |----|------|-----------|--------|-----------|-------|
-| RSK-01 | Robot not working by 26 Feb (the servo arm is harder and the time is shorter) | Medium–High | High | Order parts by 8 Jan. Build a static version first, then add the arm. Weekly progress check. Fallbacks in BR-03. | Robot lead |
-| RSK-02 | Robot fails during growing (battery, servo, pump clog, sensor) | Medium | Medium | Daily check. Spare servo, pump and sensor. Inline filter. BR-04. | Robot lead |
-| RSK-03 *(revised)* | **Too little light**: leggy, weak plants and few tubers | Medium | High | Grow light 12–14 h on a timer. Raised weekly to stay 40–60 cm above the plant tops. Monthly light check (REQ-F-13 d). | Growing lead |
-| RSK-04 | Harvest not ready by 11 June | Medium | Medium | Very early variety, chitting, March planting, fixed watering stop (BR-09). Buffer to 18 June. A small yield is still a valid result. | Growing lead |
-| RSK-05 | Care visits missed, or handover between teams lost | High | Medium | Visit rota with named back-ups. Group checks twice a week. BR-11. Gaps are a finding of the experiment, not a failure. | Workshop lead |
-| RSK-06 *(revised)* | **Unequal conditions across the table** (light, heat, position: R pots in an arc vs C pots in a row) hide the care effect | Medium | Medium | Monthly light check, with the weakest pot at least 70% of the strongest. Temperature log. Positions recorded, and discussed as a limitation. | Data lead |
-| RSK-07 | Pests and disease: aphids, fungus gnats, blight (wet leaves) | Medium | Medium | REQ-F-31. Nozzle waters soil only (REQ-F-16 d). Let the top 2–3 cm dry. No standing water. | Growing lead |
-| RSK-08 | Electrical or water incident (mains light near water, wet robot) | Low | High | REQ-NF-03. Inspection. Socket away from or above the water. Spill test REQ-F-18. | Supervising teacher |
-| RSK-09 | Child eats plant parts, at school or at home | Low | High | REQ-NF-01 briefings, poster, parent guide | Supervising teacher |
-| RSK-10 | Sessions cancelled, or winter holidays clash with W2/W3 | Medium | Medium | BR-07. Calendar checked against the voivodeship winter holiday dates by 4 Dec. | Workshop lead |
-| RSK-11 | Group member unavailable | Medium | Medium | Back-up roles. Shared files. | Whole group |
-| RSK-12 | Quiz ceiling effect | Low–Medium | Low | Pilot the quiz. BR-06. | Data lead |
-| RSK-13 | Budget overrun | Medium | Medium | Borrow first. Approval before buying. Descope order (§8). | Treasurer role |
-| RSK-14 *(new)* | **Overwatering**: root or tuber rot, fungus gnats | Medium | High | Dry test before every watering. Stage volumes. Trays emptied after 30 min. Drainage holes checked at set-up. | Growing lead |
-| RSK-15 *(new)* | **Drying out during tuber formation** (May, especially group C over long weekends) | Medium | High | 3 visits a week in May. BR-10 bridging visit. The robot covers group R. | Workshop lead |
-| RSK-16 *(new)* | **Overheating above 25 °C** (radiator, sunny window in May–June) | Medium | High | At least 1 m from radiators. BR-02. Blind or shade in June. | Growing lead |
-| RSK-17 *(new)* | **Space, mess and trip hazards** in a 15 m² room (spills, overhanging leaves, cables, overloaded table) | Medium | Medium | REQ-NF-13, REQ-NF-04 (load ≥ 80 kg). Stakes and rings. Spill cloth. Weekly housekeeping tick. | Supervising teacher |
-| RSK-18 *(new)* | **Robot arm snags leaves or stems** as plants grow, so it waters the wrong spot or damages plants | Medium | Medium | Plant supports. Slow servo speed. Weekly arm-path check. Nozzle aimed at the rim side, away from the stems. | Robot lead |
-| RSK-19 *(new)* | Children whose tuber is not chosen are disappointed | Medium | Low | Fair, published rule (BR-13). Every child takes a tuber home. Credit on the class poster for all tubers. | Workshop lead |
+| RSK-01 *(revised)* | Robot not working by 26 Feb | **Low–Medium** (simple fixed design) | Medium | Order parts by 8 Jan. Build and test on a test pot in January. BR-03. | Robot lead |
+| RSK-02 | Robot fails during growing (battery, pump clog, sensor, tube slips) | Medium | Medium | Daily check. Spare pump. Tube clipped in place. BR-04. | Robot lead |
+| RSK-03 | Too little light (leggy plants, few tubers) | Medium | High | 2 bars, 12–14 h on a timer, 40–60 cm above the tops, monthly light check | Growing & care lead |
+| RSK-04 | Harvest not ready by 11 June | Medium | Medium | Early variety, chitting, March planting, fixed watering stop. Buffer to 18 June. | Growing & care lead |
+| RSK-05 *(revised)* | **Pairs forget visits**, or a group stops caring for its pot | High | Medium | Pair rota on the logbook cover. Class teacher reminder. Weekly IB leader check. BR-11 back-up. Visit completion is reported as a finding. | Growing & care lead |
+| RSK-06 *(revised)* | **Unequal conditions along the 2.1 m row** (ends darker, one end near a window or door draught) | Medium | Medium | R in the middle. Light check at each pot. Reflective card at the ends. Position named as a limitation. | Data lead |
+| RSK-07 | Pests and disease (aphids, fungus gnats, blight) | Medium | Medium | REQ-F-31. Tube waters soil only. Let topsoil dry. | Growing & care lead |
+| RSK-08 | Electrical or water incident | Low | High | REQ-NF-03. One socket away from the water. No floor cables. | Supervising teacher |
+| RSK-09 | Child eats plant parts | Low | High | REQ-NF-01 | Supervising teacher |
+| RSK-10 *(revised)* | A workshop is cancelled (× 2 classes). With only 2 workshops, the impact is high, especially for W1 (planting). | Medium | High | Slots booked by 4 Dec. BR-07 (W1 by 19 Mar, planting not delayed). | Workshop lead |
+| RSK-11 | IB group member unavailable | Medium | Medium | Back-ups. Shared files. | Whole group |
+| RSK-12 | Quiz ceiling effect | Low–Medium | Low | Pilot. BR-06. | Data lead |
+| RSK-13 | Budget overrun | Medium | Medium | Approval before buying. Reuse and borrow. §8.1 savings. | Data & funding lead |
+| RSK-14 | Overwatering (rot, gnats) | Medium | High | Dry test. Stage volumes. Empty trays. Drainage holes. | Growing & care lead |
+| RSK-15 | Drying out in May (children's pots) | Medium | High | 2–3 visits per week. BR-10 bridging visit. BR-11 back-up. | Growing & care lead |
+| RSK-16 | Overheating > 25 °C | Medium | High | ≥ 1 m from radiators. BR-02. Shade in June. | Growing & care lead |
+| RSK-17 *(revised)* | **Space and trip hazards**: a floor-level row along the wall, spills, overhanging leaves, 7 groups visiting a 15 m² room | Medium | Medium | REQ-NF-13 (walkway ≥ 80 cm, mat, no floor cables). REQ-NF-04 (1 group at the row at a time). Weekly tick. | Supervising teacher |
+| ~~RSK-18~~ *(removed)* | ~~Robot arm snags leaves~~: there is no arm in v1.2 | — | — | — | — |
+| RSK-19 *(revised)* | **Competition becomes unkind**, or a group with a poor harvest is upset | Medium | Low–Medium | Awards for every group (F-35). Focus on learning. Harvest results framed as "what we learned". | Workshop lead |
+| RSK-20 *(new)* | **Funding shortfall** at GF (15 Jan) | Medium | High | Ask early (Dec). Several sources. BR-14 scale-down (reuse buckets, borrow, 1 LED bar + window position). Second ask. | Data & funding lead |
+| RSK-21 *(new)* | **Finding 4 double-lesson (2 h) slots** across 2 class timetables, plus IB group workload | Medium | Medium | Book the slots early. One plan per session reused for both classes. All 4 IB members at every session (one per station). BR-07. | Workshop lead |
+| RSK-24 *(new)* | **2-hour sessions are too long** for 11–13 year olds, so attention drops | Medium | Medium | Rotating stations of ≤ 30 min, a 10-min movement break, hands-on activities at every station (NF-05) | Workshop lead |
+| RSK-22 *(new)* | **n = 1 robot over-interpreted** ("robots are better or worse") | High | Low | Analysis shows R against the range of the 6 children's pots and states "demonstration, not proof" (F-22). W2 discussion. | Data lead |
+| RSK-23 *(new)* | **Fundraising issue**: an unauthorised collection, pressure on families, children handling money, or a food-safety problem at the bake sale | Low | High | REQ-F-38, NF-14, BR-15. Headteacher permission. Adults handle money. Allergen labels. | Supervising teacher |
 
 ---
 
 ## 11. Assumptions and Open Questions
 
 ### Assumptions
-- **A-01:** The student group has 4 members (MYP 4/5), each spending about 2 h a week on average.
-- **A-02:** One cohort of 20–25 MYP 1–2 children takes part in all workshops, split into teams of 4–5. With 24 or more children, Team 6 is the data team.
-- **A-03:** The Polish state school calendar applies. The last school day is 25 June 2027. The voivodeship winter holiday dates are confirmed by 4 Dec 2026.
-- **A-04 (revised):** The classroom (about 15 m²) has a spot for the table that is at least 1 m from radiators, has at least 80 cm of free walkway, has a wall socket within cable reach, and has a water tap nearby.
-- **A-05 (revised):** The budget is at most 800 PLN (raised from 600 because of the grow light, timer and servo). The school lends the micro:bit or Arduino and the kitchen scale, and ideally a lab stand and a power bank.
-- **A-06:** The school has a GDPR / RODO-compliant consent form, and the MYP 1–2 teachers know each child's status.
-- **A-07:** English is the language of instruction. Polish versions support children and parents.
-- **A-08:** The caretaker or a physics, design or IT teacher can inspect the electrics.
-- **A-09 (revised):** All 6 class pots use **one** variety ('Vineta' or 'Impresja', whichever certified seed is available first). Take-home tubers are the same variety.
-- **A-10:** The workshop facts (Andean origin, global importance, history) are checked against at least 2 reliable sources listed in `research-guide.md`.
-- **A-11 (new):** Watering volumes and frequencies in BR-09 are starting values from the teacher. They may be adjusted once in agreement with the teacher, if a dry test repeatedly disagrees. Any change applies to **both** groups on the same day.
-- **A-12 (new):** The robot zone (85 × 45 cm) and the 3 group C pots fit on the 100 × 70 cm table, with the drip trays possibly overhanging slightly. Otherwise the C pots go on a second shelf or trolley of the same height under the same light (see OQ-07).
+- **A-01:** The IB student group has 4 members (MYP 4/5), each spending about 2–2.5 h per week.
+- **A-02 *(revised)*:** Class A and Class B have about 15–24 children each (about 30–48 in total), so each class makes 3 groups of 5–8.
+- **A-03:** Polish state school calendar. The last school day is 25 June 2027.
+- **A-04 *(revised)*:** The pots are in **one** classroom of about 15 m², with a free wall section of ≥ 2.1 m that is ≥ 1 m from radiators, has a socket within reach, and has a tap nearby. The class that doesn't use this room can visit it for care visits.
+- **A-05 *(revised)*:** The budget cap is 450 PLN. The micro:bit is borrowed from IT. The scale, thermometer and jug are borrowed. Small stationery comes from school stock.
+- **A-06:** The school has a GDPR / RODO consent form, and the class teachers know each child's consent status.
+- **A-07:** English is the language of instruction, with Polish support.
+- **A-08:** The caretaker or a teacher can inspect the electrics.
+- **A-09 *(revised)*:** All 7 pots use one variety ('Vineta' or 'Impresja').
+- **A-10:** Workshop facts are checked against ≥ 2 sources in `research-guide.md`.
+- **A-11:** The BR-09 volumes are starting values. Any change applies to **all 7 pots** on the same day.
+- ~~**A-12** (table fit)~~: *removed*, because there is no table in v1.2.
+- **A-13 *(new)*:** The fundraising facts as given by the teacher are correct, but must be verified before use: zrzutka.pl is free; a sale among students on school grounds needs only the headteacher's permission and is not a public collection; "Być jak Ignacy" (prizes up to 8,000 zł, open entry, evaluation until 7 May 2027); EkoCzynni closed on 23 Oct 2026.
 
-### Resolved since v1.0
-- ~~OQ-01 covered spot / rain~~: **resolved.** The setup is indoors, so there is no rain or frost.
-- ~~OQ-06 holiday watering~~: **resolved.** The robot covers group R at weekends and in holidays (REQ-F-34). Group C follows BR-10.
+### Resolved
+- ~~OQ-01 covered spot~~: resolved in v1.1 (indoors).
+- ~~OQ-06 holiday watering~~: resolved in v1.1 (REQ-F-34 for R, BR-10 for the children's pots).
+- ~~OQ-07 table fit~~: **closed in v1.2**. The row along a wall replaces the table.
+- ~~OQ-02 budget amount~~: **partly resolved**. The cap is 450 PLN. The teacher still needs to verify prices (see OQ-02b).
 
-### Open Questions (for the supervising teacher)
-- **OQ-02:** What is the exact budget and its source? Is 800 PLN acceptable? Can the school lend a controller, scale, lab stand and power bank?
+### Open questions (for the supervising teacher)
+- **OQ-02b:** Can you verify the §8.1 prices? Is the micro:bit loan from IT confirmed?
 - **OQ-03:** Who is the specialist?
-- **OQ-04:** May the class harvest go home (with the safety note), or is it composted?
+- **OQ-04:** May the harvest go home?
 - **OQ-05:** Is the SA deadline earlier than 25 June?
-- **OQ-07 (new):** Does the 100 × 70 cm table really fit robot zone + 3 C pots + 6 trays (C trays may overhang by about 3 cm), or should a two-level trolley be used?
-- **OQ-08 (new):** When are the winter holidays for this voivodeship in 2027? This affects W2, W3, chitting start and the robot gate on 26 Feb.
-- **OQ-09 (new):** Does school health and safety policy allow a mains grow light on a timer to run unattended overnight and at weekends? If not, the timer window must fit school hours plus a CE "smart" timer, and the light hours are reduced; this changes REQ-F-13.
-- **OQ-10 (new):** Is the school open (staff present) on Friday 28 May 2027, for the BR-10 bridging visit?
+- **OQ-08:** What are the voivodeship's winter-holiday dates in 2027? They affect **the chitting start (1–5 Feb)**, GF and G1 (bench test). They no longer affect any workshop.
+- **OQ-09:** May the mains lights run unattended overnight and at weekends on the timer?
+- **OQ-10:** Is the school open on 28 May 2027 for a bridging visit?
+- **OQ-12 *(new)*:** **Exactly how many children are in Class A and in Class B?** This sets the group sizes, the number of pairs and the attendance base.
+- **OQ-13 *(new)*:** **Can the two classes come to the pots in turns?** In which room are the pots, and how does the other class get access for its 2–3 weekly care visits and for W1 and W2?
+- **OQ-14 *(new)*:** **Which wall, and which sockets?** We need its length (≥ 2.1 m), its distance to radiators and windows, the socket position (≥ 1 m from the water or above it), and whether a low bench or shelf is available or the floor is used.
+- **OQ-15 *(new)*:** Who holds the money: the parents' council account or the school? Who owns the zrzutka.pl page?
+- **OQ-17 *(new)*:** Is there a large room (for example the hall or library) for **joint A+B sessions**? That would reduce 4 sessions to 2.
+- **OQ-16 *(new)*:** Does the school want to join "Być jak Ignacy" (the teacher registers)? Is a participatory-budget round open in 2026/27?
 
 ---
 
-## 12. Validation Status (6 quality checks, re-run for v1.1)
+## 12. Validation Status (6 quality checks, re-run for v1.2)
 
 | Check | Result | Issues found in this revision → how they were resolved |
 |-------|--------|-----------------------------|
-| **Completeness** | PASS | Added the missing flows for the new setup: team rotation and handovers (F-32), take-home tubers (F-33), holiday cover (F-34), plant health (F-31), light and temperature (F-13), housekeeping (NF-13), the watering-stop → harvest rule (BR-09). Every AP action still maps to at least 1 requirement. Every new failure mode has a risk entry (RSK-14…19). |
-| **Consistency** | PASS | All "grow bag / 10–12 bags / frost / rain / 31 Mar / 6–16 Apr / 14–18 Jun" references removed. Unified terms in §3.3. "Handover sheet" (team → team) is kept separate from "handover pack" (to next year). Dates match across all three documents: robot 26 Feb, planting 1–12 Mar, harvest 1–11 Jun (buffer to 18 Jun). |
-| **Clarity** | PASS | New items are quantified: 10 L pots, 70/20/10 mix, 12–14 h light at 40–60 cm, 15–20 °C, more than 25 °C rule, stage volumes, 5–10 min × 2–3 per week, ±20%, 0 drops on leaves, 70% light uniformity, 80 kg load, peek ≤ 2 min. |
-| **Conflicts** | PASS (resolved) | (1) **No-mains rule vs mains grow light**: NF-03 now limits the *robot* to ≤ 6 V DC and allows exactly one inspected, CE-marked mains device away from water. (2) **Watering stop 2 weeks before harvest vs May being the critical stage**: the stop is triggered by yellowing, with a hard stop on 28 May (BR-09). (3) **3 pots per group vs 2 varieties**: one variety only (F-10, A-09). (4) **Peek windows vs green tubers**: BR-12. (5) **Take-home planting in March vs Polish frost**: the guide says plant outdoors after mid-April (F-33). (6) **One light bar vs equal light**: the 70% uniformity check (F-13 d). (7) **Budget 600 vs new light and servo**: cap raised to 800 with a descope order (open for confirmation, OQ-02). (8) **Table size vs plant spread and arm path**: NF-13 supports, A-12 and OQ-07. |
-| **Dependencies** | PASS | DEP-03, 05, 06 re-dated. DEP-11 (teams) and DEP-12 (light) added. Each has a deadline, a contract and a fallback. |
-| **Testability** | PASS | Every REQ-F and REQ-NF, including the new ones, has an observable acceptance criterion linked to evidence in `action-architecture.md` §6 and §8. |
+| **Completeness** | PASS | New flows added: group pot ownership and pair turns (F-32), logbook as the handover tool (BR-11), **2 two-hour workshops per class, W1 and W2** (F-01, cancellation rule BR-07), robot for pot R only (F-15), comparison and competition (F-22, F-35), and the **full funding chain** from plan → asks → permission → secured → thanks → report (F-36…40, NF-14, BR-14/15, DEP-13…15, RSK-20/23). Every AP action, including "acquire the materials", maps to ≥ 1 requirement. |
+| **Consistency** | PASS | Removed terms: "care team", "Team 1–6", "handover sheet", "group C", "servo arm", "100 × 70 table", "6 pots". New unified terms are in §3.3 (group, pair, pot logbook, pot R, children's pots). The coordinator's edits are kept (12–14 h, Vineta/Impresja, robot demo, now in W1). Workshop IDs are W1–W2; W3–W6 are marked removed. The interim S1–S3 labels are gone. The baseline is at the start of W1 (Mar). Chitting is done by the IB group. The dates are the same in all three documents (GF 15 Jan, G1 26 Feb, planting 1–12 Mar, harvest 1–11 Jun, buffer 18 Jun). |
+| **Clarity** | PASS | Everything is quantified: 7 × 10 L, 30 cm spacing, 2.1 m × 35 cm, 2 × 100–120 cm bars, 12–14 h, 40–60 cm, 70% light rule, tuber spread ≤ 15 g, 2–3 visits of 5–10 min, ≥ 80% visits, ≥ 90% IB checks, 450 PLN, GF 15 Jan, thank-you within 10 school days, 1 group at the row at a time. |
+| **Conflicts** | PASS (resolved) | (1) **The teacher's 250–450 PLN estimate vs the sum of upper ends (545 PLN)**: the cap stays at 450, and ≥ 95 PLN must be saved through reuse or borrowing (§8.1). (2) **Reused opaque buckets vs peek windows**: all 7 pots must be the same type, and peeks are dropped if they are opaque (F-09, F-21, BR-12). (3) **Window-wall scale-down vs the temperature and light rules**: allowed only if NF-13, F-13 d and BR-02 are met (BR-14). (4) **n = 1 robot vs drawing conclusions**: framed as a demonstration, compared against the range of the children's pots (F-22). (5) **A 15 m² room vs 7 groups at W1/W2**: groups come in turns, 1 at a time, while others are at stations (NF-04). (5b) **2-hour sessions vs the attention span of 11–13 year olds**: stations ≤ 30 min plus a break (NF-05, RSK-24). (5c) **No workshops between March and June vs earthing up and measuring**: these move into supervised care visits and Monday heights (F-12, F-21). (5d) **Baseline at W1 vs the theory delivered in W1**: the quiz is taken first, before any teaching (F-04). (6) **A prize that arrives late (7 May) vs needing money by 15 Jan**: it is excluded from GF (F-37). (7) **Bake sale food vs the plant safety rule**: kept separate and labelled for allergens (NF-01, NF-14). |
+| **Dependencies** | PASS | DEP-02, 03, 04, 11, 12 revised. DEP-13 (permission), DEP-14 (council) and DEP-15 (micro:bit) added. Each has a deadline, a "delivered" definition and a fallback. |
+| **Testability** | PASS | Every new or revised requirement has an observable criterion with evidence (logbooks, funding tracker, permission letter, thank-you list, spending report, selection sheet, light-check sheet). |

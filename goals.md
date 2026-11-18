@@ -1,41 +1,46 @@
 # Goals: Potato-Growing Service as Action Project
 
 **Project:** Educating children about food security and sustainable farming through a semester-long potato-growing project.
-**Version:** 1.1, 18 Nov 2026 (indoor 6-pot setup, care-team rotation, robot by end of February, harvest in early June). Read this together with `requirements.md`, `action-architecture.md`, `workshop-plan.md` and `research-guide.md`.
+**Version:** 1.2, 18 Nov 2026. Read it together with `requirements.md`, `action-architecture.md`, `workshop-plan.md` and `research-guide.md`.
 
-### Change Log v1.0 → v1.1
-- O-2 rewritten for **6 indoor pots** with an expected yield of about 0.3–0.5 kg per pot. A yield target has been added.
-- O-5: robot deadline is now **26 Feb 2027**, and **water productivity** has been added.
-- O-4: harvest window is now **1–11 Jun 2027** (buffer to 18 Jun).
-- New **O-9: care-team rotation and handover sheets**. New **O-10: take-home tubers / community reach**.
-- SA outcomes, global contexts, SDGs, metrics and checkpoints have been updated to match.
+### Change Log v1.1 → v1.2
+- **O-1 *(revised)*:** **3 two-hour sessions per class** (S1 Feb, S2 Mar, S3 Jun), so **6 of 6 sessions** in total. With the 2-session fallback the count is **4 of 4**. W4–W6 are removed.
+- **O-2 *(revised)*:** **7 pots** (A1–A3, R, B1–B3). Yield target ≥ 2.1 kg (expected about 2–3.5 kg).
+- **O-3 *(revised)*:** the baseline quiz moves from December to **S1 (February)**.
+- **O-4 *(revised)*:** harvest at **S3**, with **group presentations** and an **award for every group**.
+- **O-5 *(revised)*:** **fixed robot**, pot R only, ready by 26 Feb. Comparison of R against the **mean and range of the 6 children's pots**. **n = 1 is a demonstration**.
+- **O-9 *(revised)*:** **group pot ownership + pair turns + logbooks + weekly IB check** replaces the monthly team rotation.
+- **O-10 *(revised, Could)*:** take-home is now optional, for spare tubers only.
+- **O-11 *(new)*:** **fundraising**. Its SA mapping covers initiative and planning.
+- Metrics, SA mapping and reflection checkpoints are updated. December and January are IB-group-only time.
 
 ---
 
 ## 1. Aim
 
-> **By mid-June 2027, MYP 1–2 students will have chitted their own seed potatoes, planted and cared for class potatoes indoors in rotating teams, and harvested them. They will be able to explain how a potato grows and why growing food matters for food security. They will also have tested whether changing human carers or a consistent watering robot grows potatoes better.**
+> **By mid-June 2027, two MYP 1–2 classes, in six groups that each own a potato pot, will have chitted, chosen, planted, cared for and harvested their own potatoes indoors. They will be able to explain how a potato grows and why growing food matters for food security. They will also have compared their care with a simple watering robot. The IB student group will have raised the materials needed to make this happen.**
 
-In the students' words (Action Proposal): *"The goal is to have more children learn about how potatoes or similar crops are grown, how to grow such plants and how to harvest them."*
+In the students' words (Action Proposal): *"The goal is to have more children learn about how potatoes or similar crops are grown, how to grow such plants and how to harvest them,"* and *"figure out a way to acquire the materials required for the workshops and the robot."*
 
 ---
 
 ## 2. SMART Objectives
 
-Each objective has a **target** and a **minimum** (the lowest result that still counts as success).
+Each objective has a **target** and a **minimum**. The minimum is the lowest result that still counts as success.
 
 | ID | Objective (Specific) | Measurable target / minimum | Measurement method | Achievable because… | Relevant to | Time-bound | Reqs |
 |----|----|----|----|----|----|----|----|
-| **O-1** | Deliver interactive potato workshops to one MYP 1–2 cohort | **Target:** 6 workshops of 30–40 min, with average attendance of at least 80%. **Minimum:** 5 (one merged under BR-07). | Register + timings | One session a month, dates agreed early, plans in `workshop-plan.md` | Need: practical knowledge | W1 Dec 2026 … W6 by 18 Jun 2027 | F-01…03 |
-| **O-2** | Children grow potatoes indoors from seed tuber to harvest | **Target:** 6 of 6 pots planted 1–12 Mar 2027. 6 of 6 pots yield more than 0 g. **Total harvest of at least 1.8 kg** (0.3 kg per pot × 6; expected about 2–3 kg). **Minimum:** 6 pots planted, at least 5 of 6 pots yield more than 0 g, and every pot weighed. | Planting record + harvest table | Very early variety, chitting, grow light, temperature control, stage watering | Need: how to grow your own food | Planting by 12 Mar. Harvest by 18 Jun 2027. | F-09…14, F-31 |
-| **O-3** | Increase children's knowledge of potato growing and food security | **Target:** mean post-quiz score at least **30% higher** than the mean pre-quiz score (relative gain on the 8-question quiz, matched pairs only). If the pre-quiz mean is above 6.15/8, the target becomes post-quiz mean of at least 7.0/8 (BR-06). **Minimum:** at least 70% of matched children improve by 1 point or more. | Coded pre (W1) and post (W6) quiz | Quiz checked by an MYP 1–2 teacher. Each item taught in at least 1 workshop. | Goal: more children learn | W1 Dec → W6 Jun | F-04, NF-11 |
-| **O-4** | Hold a harvest event with weighed, recorded and presented yields | **Target and minimum:** 6 of 6 pots harvested and weighed (g, tuber count, green count). Results poster presented by Team 5 in W6. | Harvest table, poster, W6 plan | Kitchen scale, template, Team 5 prepared | Demonstration stage | 1–11 Jun 2027 (buffer to 18 Jun) | F-14, F-26 |
-| **O-5** | Build a working watering robot and compare it with children's care | **Target:** the servo-arm robot passes the 7-day bench test by **26 Feb 2027**. It waters R1–R3 automatically on at least 90% of days from planting to the watering stop, **including weekends and Easter**. A full comparison is done: height, water used, yield, and **water productivity (g per L)** per group. **Minimum:** bench test passed by 26 Feb, **or** a BR-03 fallback declared by 26 Feb, **and** the full comparison analysed with at least 2 limitations. | Bench-test log, robot log, reservoir log, data sheet, analysis | Static version built first, then the arm. Spares. Reference design. | Global context: Scientific & Technical Innovation | Robot by 26 Feb. Comparison by 18 Jun 2027. | F-15…23, F-34 |
-| **O-6** *(stretch)* | Record and publish a specialist interview | **Target:** 10–20 min interview, at least 6 questions (at least 2 from children), subtitled, published. **Minimum:** may be dropped. | Consent, recording, URL | Several possible specialists (OQ-03) | AP action | By 31 May 2027 | F-24, F-25 |
-| **O-7** | Reflect, document and hand over to next year | **Target:** at least 6 on-time group reflections. At least 7 monthly journal entries per member. Final SA presentation given. Handover pack complete. **Minimum:** the same, except the handover pack may be a draft. | Journal, deck, handover folder | Fixed routine after each session | IB SA requirements | By 25 Jun 2027 | F-27…30 |
-| **O-8** | Learning goes both ways | **Target:** feedback collected in 6 of 6 sessions. **At least 2 documented changes** made because of children's feedback or handover-sheet tips. Post-survey "I would like to grow food again" mean of at least 4.0/5. **Minimum:** at least 2 changes. | Exit feedback, handover sheets, change log, survey | Short exit activity. Handover sheet has a "tip" box. | Two-way learning (LO-5) | Dec–Jun | F-05, F-08 |
-| **O-9** *(new)* | Every child takes real responsibility for the plants in a rotating care team | **Target:** **100%** of the cohort assigned to a team. **4 of 4 handover sheets** passed on time (within 3 school days of the month change). Care teams complete **at least 80%** of planned C visits. **Minimum:** 100% assigned, 4 handover sheets (late ones written per BR-11), at least 70% of visits. | Team list, rota vs care log, handover sheets | Short visits (5–10 min) with a picture care card. Group back-up. | Need: practical skills. Experiment variable (changing carers). | Feb–Jun 2027 | F-11, F-32, NF-06 |
-| **O-10** *(new, Should)* | Extend learning into children's homes (community reach) | **Target:** at least 90% of children present at W3 chit their own tuber. **All non-selected tubers go home** with a bilingual parent guide. **At least 25% of families report back** (photo, drawing or note) by 25 Jun. **Minimum:** at least 90% chit, and every take-home tuber has a guide. | Tuber list, take-home list, report-back count (with consent) | Cheap tubers. A simple guide. Report-back is optional and easy. | Goal: more children learn, beyond school. SDG 2/12. | W3 (Feb) → 25 Jun 2027 | F-07, F-33, NF-01 |
+| **O-1** *(revised)* | Deliver interactive 2-hour workshop sessions to both MYP 1–2 classes | **Target:** **6 of 6 two-hour sessions** (S1, S2, S3 × Class A and Class B; or 3 joint sessions in a large room). Each lasts 110–130 min with ≥ 3 stations. Average attendance ≥ 80%. **Minimum (2-session fallback, BR-16):** **4 of 4 sessions** (merged S1+S2, and S3, for each class), or 5 of 5 if only one class falls back. | Registers + timings | Slots booked by 4 Dec. One plan reused for both classes. 4 IB members cover 3 stations + 1 floater. | Need: practical knowledge | S1 1–12 Feb, S2 1–12 Mar, S3 1–11 Jun 2027 (buffer to 18 Jun) | F-01…03, NF-06 |
+| **O-2** *(revised)* | Children grow potatoes indoors, from seed tuber to harvest | **Target:** 7 of 7 pots planted 1–12 Mar 2027. 7 of 7 pots yield more than 0 g. **Total harvest ≥ 2.1 kg** (0.3 kg × 7; expected about 2–3.5 kg). **Minimum:** 7 pots planted, ≥ 6 of 7 pots yield more than 0 g, and every pot is weighed. | Planting record + harvest table | Early variety, chitting, 2 LED bars at 12–14 h, stage watering, weekly IB check | Need: how to grow your own food | Planting by 12 Mar. Harvest by 18 Jun 2027. | F-09…14, F-31 |
+| **O-3** *(revised)* | Increase children's knowledge of potato growing and food security | **Target:** the mean post-quiz score is **≥ 30% higher** than the mean pre-quiz score (relative gain, 8-question quiz, matched pairs, pooled across both classes, also reported per class). If the pre-quiz mean is above 6.15/8, the target becomes a post-quiz mean of at least 7.0/8 (BR-06). **Minimum:** ≥ 70% of matched children improve by ≥ 1 point. | Coded pre-quiz (**S1**, or merged S2 in the fallback) and post-quiz (**S3**) | Quiz checked by an MYP 1–2 teacher. Every item is covered at a station. | Goal: more children learn | Feb 2027 → Jun 2027 | F-04, NF-11 |
+| **O-4** *(revised)* | Hold a harvest and results session with weighed, recorded and presented yields | **Target and minimum:** 7 of 7 pots harvested and weighed (g, tuber count, green count). Pot R harvested in front of each class. **6 of 6 group presentations.** **Every group receives ≥ 1 award.** | Harvest table, S3 plan, award list | Templates and the logbook data are ready beforehand | Demonstration stage | S3, 1–11 Jun 2027 (buffer to 18 Jun) | F-14, F-23, F-26, F-35 |
+| **O-5** *(revised)* | Build a working fixed watering robot and compare it with children's care | **Target:** the robot passes the 7-day bench test by **26 Feb 2027**. It waters R automatically on ≥ 90% of days from planting to the watering stop, **including weekends and Easter**. R is compared with the **mean and range of the 6 children's pots** for height, water (L), yield (g), tubers and **water productivity (g/L)**. The conclusion states **"n = 1: demonstration, not proof"**. **Minimum:** bench test passed, **or** BR-03 declared by 26 Feb, **and** the comparison done with the n = 1 statement plus ≥ 2 other limitations. | Bench-test log, R logbook, data sheet, analysis | Simple design with no moving parts. Borrowed micro:bit. A prototype is ready for S1. | Global context: Scientific & Technical Innovation | Robot by 26 Feb. Comparison by 18 Jun 2027. | F-15…23, F-34 |
+| **O-6** *(stretch)* | Record a specialist interview and show it to the children | **Target:** a 10–20 min interview with ≥ 6 questions (≥ 2 from children), subtitled, **shown at the S3 station**, and published if consent allows. **Minimum:** may be dropped. If so, S3 uses alternative material. | Consent, recording, S3 plan, URL | Several possible specialists (OQ-03) | AP action | Recorded and published by 31 May 2027 | F-24, F-25 |
+| **O-7** *(revised)* | Reflect, document and hand over | **Target:** ≥ 6 session reflections (one per run) + 4 monthly reflections (Dec, Jan, Apr, May), all on time. ≥ 7 monthly journal entries per member. Final SA presentation given. Handover pack complete. **Minimum:** the same, with 4 session reflections in the fallback, and the handover pack allowed as a draft. | Journal, deck, folder | Fixed reflection routine | IB SA requirements | By 25 Jun 2027 | F-27…30 |
+| **O-8** | Learning goes both ways | **Target:** feedback in 6 of 6 sessions (4 of 4 in the fallback). **≥ 2 documented changes** from children's feedback or logbook notes. Post-survey "I would like to grow food again" mean ≥ 4.0/5. **Minimum:** ≥ 2 changes. | Feedback, logbooks, change log, survey | 5-min feedback at every session. Logbook "notes" box. | Two-way learning (LO-5) | Feb–Jun 2027 | F-05, F-08 |
+| **O-9** *(revised: was team rotation)* | Every group takes real responsibility for its own pot | **Target:** **100%** of children in both classes are in a group and a pair. **6 of 6 groups** log ≥ 80% of their planned care visits. ≥ 2 supervised earthing-up entries per pot. **IB weekly check signed for ≥ 90% of weeks** in all 7 logbooks. **Minimum:** 100% assigned, ≥ 70% of visits logged per group, and every missed-visit gap handled under BR-11. | Group and pair list, logbooks, IB signatures | Short visits (5–10 min) in pairs. Picture care card. Weekly IB check and back-up. | Need: practical skills. Experiment variable (rotating pairs vs a consistent robot). | Mar–Jun 2027 | F-11, F-12, F-32, NF-06 |
+| **O-10** *(revised, Could)* | Extend learning into homes | **Target:** every spare tuber that goes home (at S2) comes with a bilingual parent guide. ≥ 25% of the families who took one report back by 25 Jun. **Minimum:** 100% of take-home tubers come with a guide. | Take-home list, report-back count (with consent) | Spare tubers are a by-product of choosing the best tuber | Community reach, SDG 2/12 | S2 → 25 Jun 2027 | F-33, NF-01 |
+| **O-11** *(new)* | **Acquire the materials**: plan and run fundraising that covers the budget, ethically and legally | **Target:** funding plan approved **by 4 Dec 2026**. **Secured cash + in-kind ≥ planned spend (≤ 450 PLN) by 15 Jan 2027 (GF)**, from **≥ 2 different source types** (for example the parents' council + a donation, or a sale). **100% of purchases have receipts.** **100% of donors thanked within 10 school days.** **Spending report by 25 Jun 2027.** **0 fundraising rule breaches** (permission, adults handle money, no pressure). **Minimum:** if short at GF, the BR-14 scale-down plan is fully funded by 15 Jan (fully funded ≥ scaled-down spend), with the same receipt, thanks and report rules. | Funding tracker, confirmations, permission letter, receipts, thank-you log, spending report | Ask early (December). Several sources. Borrow and reuse first. A clear scale-down plan. | AP action: *"figure out a way to acquire the materials"*. LO-2, LO-3, LO-7. | 4 Dec 2026 → 15 Jan 2027 → 25 Jun 2027 | F-36…40, NF-07, NF-14 |
 
 ---
 
@@ -43,15 +48,15 @@ Each objective has a **target** and a **minimum** (the lowest result that still 
 
 | # | SA learning outcome | How this project shows it | Objectives | Evidence |
 |---|---|---|---|---|
-| LO-1 | **Become more aware of their own strengths and areas for growth** | Each member reflects on their role, for example teaching, coding the servo arm, or leading younger teams | O-7 | Reflections, role self-assessment at G1 and G4 |
-| LO-2 | **Undertake challenges that develop new skills** | Building and coding a servo-arm robot. Indoor growing with grow lights. Teaching 11–13 year olds. Running a fair test. | O-2, O-5 | Robot log, set-up logs, plans, charts |
-| LO-3 | **Discuss, evaluate and plan student-initiated activities** | The students wrote the AP. They plan sessions and team rotations, and adjust them after reflections and handover sheets. | O-1, O-7, O-8 | AP, plans, change log |
-| LO-4 | **Persevere in action** | A 7-month project with a tight robot deadline, fallbacks, and plant problems such as light, water and pests | O-2, O-5, O-7 | Failure log (§7 of the architecture), bench-test retries |
-| LO-5 | **Work collaboratively with others** | Group roles with back-ups. Coordinating 5–6 children's teams and their handovers. Working with teachers, families and the specialist. | O-8, O-9, O-10 | RACI, handover sheets, team rota |
-| LO-6 | **Develop international-mindedness through global engagement, multilingualism and intercultural understanding** | The potato's journey (Andes → Europe → Poland). Food security worldwide. Bilingual EN/PL materials and parent guide. | O-1, O-3, O-10 | W1 materials, quiz items, bilingual sheets |
-| LO-7 | **Consider the ethical implications of their actions** | Child safety (solanine, electrics, heavy pots). Consent. Fair, anonymous tuber selection. Honest reporting of limits. "Can robots replace farmers?" | O-4, O-5, O-6, O-10 | Safety and consent records, BR-13 sheet, conclusion |
+| LO-1 | **Become more aware of their own strengths and areas for growth** | Reflecting on roles: running a station, coding, leading weekly checks, asking adults for money | O-7, O-11 | Reflections, self-assessment at G0 and G4 |
+| LO-2 | **Undertake challenges that develop new skills** | Building and coding a robot. Indoor growing. Teaching 11–13 year olds in 2-hour station sessions. **Budgeting, writing request letters, presenting to the parents' council, running a sale.** | O-1, O-2, O-5, O-11 | Robot log, plans, **funding letters, budget sheet** |
+| LO-3 | **Discuss, evaluate and plan student-initiated activities** | The students wrote the AP. **The funding plan is student-initiated** (sources, order, deadlines, scale-down). Session plans and stations are adjusted after each run. | O-1, O-7, O-8, **O-11** | AP, **funding plan + tracker**, change log |
+| LO-4 | **Persevere in action** | A 7-month project with a tight robot gate, a funding gate, possible "no" answers from sponsors, the fallbacks, and plant problems | O-2, O-5, O-7, O-11 | Failure log, funding tracker (asks vs answers), bench-test retries |
+| LO-5 | **Work collaboratively with others** | Group roles. Coordinating 6 groups across 2 classes. Working with class teachers, the IT department, the parents' council, a garden centre and the specialist. Two-way learning. | O-8, O-9, O-11 | RACI, logbooks, meeting notes, thank-you list |
+| LO-6 | **Develop international-mindedness through global engagement, multilingualism and intercultural understanding** | The potato's journey (Andes → Europe → Poland). Food security and SDG 2. Bilingual EN/PL materials, guide and crowdfunding text. | O-1, O-3, O-10 | S1 station materials, quiz items, bilingual sheets |
+| LO-7 | **Consider the ethical implications of their actions** | Child safety. Consent. Fair tuber selection. **Honest n = 1 reporting.** Kind competition. **Fundraising ethics:** voluntary giving, no public collection, adults handle money, transparent spending report. | O-4, O-5, O-6, **O-11** | Safety and consent records, conclusion, award list, **permission letter, spending report** |
 
-**IPARD:** Investigation (Nov–Dec, `research-guide.md`, pre-quiz) → Preparation (Dec–Feb: plans, robot, materials) → Action (Dec–Jun: workshops, chitting, care teams) → Reflection (after every session and at G0–G4) → Demonstration (W6 harvest, final presentation, interview, family report-backs).
+**IPARD:** Investigation (Nov–Jan, IB only: research, needs, funding sources) → Preparation (Dec–Feb, IB only: funding, robot, materials, plans) → Action (S1–S3 and care visits Feb–Jun) → Reflection (after every session, monthly in months without sessions, and at gates G0, GF, G1–G4) → Demonstration (S3 results and group presentations, final presentation, spending report, interview).
 
 ---
 
@@ -60,18 +65,18 @@ Each objective has a **target** and a **minimum** (the lowest result that still 
 ### 4.1 Globalisation and Sustainability
 - **Exploration:** *How do people grow and get food, and how can it be done sustainably?*
 - **Why it fits:**
-  - The potato is a **globalised crop**. It came from the Andes and is now a staple in many countries, including Poland (W1; facts checked in `research-guide.md`).
-  - **Food security:** depending on one crop is risky (for example the Irish famine of the 1840s). Knowing how to grow food builds resilience. The AP says *"growing our own food could be useful"*.
-  - **Sustainability:** reusable pots, light and robot. Measured water use and **water productivity**. Leftover compost shared or reused. Families grow the take-home tubers, so the knowledge spreads beyond school.
+  - The potato is a **globalised crop**. It came from the Andes and is now a staple in Poland. This is the S1 station on the potato's journey and food security (facts are in `research-guide.md`).
+  - **Food security:** relying on one crop is risky (for example the Irish famine of the 1840s). Growing your own food builds resilience. The AP says *"growing our own food could be useful"*.
+  - **Sustainability:** reused food-grade buckets, borrowed equipment, measured **water productivity (g/L)**, composted soil, and equipment kept for next year. The funding plan puts **reuse and borrowing before buying**.
 
 ### 4.2 Scientific and Technical Innovation
 - **Exploration:** *Can technology help people grow food, and what are its limits?*
 - **Why it fits:**
-  - **Controlled-environment growing**: growing food indoors under LED light is how vertical farms work. Children see it at small scale.
-  - The **servo-arm watering robot** is a model of "smart" precision irrigation. It uses the same dry test as the children, but never forgets, works weekends, and never changes carer.
-  - The **fair test** compares consistent automation with changing human teams. It ends with the question "Is the robot a better gardener? What can people notice that the robot can't (aphids, yellow leaves)?"
+  - **Controlled-environment growing:** LED lights on a timer, the same idea as vertical farms, at classroom scale.
+  - A **sensor-based watering robot** is a model of "smart irrigation". It uses the same dry-test rule as the children, but never forgets and works at weekends.
+  - A **fair comparison** with an honest **n = 1** caveat, and the discussion "What can people notice that the robot can't?" These teach the strengths and limits of the scientific method.
 
-**How the two connect:** sustainability asks *what* we need: secure food grown with little waste. Innovation asks *how* technology can help, and where humans are still needed.
+**How they connect:** sustainability asks *what* we need: secure food grown with little waste. Innovation asks *how* technology can help, and where humans are still needed.
 
 ---
 
@@ -79,10 +84,10 @@ Each objective has a **target** and a **minimum** (the lowest result that still 
 
 | SDG | Relevant target | Contribution | Objectives |
 |---|---|---|---|
-| **SDG 2: Zero Hunger** | 2.4: sustainable food production | Full growing cycle of a staple crop. Food security discussion. Home growing. | O-2, O-3, O-4, O-10 |
-| **SDG 4: Quality Education** | 4.7: education for sustainable development | Hands-on, inquiry-based, peer-led learning with measured gains | O-1, O-3, O-8, O-9 |
-| **SDG 9: Industry, Innovation and Infrastructure** | 9.5: science and technology capability | A student-built robot, controlled-environment growing, a fair test, design handed over | O-5, O-7 |
-| **SDG 12: Responsible Consumption and Production** | 12.8: awareness for sustainable lifestyles. 12.3: food waste. | Water productivity measured. Reuse. Respect for food that took months to grow. | O-2, O-5, O-10 |
+| **SDG 2 Zero Hunger** | 2.4 sustainable food production | Full growing cycle of a staple crop. Food-security station. Home growing. | O-2, O-3, O-4, O-10 |
+| **SDG 4 Quality Education** | 4.7 education for sustainable development | Hands-on, peer-led station learning. Measured knowledge gain. | O-1, O-3, O-8, O-9 |
+| **SDG 9 Industry, Innovation and Infrastructure** | 9.5 science and technology capability | A student-built robot, controlled-environment growing, a fair test | O-5, O-7 |
+| **SDG 12 Responsible Consumption and Production** | 12.8 awareness. 12.3 less food waste. | Water productivity. Reuse before buying. Respect for food that took months to grow. | O-2, O-5, O-11 |
 
 ---
 
@@ -90,29 +95,38 @@ Each objective has a **target** and a **minimum** (the lowest result that still 
 
 | Metric | Target | Minimum | Source | When |
 |---|---|---|---|---|
-| Workshops delivered | 6 | 5 | Register | After each session |
-| Average attendance | ≥ 80% | ≥ 65% | Register | After W6 |
-| Children who chit their own tuber | ≥ 90% of those present at W3 | ≥ 90% | Tuber list | W3 |
-| Pots planted | 6 by 12 Mar | 6 | Planting record | W4 |
-| Pots with harvest > 0 g | 6 / 6 | 5 / 6 | Harvest table | W6 |
-| Total harvest | ≥ 1.8 kg (expected 2–3 kg) | all 6 pots weighed | Harvest table | W6 |
-| Quiz gain (matched) | ≥ 30% relative (or post ≥ 7.0/8) | ≥ 70% of children +1 point | Quiz | W1 / W6 |
-| Robot ready | bench test passed by 26 Feb | fallback declared by 26 Feb | Bench-test log | G1 |
-| Robot uptime (all days incl. weekends, planting → watering stop) | ≥ 90% | downtime logged + fallback used | Robot + reservoir log | Weekly |
-| Water productivity per group | calculated (g/L) for R and C | calculated | Analysis | June |
-| Care-visit completion (group C) | ≥ 80% | ≥ 70% | Rota vs log | Monthly |
-| Handover sheets on time | 4 / 4 | 4 / 4 (late ones written per BR-11) | Team folder | Each month change |
+| **Sessions delivered** | **6 of 6 two-hour sessions** (or 3 of 3 joint) | **4 of 4** (fallback) | Registers | After each session |
+| Session length | 110–130 min, ≥ 3 stations | same | Timings | Each session |
+| Average attendance | ≥ 80% | ≥ 65% | Registers | After S3 |
+| Children in a group and a pair | 100% | 100% | Group list | S1 |
+| Tubers chitted and labelled | 21 (6 × 3 + 3) | 21 | Logbooks / IB (fallback) | S1 |
+| Pots planted | 7 by 12 Mar | 7 | Planting record | S2 |
+| Pots with harvest > 0 g | 7 of 7 | 6 of 7 | Harvest table | S3 |
+| Total harvest | ≥ 2.1 kg (expected 2–3.5 kg) | all 7 pots weighed | Harvest table | S3 |
+| Quiz gain (matched) | ≥ 30% relative (or post-quiz ≥ 7.0/8) | ≥ 70% of children improve by 1 point | Quiz | S1 / S3 |
+| Robot ready | Bench test passed by 26 Feb | BR-03 declared by 26 Feb | Bench-test log | G1 |
+| Robot uptime (all days) | ≥ 90% | downtime logged | R logbook | Weekly |
+| Water productivity | g/L for R and each children's pot | calculated | Analysis | June |
+| Care-visit completion per group | ≥ 80% | ≥ 70% | Logbooks | Monthly |
+| IB weekly check | ≥ 90% of weeks, 7 logbooks | gaps handled (BR-11) | Signatures | Weekly |
+| Supervised earthing up | ≥ 2 per pot | ≥ 2 per pot | Logbooks | Apr–May |
+| Mid-point wall chart | posted by 30 Apr, updated every 2 weeks | posted | Photo | Apr–May |
 | Light uniformity | weakest pot ≥ 70% of strongest | adjusted when below | Light check | Monthly |
-| Temperature in range | ≥ 90% of readings 15–25 °C | every reading > 25 °C has a BR-02 action | Temperature log | Every visit |
-| Safety incidents | 0 | 0 | Session and visit check | Ongoing |
-| Consent breaches | 0 | 0 | Consent check | Ongoing |
+| Temperature in range | ≥ 90% of readings 15–25 °C | every reading above 25 °C has an action | Log | Weekly |
+| Group presentations | 6 of 6 | 6 of 6 | S3 plan | S3 |
+| Awards | every group ≥ 1 | every group ≥ 1 | Award list | S3 |
+| **Funding secured by GF** | ≥ planned spend (≤ 450 PLN), ≥ 2 source types | ≥ scaled-down spend (BR-14) | Funding tracker | 15 Jan 2027 |
+| **Spend within cap** | ≤ 450 PLN | ≤ 450 PLN | Budget + receipts | Monthly |
+| **Donors thanked** | 100% within 10 school days | 100% | Thank-you log | Ongoing |
+| **Spending report** | shared by 25 Jun | shared by 25 Jun | Report | G4 |
+| **Fundraising rule breaches** | 0 | 0 | Permission, cash counts | Ongoing |
+| Safety incidents / consent breaches | 0 / 0 | 0 / 0 | Checks | Ongoing |
 | Changes from children's input | ≥ 2 | 2 | Change log | Ongoing |
-| Family report-backs | ≥ 25% of take-home tubers | not required | Report-back count | 25 Jun |
-| "I would like to grow food again" | mean ≥ 4.0 / 5 | ≥ 3.5 / 5 | Survey | W6 |
-| MYP 1–2 teacher feedback | "good" or better on ≥ 4 of 5 questions | ≥ 3 of 5 | Feedback form | After W3 and W6 |
-| Reflections on time | 6 / 6 | 6 / 6 | Journal | After each session |
-| Budget | ≤ 800 PLN | ≤ approved amount | Budget sheet | Monthly |
-| Interview published *(stretch)* | by 31 May | — | URL | 31 May |
+| Family report-backs *(Could)* | ≥ 25% of take-home families | — | Count | 25 Jun |
+| "I would like to grow food again" | mean ≥ 4.0/5 | ≥ 3.5/5 | Survey | S3 |
+| MYP 1–2 teacher feedback | "good" or better on ≥ 4 of 5 questions | ≥ 3 of 5 | Feedback form | After S1 and S3 |
+| Reflections on time | 6 session + 4 monthly | 4 session + 4 monthly (fallback) | Journal | Ongoing |
+| Interview *(stretch)* | shown at S3 and published by 31 May | — | URL / plan | S3 |
 
 ---
 
@@ -120,39 +134,42 @@ Each objective has a **target** and a **minimum** (the lowest result that still 
 
 | Checkpoint | Date | Guiding questions | Output |
 |---|---|---|---|
-| **R0: Start (G0)** | by 4 Dec 2026 | What do we know? Which skills do we need (servo coding, indoor growing, teaching)? What worries us? | Starting-point entry + self-assessment (LO-1) |
-| **After every workshop** | ≤ 3 school days | What went well? What will we change? What did the children (and their handover sheets) teach us? | Group reflection + change log (LO-3, LO-5) |
-| **R1: Robot gate (G1)** | 26 Feb 2027 | Does the arm work? If not, what did we learn, and which fallback do we choose? | Robot reflection (LO-2, LO-4) |
-| **R2: Planting (G2)** | by 12 Mar 2027 | Was the selection fair? Is our test fair (pairing, light check)? Are the safety and electrics in order? | Experiment-design reflection (LO-7) |
-| **R3: Mid-season** | end of April 2027 | How are the team handovers going? Are the light and temperature OK? Robot vs children so far? | Interim review + adjustments |
-| **R4: Critical stage** | end of May 2027 | Did the C pots dry out in May? When do we stop watering (BR-09)? | Stage decision + reflection (LO-4) |
-| **R5: Harvest (G3)** | by 18 Jun 2027 | Did we meet the objectives? Consistent robot vs changing teams: what did we find, and how sure are we? | Results reflection with limitations (LO-7) |
-| **R6: Final (G4)** | by 25 Jun 2027 | How did we grow? What is our impact, in class and in homes? What should next year's group change? | Final reflection + lessons learned (LO-1, LO-6) |
+| **R0: Start (G0)** | by 4 Dec 2026 | What do we know? Which skills do we need: coding, teaching, **budgeting, asking for support**? What worries us? | Starting-point entry + self-assessment (LO-1) |
+| **RF: Funding gate (GF)** *(new)* | 15 Jan 2027 | Did our asks work? What did we learn from any "no"? Were we fair and transparent? Do we need the scale-down? | Funding reflection (LO-3, LO-4, LO-7) |
+| **Monthly (Dec, Jan, Apr, May)** | end of each month | What did we achieve without the children present? What's next? | Monthly reflection |
+| **After each session run** | ≤ 3 school days | How did the stations work? Was 2 hours too long? What did the children teach us? | Session reflection + change log (LO-3, LO-5) |
+| **R1: Robot gate (G1)** | 26 Feb 2027 | Does the robot work? If not, what did we learn? | Robot reflection (LO-2, LO-4) |
+| **R2: Planting (G2)** | by 12 Mar 2027 | Was the selection fair and the tubers matched? Are the safety measures and electrics in order? | Experiment-design reflection (LO-7) |
+| **R3: Mid-point** | 30 Apr 2027 (wall chart) | How are the pairs and logbooks working? Which pots lag behind, and why? Robot vs children so far? | Interim review + adjustments |
+| **R4: Critical stage** | end of May 2027 | Did any pots dry out in May? When do we stop watering (BR-09)? | Stage decision + reflection (LO-4) |
+| **R5: Harvest (G3)** | by 18 Jun 2027 | Did we meet the objectives? What does n = 1 allow us to say, and what not? | Results reflection with limitations (LO-7) |
+| **R6: Final (G4)** | by 25 Jun 2027 | How did we grow? What was our impact? Was the money well used? What should next year change (including the funding calendar, e.g. EkoCzynni)? | Final reflection + spending report + lessons learned (LO-1, LO-6) |
 
 ---
 
 ## 8. Assumptions and Open Questions
 
-- **A-G-01:** "≥ 30% improvement" means a relative gain in the matched-pairs mean (for example 4.0 → at least 5.2). The percentage-point alternative would be at least +2.4 points (OQ-G-01).
-- **A-G-02:** The cohort is 20–25 children. Attendance and team percentages use the W1 cohort list.
-- **A-G-03 (revised):** The yield target (at least 1.8 kg) uses the lower end of the teacher's expected 0.3–0.5 kg per pot. Indoor yields vary, so the minimum is about complete, honest recording.
-- **A-G-04:** The MYP 1–2 teacher feedback form (5 questions, rated poor / fair / good / very good) is created by the data lead before W3.
-- **A-G-05:** SDG targets are from the UN 2030 Agenda. The SA outcomes are the seven in *MYP: From principles into practice*. Students check the wording in the school's MYP guide (see `research-guide.md`).
-- **A-G-06 (new):** Family report-backs are voluntary. The 25% target does not pressure families, and photos are used only with consent.
-- **OQ-G-01:** Should the quiz target use relative gain or percentage points?
-- **OQ-G-02:** Does the school want a public Demonstration, such as a newsletter article or exhibition table?
-- **OQ-11 (new):** Can the W6 harvest celebration be open to parents or other classes? This affects consent and space in a 15 m² room.
-- Shared open questions (budget, table fit, winter holidays, overnight grow-light policy, 28 May bridging visit) are in `requirements.md` §11.
+- **A-G-01:** "≥ 30% improvement" means a relative gain in the matched-pairs mean (for example 4.0 → ≥ 5.2). The alternative would be ≥ +2.4 points (OQ-G-01).
+- **A-G-02 *(revised)*:** Two classes of about 15–24 children each (about 30–48 in total). Percentages are based on the S1 group lists.
+- **A-G-03 *(revised)*:** The yield target (≥ 2.1 kg) uses the low end of 0.3–0.5 kg per pot × 7. Indoor yields vary, so the minimum focuses on honest, complete recording.
+- **A-G-04:** The MYP 1–2 teacher feedback form (5 questions, rated poor / fair / good / very good) is ready before S1.
+- **A-G-05:** SDG targets come from the UN 2030 Agenda. The SA outcomes are the seven in *MYP: From principles into practice*. Check the wording in the school's MYP guide.
+- **A-G-06:** Family report-backs are voluntary.
+- **A-G-07 *(new)*:** "Source types" means distinct kinds of support: parents' council, loan, in-kind donation, school sale, crowdfunding, participatory budget, programme prize. Prize money that arrives after 15 Jan does not count for GF.
+- **OQ-G-01:** Should the quiz target be a relative gain or percentage points?
+- **OQ-G-02:** Should there be a public Demonstration (newsletter, exhibition table)?
+- **OQ-11:** Can S3 be open to parents or donors (to thank them), given the 15 m² room? A joint session would need the large room (OQ-17).
+- The shared open questions (OQ-02b, 03, 04, 05, 08, 09, 10, 12–17) are in `requirements.md` §11.
 
 ---
 
-## 9. Validation Status (re-run for v1.1)
+## 9. Validation Status (re-run for v1.2)
 
 | Check | Result | Notes |
 |---|---|---|
-| Completeness | PASS | Every AP goal and action, and every teacher decision (6 pots, team rotation, take-home tubers, robot by end of February, harvest in early June), has an objective. All 7 SA outcomes, both global contexts and SDGs 2, 4, 9 and 12 are mapped. |
-| Consistency | PASS | Targets match `requirements.md` v1.1: 6 pots, 1–12 Mar planting, 26 Feb robot, 1–11 Jun harvest, 800 PLN budget, 4 handover sheets. |
+| Completeness | PASS | Every AP goal and action has an objective. "Acquire the materials" is now covered by O-11. Every teacher decision is covered: 7 pots, group ownership, fixed robot, n = 1, 3 two-hour sessions with fallback, budget and funding. All 7 SA outcomes (including the fundraising mapping), both global contexts and SDGs 2/4/9/12 are mapped. |
+| Consistency | PASS | Matches `requirements.md` and `action-architecture.md` v1.2: S1–S3 (W1–W3), 6 or 4 sessions, baseline at S1, 7 pots, GF 15 Jan, G1 26 Feb, planting 1–12 Mar, harvest 1–11 Jun, cap 450 PLN. |
 | Clarity | PASS | Every objective has a number, a minimum, a method and a date. |
-| Conflicts | PASS | Yield target vs variable indoor yield is resolved by the target/minimum split. Quiz ceiling is resolved by BR-06. Report-back is voluntary, so it does not conflict with privacy. |
-| Dependencies | PASS | O-2 and O-5 depend on gates G1 and G2 and on DEP-05, 06 and 12. O-9 depends on DEP-11. |
-| Testability | PASS | Every metric in §6 has a source and a time of measurement. |
+| Conflicts | PASS | The fallback is built into O-1's minimum. Late prize money is excluded from the GF target (A-G-07). The n = 1 robot is framed as a demonstration (O-5). The competition is balanced by "an award for every group" (O-4). |
+| Dependencies | PASS | O-1 depends on DEP-02 (slots). O-11 on DEP-04, 13, 14, 15. O-2/O-5 on G1, G2, DEP-05, 06, 12. O-9 on DEP-11. |
+| Testability | PASS | Every metric in §6 has a source and a time. |
