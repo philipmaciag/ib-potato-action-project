@@ -238,6 +238,8 @@ The project's response is a series of workshops from December to June for **two 
 
 ## 8. Budget and Funding *(new structure)*
 
+> **Update (Nov 2026):** the itemised price list for the current design is in **`cost-sheet.md`**. That design is 7 pots, 12 V LED lighting for all three setups, 2 Pico light controllers on a 14 h/day schedule, and a fully 3D-printed PETG robot. It totals ~1,120–2,111 PLN bought new, ~771–1,322 PLN lean, and about **500–800 PLN** with the savings listed there. **The 450 PLN cap below is exceeded.** The supervising teacher must either approve a cap of about 800 PLN or choose savings from `cost-sheet.md` §5 (open question OQ-02).
+
 ### 8.1 Budget estimate (the teacher will verify prices)
 
 | Item | Qty | Est. cost (PLN) | Save money by |

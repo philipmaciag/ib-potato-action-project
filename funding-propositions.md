@@ -2,7 +2,7 @@
 
 **Project:** Educating children about food security and sustainable farming through a semester-long potato-growing project
 **School location:** Warsaw (Mazowieckie)
-**Goal:** raise the money and donated items to cover the budget by **15 January 2027** (the funding deadline in `requirements.md`)
+**Goal:** raise the money and donated items to cover the budget (see `cost-sheet.md`) by **15 January 2027** (the funding deadline in `requirements.md`)
 
 Related documents: `requirements.md` (budget and funding requirements), `action-architecture.md`, `goals.md` (O-11, fundraising), `research-guide.md` (Topic 8)
 
@@ -10,22 +10,16 @@ Related documents: `requirements.md` (budget and funding requirements), `action-
 
 ## 1. How much do we need?
 
-| Item | Estimated cost (PLN) | Can it be free? |
-|---|---|---|
-| Certified seed potatoes (~3 kg) | 20–40 | Ask a garden centre or seed supplier |
-| Potting compost 2 × 50 L | 30–50 | Ask a garden centre |
-| Perlite + slow-release fertiliser | 20–25 | Ask a garden centre |
-| 7 pots (10 L) | 0–70 | Reuse food-grade buckets from the school kitchen or a bakery |
-| 7 drip trays + mat | 0–30 | Reuse plastic trays or lids |
-| 2 LED grow light bars + timer | 120–240 | Rarely free. This is the main thing to fund |
-| Robot parts (sensor, pump, switch module, tubing, box) | 40–70 | Some parts may be in the school's IT or physics room |
-| micro:bit | 0 (borrowed) | Borrow from the IT department (otherwise +100–130) |
-| Printing, certificates | ~20 | School printer |
-| **Total** | **~250–545** | **Cap: 450 PLN** |
+The full itemised price list for the current design is in **`cost-sheet.md`**. The current design is 7 pots, lighting for all three setups, 2 light controllers on a 14-hour schedule, and a fully 3D-printed watering robot.
 
-**Fundraising target: 450 PLN in money**, plus as many items donated or lent as possible. Every donated item lowers the target.
+| | PLN |
+|---|---|
+| Everything bought new | ~1,120–2,111 |
+| Lean (borrow and reuse where possible) | ~771–1,322 |
+| Lean plus the savings in `cost-sheet.md` §5 | **~500–800** |
+| Previous budget cap | 450 |
 
-*The prices are estimates. The group should check them in real shops (online or in Warsaw) in December and update this table.*
+**Fundraising target: about 800 PLN in money**, plus as many items donated or lent as possible. Every donated item lowers the target. The proposed plan in section 4 was sized for 450 PLN, so the group will need the stronger sources: the parents' council, a bigger bake sale, or a second sale in January.
 
 ---
 
@@ -205,7 +199,7 @@ The Fundacja ORLEN programme "Być jak Ignacy" (2026/27) can be joined at any ti
 
 ## 4. Recommended plan
 
-Combine low-effort, reliable sources with one on-theme event. This should comfortably cover 450 PLN:
+Combine low-effort, reliable sources with one on-theme event. Together these can reach the ~800 PLN target, if the parents' council contributes substantially and the bake sale goes well:
 
 | When | Action | Who | Expected |
 |---|---|---|---|

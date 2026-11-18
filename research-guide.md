@@ -94,7 +94,9 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `wor
 4. What moisture threshold should trigger watering, and what is **hysteresis**? (It stops the pump switching on and off too often.)
 5. How do we calibrate the sensor in *our* compost, using one dry and one wet reading?
 6. How do we keep it safe: low voltage, electronics above the water, a closed box?
-7. Optional: how could the robot send its data online so the data team can see it?
+7. How do we switch a **12 V LED lamp** on for 14 hours a day with a Raspberry Pi Pico (or the micro:bit), a **DS3231 real-time clock** and a **logic-level MOSFET**? Why do we need a clock module, and why does an IRF520 module work badly at 3.3 V?
+8. How do we design, print and **post-process PETG parts** (sanding, primer, paint, sealing) so they survive water and lamp heat?
+9. Optional: how could the robot send its data online so the data team can see it?
 
 **Starting summary (check it against the sources)**
 - **Basic logic:** the micro:bit reads a soil-moisture sensor and switches on a small pump when the soil is too dry. This is a common, well-documented beginner build (Instructables; Brown Dog Gadgets).
@@ -115,7 +117,7 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `wor
 - Luis Llamas – Automatic watering system with Arduino (hysteresis explained): https://www.luisllamas.es/en/arduino-automatic-watering-system/
 
 **Output for the process journal:**
-- **Drawing:** a labelled diagram of the robot.
+- **Drawing:** a labelled diagram of the robot and of one light controller (see the parts list in `cost-sheet.md`).
 - **Parts list:** a parts list with prices.
 - **Code:** the code (screenshot or file) with comments.
 - **Calibration table:** sensor readings in dry compost, damp compost and wet compost.
@@ -223,7 +225,7 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `wor
 *From the AP actions: "Figure out a way to acquire the materials required for the workshops and the robot"*
 
 **Questions to answer**
-1. What exactly do we need, and what does it cost? Make a priced shopping list from real shops (soil, perlite, 7 pots or buckets, trays, 2 LED bars + timer, robot parts, certified seed potatoes).
+1. What exactly do we need, and what does it cost? Make a priced shopping list from real shops (soil, perlite, 7 pots or buckets, trays, 12 V LED strips and power supplies, microcontrollers + timer, robot parts, certified seed potatoes).
 2. What can we **borrow or get free**? Examples: a micro:bit from the IT department, a kitchen scale, buckets from the school kitchen or a bakery, a donation of soil or seed potatoes from a local garden centre.
 3. Who in the school can fund small projects? Examples: the parents' council (Rada Rodziców), a school or city participatory budget.
 4. What fundraising is allowed at school, and what permission do we need?

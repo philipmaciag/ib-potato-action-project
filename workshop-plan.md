@@ -6,17 +6,21 @@
 **Period:** December 2026 – June 2027
 
 **Setting:** indoors, in one classroom of about 15 m².
-- **The row:** 7 pots of 10 L stand in one row along a wall, about 2.1 m long and 35 cm deep including the trays.
-- **Light:** two LED grow light bars hang above the row on one timer, set to 12–14 hours a day.
+- **Build A and Build B:** two separate builds, each with 3 pots of 10 L in a row about 1 m long. One build is for Class A (A1–A3), the other for Class B (B1–B3).
+- **Robot station:** pot R stands on its own, with the robot your IB group built.
+- **Same light for every pot:** each build and the robot pot have their own 12 V LED lamp of the same type, about 14 W per pot. Microcontrollers switch the lamps on for **14 hours a day**.
 
 ```
-  wall  ──────────────────────────────────────────────────────────
-         [A1]   [A2]   [A3]   [ R ]   [B1]   [B2]   [B3]
-        group  group  group  robot   group  group  group
-         Class A pots          pot       Class B pots
+   Build A (Class A)            Robot station              Build B (Class B)
+ ┌─────── lamp ───────┐         ┌── lamp ──┐            ┌─────── lamp ───────┐
+  [A1]   [A2]   [A3]               [ R ]                 [B1]   [B2]   [B3]
+  group  group  group        robot + water jug           group  group  group
+ └── Pico controller ─┘      └─ micro:bit ─┘           └── Pico controller ─┘
 ```
 
-Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `research-guide.md`
+Hardware and prices: see `cost-sheet.md`.
+
+Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `research-guide.md`, `cost-sheet.md`
 
 ---
 
@@ -96,7 +100,7 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `res
 1. Look at the group's 3 chitted potatoes and pick the best one using the rule: firm and healthy, 40–60 g, 2–5 short strong sprouts, then draw lots. Weigh it.
 2. Mix about 70% compost and 20% perlite, plus slow-release fertiliser. Fill the pot to about 10 cm.
 3. Place the potato sprouts up and cover it with about 10 cm of soil. The pot is now about half full; more soil is added later as the stems grow (RHS).
-4. Put the black paper sleeve on, set the pot on its tray in its place in the row, and take a group photo (consent only).
+4. Put the black paper sleeve on, set the pot on its tray in its place in the group's build, and take a group photo (consent only).
 
 **Station 2 – Learn the care routine**
 - **Practise:** the finger test (2–3 cm deep) on a dry pot and a wet pot, plus measuring water with a jug, using the watering table (section 3).
@@ -232,7 +236,7 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `res
 - **Hygiene:** children wear gloves when handling soil and compost, and everyone washes their hands afterwards.
 - **Sharp tools:** only the demonstrator uses knives or scissors.
 - **Robot:** low voltage only (5 V or batteries). The electronics stay in a closed box above the water level. Children don't touch the wiring.
-- **The row:** cables run along the wall, never across the floor. The pots sit on trays on a mat, and the row must not block doors or walkways.
+- **The setups:** cables run along the wall, never across the floor. The pots sit on trays on a mat, and the builds and robot station must not block doors or walkways. Only the IB group and adults touch the lamps, power supplies and controllers. The children never adjust them.
 - **Photos and video:** only of children whose parents have given written consent. Children are not identified by name in anything published, including the interview video.
 - **Allergies:** check for allergies to soil, mould or latex before the gloves are chosen.
 
