@@ -38,7 +38,7 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `res
 - **Per class:** each workshop runs **once per class**, so there are **4 two-hour sessions** for the IB group, 8 hours in total. Each class's teacher only needs to give up **2 double lessons**. If a large room such as the hall or library is free, both classes can join one session. In that case each station needs 2 leaders, and the pot station runs as a queue.
 - **The IB group's preparation (no children involved):**
   - **December–February:** research, funding (secured by 15 January) and the robot build (bench test passed by 26 February).
-  - **Chitting, early February:** **21 certified seed potatoes**, 3 per group labelled A1–A3 and B1–B3, plus 3 for pot R.
+  - **Chitting, 1–5 February:** **21 certified seed potatoes**, 3 per group labelled A1–A3 and B1–B3, plus 3 for pot R.
 - **Between W1 and W2:**
   - **Care visits:** pairs from each group visit their pot 2–3 times a week for 5–10 minutes (section 3).
   - **Earthing up:** in April and May, an IB leader joins the care visits to supervise it.

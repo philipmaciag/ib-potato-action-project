@@ -10,9 +10,9 @@
 - **C-09 revised:** the monthly care-team rotation and handover sheets are replaced by **group pot ownership + pair turns + pot logbook + weekly IB leader check**.
 - **C-10 revised:** take-home is now optional, for spare chitted tubers only.
 - **New C-11: Budget and funding.** Funding gate **GF on 15 Jan 2027** added to the timeline (§5).
-- **Sessions:** workshops cut to **3 two-hour sessions** with rotating stations: **S1 (= W1) Feb, S2 (= W2) Mar, S3 (= W3) Jun**. Each runs once per class, or jointly in a large room, giving **6 sessions**. There is a **2-session fallback** (S1 merged into S2, giving 4). **W4–W6 are removed.** Dec–Jan is IB-group-only time. Earthing up and measuring happen in supervised care visits (§4, §5).
+- **Workshops:** cut to **two 2-hour workshops**: **W1 "Theory and planting day"** (1–12 Mar) and **W2 "Harvest and results"** (1–11 Jun). Each runs once per class, giving **4 sessions**. **W3–W6 are removed.** **The IB group chits the 21 tubers in early February.** Dec–Feb is IB-group-only time. Between the workshops come pair care visits, supervised earthing up, Monday heights on a wall chart and the weekly IB check (§4, §5). *(An interim 3-session version was replaced in the same revision.)*
 - RACI, failure handling, evidence flow and traceability are updated.
-- *Kept from the coordinator's edits:* 12–14 h light per day, and the robot prototype demo with predictions (now at S1).
+- *Kept from the coordinator's edits:* 12–14 h light per day, and the robot prototype demo with predictions (now in W1).
 
 ---
 
@@ -22,12 +22,12 @@
  INVESTIGATION (Nov–Jan, IB group only)   research (research-guide.md), quiz, robot design, FUNDING PLAN
           |
  PREPARATION (Dec–Feb, IB group only)     asks + school sale + crowdfunding (GF 15 Jan) → purchases
-                                          session plans (workshop-plan.md), robot build + bench test (G1 26 Feb)
+                                          CHITTING 21 tubers (from 1–5 Feb), workshop plans, robot bench test (G1 26 Feb)
           |
   +-------+-------------------------+------------------------------+
   |                                 |                              |
- 3 × 2-h SESSIONS × 2 classes   7-POT ROW along the wall          FIXED ROBOT
- (S1 Feb, S2 Mar, S3 Jun = 6)              A1 A2 A3 | R | B1 B2 B3           waters pot R, 7 days a week
+ 2 × 2-h WORKSHOPS × 2 classes  7-POT ROW along the wall          FIXED ROBOT
+ (W1 Mar, W2 Jun = 4 sessions)              A1 A2 A3 | R | B1 B2 B3           waters pot R, 7 days a week
   |                             2 LED bars, 12–14 h, 15–20 °C          |
   |                                 |                              |
   |         6 GROUPS each own one pot → pairs take turns → POT LOGBOOK
@@ -47,13 +47,13 @@
 
 | ID | Component | What it is | Inputs | Outputs | Requirements |
 |----|-----------|-----------|--------|---------|--------------|
-| C-01 *(revised)* | **Workshop sessions** | 3 two-hour sessions with ≥ 3 rotating stations each (S1, S2, S3), run per class (6 sessions; 4 in the fallback). Plans are in `workshop-plan.md`. | 3 plans, station materials, 6 double-lesson slots | Registers, worksheets, feedback | REQ-F-01…08, NF-04…06, NF-09 |
+| C-01 *(revised)* | **Workshops** | 2 two-hour workshops: W1 (about 50 min theory + break + about 60 min with 3 planting stations) and W2 (3 stations + results), run per class, giving 4 sessions. Plans are in `workshop-plan.md`. | 2 plans, station materials, 4 double-lesson slots | Registers, worksheets, feedback | REQ-F-01…08, NF-04…06, NF-09 |
 | C-02 *(revised)* | **Indoor growing system** | 7 identical 10 L pots with drip trays, in one row along a wall (about 2.1 m × 35 cm) on a mat, low bench or shelf. About 70 L of soil (2 × 50 L compost + perlite + slow-release fertiliser). 2 LED bars on 1 timer (12–14 h). Min/max thermometer. Stakes. | Certified seed tubers, soil, lights, water | Plants, light, temperature and pest logs, harvest | REQ-F-09…14, F-31, NF-01…04, NF-10, NF-13 |
 | C-03 *(revised)* | **Fixed watering robot** | Borrowed micro:bit + 1 capacitive sensor in R + 5 V mini pump in a 5 L bottle + MOSFET/relay + tubing fixed above the soil. Electronics are boxed above the water. **No moving parts.** | Parts, code, calibration, stage volumes | Automatic watering of R (including weekends and holidays), run counter in R's logbook | REQ-F-15…19, F-34, NF-03 |
 | C-04 *(revised)* | **Comparison and competition** | R vs the 6 children's pots (mean and range). Class A vs Class B. Group ranking with awards for all. | Selection sheet (7 matched masses), weekly data, logbooks, harvest table | Charts, water productivity, conclusion (n = 1 demonstration), awards | REQ-F-20…23, F-35, NF-11 |
 | C-05 | **Assessment tools** | 8-question pre/post quiz, survey, exit feedback (per class) | Quiz + key, codes | Matched-pairs tables (per class and pooled), change log | REQ-F-04, F-05, F-08, NF-05, NF-08 |
 | C-06 | **Specialist interview** (stretch) | 10–20 min, subtitled, consented | Contact, questions | Recording, URL | REQ-F-24, F-25, NF-12 |
-| C-07 | **Presentation** | W6 harvest celebration (awards, certificates) and the final SA presentation (including funding) | Harvest data, analysis, thank-you list | Poster, certificates, deck | REQ-F-26, F-27 |
+| C-07 | **Presentation** | W2 harvest celebration (awards, certificates) and the final SA presentation (including funding) | Harvest data, analysis, thank-you list | Poster, certificates, deck | REQ-F-26, F-27 |
 | C-08 | **Evidence / process journal** | Shared folder, journals, evidence index, handover pack | Everything | Journal, reflections, handover pack | REQ-F-28…30 |
 | C-09 *(revised: was care-team rotation)* | **Group pot ownership and pot logbooks** | 6 groups (A1–A3, B1–B3) of 5–8 children. Each group owns 1 pot all season. **Pairs take turns** (2–3 visits per week, 5–10 min). **One logbook per pot** (7 in total, R's kept by the robot lead). **Weekly IB leader check.** | Group and pair list, logbook template, care card, BR-09 | Visit logs, sprout logs, heights, problems, IB check signatures | REQ-F-07, F-11, F-12, F-31, F-32, BR-10, BR-11 |
 | C-10 *(revised, optional)* | **Take-home spare tubers** | Spare chitted tubers go home with a bilingual parent guide, if children want them | Spares, guide | Take-home list | REQ-F-33, NF-01 |
@@ -98,12 +98,12 @@
 
 | Role | Main tasks | Back-up |
 |------|-----------|---------|
-| **Workshop lead** | 3 session plans × 2 runs, booking 6 double-lesson slots, station rotation and turn rotas for S2/S3, children's feedback, competition awards | Data & funding lead |
+| **Workshop lead** | 2 workshop plans × 2 runs, booking 4 double-lesson slots, station rotation and turn rotas for W1/W2, children's feedback, competition awards | Data & funding lead |
 | **Robot lead** | Robot build, code, bench test, calibration, daily check of R, keeps R's logbook, bottle refills | Growing & care lead |
-| **Growing & care lead** (the "IB student leader") | Seed tubers, soil, lights and timer, temperature, **weekly check of all 7 logbooks and pots**, back-up visits, housekeeping | Robot lead |
+| **Growing & care lead** (the "IB student leader") | Seed tubers, **chitting the 21 tubers + sprout log**, soil, lights and timer, temperature, **weekly check of all 7 logbooks and pots**, back-up visits, housekeeping | Robot lead |
 | **Data & funding lead** (also treasurer) | Quiz, survey, weekly data, stage changes (BR-09), analysis. **Funding plan, tracker, receipts, thank-you list, spending report.** Consent list. | Workshop lead |
 
-Fundraising activities (the sale, the parents' council presentation, letters) involve **all** members. **At every 2-hour session, each IB member runs one station** (3 stations + 1 floater or row helper).
+Fundraising activities (the sale, the parents' council presentation, letters) involve **all** members. **At every 2-hour session, each IB member runs one station** (3 stations + 1 floater or row helper). In W1 Part 1, the theory is shared between all 4 members.
 
 ### 3.2 RACI matrix
 
@@ -120,12 +120,13 @@ R = Responsible, A = Accountable (one per row), C = Consulted, I = Informed.
 | **Crowdfunding (zrzutka.pl)** | **R** (texts, updates) | **A** (owner, or council owner) | — | — | I | C (donors) | — |
 | "Być jak Ignacy" registration | C | **A** / R | — | — | I | — | — |
 | **Thank-you list & spending report** | **R** | **A** | — | — | I | I | — |
-| Session calendar (6 two-hour slots; fallback decision) | **R** | **A** | C | I | — | — | — |
-| Session plans S1–S3 (W1–W3) | **R** | **A** | C | — | — | — | — |
+| Session calendar (4 two-hour slots) | **R** | **A** | C | I | — | — | — |
+| Workshop plans W1, W2 | **R** | **A** | C | — | — | — | — |
 | Running sessions (both classes) | **R** | **A** (present) | C (present) | participants (feedback = C) | — | — | — |
 | Groups & pairs (6 groups) | C | I | **A** / R | I | — | — | — |
 | Consent forms & list | C | **A** | **R** | — | — | **R** (sign) | — |
-| Chitting & tuber choice (BR-13) | **R** (robot's 3, rule) | **A** | C | **R** (own 3, choose the best) | — | — | — |
+| Chitting the 21 tubers + sprout log (Feb) | **R** | **A** | I | I | — | — | — |
+| Tuber choice at W1 (BR-13) | **R** (robot's 3, rule) | **A** | C | **R** (choose the best of their 3) | — | — | — |
 | Row set-up, lights, electrics inspection | **R** | **A** | I | — | C (caretaker checks socket) | — | — |
 | Earthing up during care visits (Apr–May) | **R** (IB leader supervises) | **A** | C | **R** (pairs) | — | — | — |
 | Care visits (own pot) | **R** (back-up, bridging) | I | **A** (supervises) | **R** (pairs) | — | — | — |
@@ -134,7 +135,7 @@ R = Responsible, A = Accountable (one per row), C = Consulted, I = Informed.
 | Stage changes (BR-09) | **R** (data lead) | **A** | I | I | — | — | — |
 | Weekly measurements | **R** | **A** | I | **R** (pair on duty) | — | — | — |
 | Harvest & weighing (in turns) | **R** | **A** | C | **R** (own pot) | — | I | — |
-| Analysis & competition results | **R** | **A** | — | C (W6 discussion) | — | — | — |
+| Analysis & competition results | **R** | **A** | — | C (W2 discussion) | — | — | — |
 | Interview (stretch) | **R** | **A** | — | C (questions) | — | — | **R** |
 | Harvest celebration & awards | **R** | **A** | C | participants | — | I (donors thanked) | I |
 | Final SA presentation | **R** | **A** | I | I | I | I | I |
@@ -142,24 +143,23 @@ R = Responsible, A = Accountable (one per row), C = Consulted, I = Informed.
 
 ---
 
-## 4. Session and Care Flow (summary; full plans in `workshop-plan.md`)
+## 4. Workshop and Care Flow (summary; full plans in `workshop-plan.md`)
 
-Every 2-hour session follows the same pattern: welcome + safety briefing (10 min) → **3 rotating stations** (about 25–30 min each, each run by one IB member) with a **10-min movement break** → whole-class finish and 5-min feedback → handwashing. Each session runs **for Class A and for Class B in the same week** where possible (joint only in a large room, OQ-17). At the pot row, **1 group at a time** (REQ-NF-04). The group reflection is due within 3 school days of each run.
+Both workshops are **120 min** double lessons. Each runs **for Class A and for Class B in the same week** where possible (joint only in a large room, OQ-17). At the pot row, **1 group at a time** (REQ-NF-04). Each IB member runs one station. The group reflection is due within 3 school days of each run.
 
-**December–January: IB-group-only time.** No sessions with children. This time is for research (`research-guide.md`), funding (GF 15 Jan), the robot build and test, session plans, logbooks, and group lists agreed with the class teachers.
+**December–February: IB-group-only time.** No sessions with children. This time covers research (`research-guide.md`), funding (GF 15 Jan), **chitting the 21 labelled tubers from 1–5 Feb** with a weekly sprout log, the robot build and bench test (G1 26 Feb), workshop plans, logbooks, and group lists agreed with the class teachers.
 
-### 4.1 Workshop sessions (3 per class = 6)
+### 4.1 Workshops (2 per class = 4 sessions)
 
-| # | Window (both runs) | Stations and content | Key inputs | Key outputs | Reqs |
+| # | Window (both runs) | Content | Key inputs | Key outputs | Reqs |
 |---|---|---|---|---|---|
-| **S1 = W1-A / W1-B** "From the Andes to our classroom" | **1–12 Feb 2027**, 120 min | Groups formed (6 groups, pairs). **Baseline survey + 8-question quiz** (before teaching). **Stations:** (1) potato journey and food security / SDG 2; (2) inside a potato + **solanine safety rule** + **sprouting cup**; (3) **meet the robot prototype**: finger test vs sensor + **predictions**. **Each group chits 3 seed potatoes.** Selection rule (BR-13) shown. | Quiz, survey, codes, group list, 7 logbooks, robot prototype, 21 tubers, egg boxes | Baseline, prediction sheets, 21 chitting tubers, first sprout-log entries | F-01…08, F-19, F-32, NF-01 |
-| **S2 = W2-A / W2-B** "Planting day" | **1–12 Mar 2027**, 120 min | Intro: what a potato needs + **fair-test discussion**. **Stations:** (1) **at the pots**: each group chooses, weighs and plants its own pot (in turns); (2) **care routine training**: finger test, watering table (BR-09), logbook, pair rota; (3) **robot**: installed in pot R, calibrated in front of the children, **unplugged "robot rules" activity**. Award list published. **Spare tubers go home** with the parent guide. Interview questions collected. | Chitted tubers, 7 pots, soil, inspected lights and robot, care cards, parent guides | Selection sheet (7 masses), planting record, pair rotas, take-home list | F-09, F-11, F-15…20, F-24, F-33, F-35, NF-03, NF-04 |
-| **S3 = W3-A / W3-B** "Harvest and results" | **1–11 Jun 2027** (buffer to 18 Jun), 120 min | **Stations:** (1) **harvest own pot** (weigh, count, sort green tubers out); (2) **data**: calculate g per L from their logbook; (3) **specialist interview video** + food security. **Pot R harvested in front of the class.** **Results reveal** (R vs mean and range, class, group). **Final quiz + survey.** **Group presentations** (≤ 3 min each) + awards + certificates. | Scale, harvest table, logbooks, interview video or alternative, quiz, certificates | Harvest table (7 of 7), post-quiz, presentations, awards | F-04, F-05, F-14, F-22, F-23, F-24, F-26, F-35 |
-| ~~W4–W6~~ | — | **Removed in v1.2.** Planting moved to S2, harvest to S3, and May earthing up and measuring to supervised care visits. | — | — | — |
+| **W1-A / W1-B** "Theory and planting day" | **1–12 Mar 2027**, 120 min | **Part 1 (about 50 min, theory):** groups formed and pots assigned. **First survey + 8-question baseline quiz** (before teaching). Where potatoes come from, and food security (SDG 2). Inside a potato (tuber, eyes, chitting), shown with **the potatoes the IB group chitted** (light vs dark). What a potato needs (water, light 12–14 h, 15–20 °C, soil). **Solanine safety rule.** The robot and the big question. Fair test. **Children's written predictions.** **Break.** **Part 2 (about 60 min, 3 rotating stations):** (1) **plant your pot**: choose the best of 3 chitted tubers (BR-13), weigh it (40–60 g), plant it; (2) **care routine + logbook + pair rota**; (3) **robot at pot R**: finger test vs sensor, unplugged "robot rules". The **IB group plants and calibrates R the same day.** The award list is announced. Spare tubers go home with the parent guide. Interview questions are collected. | Quiz, survey, codes, group list, 7 logbooks, 21 chitted tubers, 7 pots, soil, inspected lights and robot, care cards, parent guides | Baseline, predictions, selection sheet (7 masses), planting record, pair rotas, take-home list | F-01…09, F-11, F-15…20, F-24, F-32, F-33, F-35, NF-01, NF-03, NF-04 |
+| **W2-A / W2-B** "Harvest and results" | **1–11 Jun 2027** (buffer to 18 Jun), 120 min | **3 rotating stations:** (1) **harvest your own pot** (weigh, count, sort out green tubers); (2) **data**: water total and g per L from the logbook; (3) **specialist interview + food security**. **Pot R revealed and harvested** in front of the class. **Results table.** **Final quiz + survey.** **Group presentations** (≤ 3 min) + awards + certificates. | Scale, harvest table, logbooks, interview video (or alternative), quiz, certificates | Harvest table (7 of 7), post-quiz, presentations, awards | F-04, F-05, F-14, F-22, F-23, F-24, F-26, F-35 |
+| ~~W3–W6~~ | — | **Removed in v1.2.** Theory moved into W1 Part 1. Chitting is done by the IB group. Mid-season work happens in care visits. | — | — | — |
 
-**2-session fallback (BR-16):** if S1 cannot happen for a class by 19 Feb, **S1 is merged into S2** (early March, 120 min). The order is: baseline quiz and survey → short versions of the S1 stations (food security, solanine, robot demo, predictions) → S2 stations. **In February, the IB group chits that class's groups' labelled tubers on their behalf** and keeps the sprout log. The sprouting cup is set up by the IB group and its results are shown at the merged session.
+**If a workshop is cancelled (BR-07):** W1 is rescheduled, but **must happen by 19 Mar**. Otherwise the IB group plants that class's pots by 19 Mar with one pair per group, and the theory is given as two short lessons. If W2 cannot happen by 18 Jun, groups harvest during care-visit slots, and the results are given in one lesson by 25 Jun.
 
-**Between sessions (March–June):** pairs make care visits 2–3 times a week. **Earthing up (April–May) happens during care visits supervised by an IB leader.** The IB leader checks every week. A **mid-point chart is on the wall by 30 Apr** and updated every 2 weeks.
+**Between W1 and W2 (March–June):** pairs do care visits 2–3 times a week. **Earthing up (April–May) is done during care visits, supervised by an IB leader.** **Every Monday, heights go on the wall progress chart.** The IB leader does a weekly check.
 
 ### 4.2 Care flow (C-09)
 
@@ -186,10 +186,11 @@ Every 2-hour session follows the same pattern: welcome + safety briefing (10 min
 | Stage-change decision | when triggered (BR-09) | Data lead | Stage log, robot `T_stage` update |
 | Weekly measurements | weekly from emergence | Data lead + pair on duty | Data sheet |
 | Supervised earthing up | when stems are about 15 cm (Apr–May), 2–3× per pot | Growing & care lead with the pair on duty | Logbook entries |
-| Mid-point wall chart | posted by 30 Apr, updated every 2 weeks | Data lead | Chart photo |
+| Monday heights on the wall progress chart | every Monday from emergence | Data lead + pair on duty | Chart photo |
 | Funding tracker update | weekly in Nov–Jan, then monthly | Data & funding lead | Tracker |
 | Thank-you notes | within 10 school days of each donation | Data & funding lead | Sent-notes log |
-| Group reflection | ≤ 3 school days after each session run, plus monthly in Dec, Jan, Apr, May | Whole group | Reflection |
+| Chitting + sprout log | weekly, 1–5 Feb → W1 | Growing & care lead | Sprout log in 7 logbooks |
+| Group reflection | ≤ 3 school days after each session run, plus monthly in Dec, Jan, Feb, Apr, May | Whole group | Reflection |
 
 ---
 
@@ -197,21 +198,21 @@ Every 2-hour session follows the same pattern: welcome + safety briefing (10 min
 
 | Month | IB group | Children | Gates / milestones |
 |---|---|---|---|
-| **Nov 2026** | Requirements. Research plan. **Budget + funding plan.** Quiz pilot. Check winter-holiday dates. **Book 6 double-lesson slots.** Draft request letters. | — | — |
-| **Dec 2026** *(IB only)* | **By 4 Dec:** funding plan approved; letters to the parents' council and IT; **headteacher permission request**. **By 11 Dec:** garden centre / seed supplier ask. **School sale** after permission. **zrzutka.pl** launched by an adult by 14 Dec if needed. Research. Robot design. **Order parts by 8 Jan.** | — (no sessions) | **G0:** plan, budget, funding plan and slot calendar approved **by 4 Dec** |
-| **Jan 2027** *(IB only)* | micro:bit loan (8 Jan). Parts (15 Jan). **Funding gate on 15 Jan.** Build the robot and test it on a test pot. S1 prototype ready. **Seed tubers by 29 Jan.** Groups and pairs agreed with the class teachers (29 Jan). Logbooks printed. S1 plan approved. Thank-you notes. | — (no sessions) | **GF: funding ≥ planned spend by 15 Jan** (or BR-14) |
-| **Feb 2027** | **Run S1** (both classes). 7-day bench test. Buy or borrow pots, soil, 2 LED bars and timer. Mix soil. Wall and socket approved (12 Feb). Electrical inspection. S2 plan. "Być jak Ignacy" registration (optional). *Fallback:* by 19 Feb, decide BR-16 and chit on the groups' behalf. | **S1-A / S1-B** (1–12 Feb, 2 h). Weekly sprout log in the logbooks. | **G1: robot "working" by 26 Feb** (or BR-03). Lights working (DEP-12). |
-| **Mar 2027** | **Run S2.** Row set up. Robot on R. Light and temperature logs. Weekly IB checks start. Bottle filled before Easter (about 25–30 Mar). | **S2-A / S2-B planting** (1–12 Mar, 2 h; merged S1+S2 in the fallback). Pairs start care visits. | **G2: 7 pots planted by 12 Mar** |
-| **Apr 2027** | Daily robot check. Weekly data and IB checks. Stage → leaf growth. **Supervised earthing up** in care visits. **Mid-point chart on the wall by 30 Apr.** Specialist interview recorded (stretch). | Pair care visits + earthing up (no session) | — |
-| **May 2027** | Stage → flowering. Earthing up 2–3. Chart updates. Bridging-visit plan for 27–30 May. Interview by 31 May (stretch). **Watering stop by 28 May at the latest.** "Być jak Ignacy" documentation in before the 7 May evaluation closes (optional). S3 plan. | Pair care visits (critical stage), no session | Interview (stretch) |
-| **Jun 2027** | **Run S3.** Final analysis. Awards. **Spending report.** Thank-you list on the poster. Slides. Handover pack (including the EkoCzynni note). Store equipment. | **S3-A / S3-B harvest and results** (1–11 Jun, buffer to 18 Jun, 2 h) | **G3:** harvest data complete **by 18 Jun**. **G4:** presentation, spending report and handover pack **by 25 Jun**. |
+| **Nov 2026** | Requirements. Research plan. **Budget + funding plan.** Quiz pilot. Check winter-holiday dates. **Book 4 double-lesson slots.** Draft request letters. | — | — |
+| **Dec 2026** *(IB only)* | **By 4 Dec:** funding plan approved; letters to the parents' council and IT; **headteacher permission request**. **By 11 Dec:** garden centre / seed supplier ask. **School sale** after permission. **zrzutka.pl** launched by an adult by 14 Dec if needed. Research. Robot design. **Order parts by 8 Jan.** | — | **G0:** plan, budget, funding plan and slot calendar approved **by 4 Dec** |
+| **Jan 2027** *(IB only)* | micro:bit loan (8 Jan). Parts (15 Jan). **Funding gate on 15 Jan.** Build the robot and test it on a test pot. **Seed tubers by 29 Jan.** Logbooks printed. Thank-you notes. | — | **GF: funding ≥ planned spend by 15 Jan** (or BR-14) |
+| **Feb 2027** *(IB only)* | **Chit 21 labelled tubers from 1–5 Feb** (3 per group + 3 for R; light vs dark demo tubers). Weekly sprout log. 7-day bench test. Buy or borrow pots, soil, 2 LED bars and timer. Mix soil. Wall and socket approved (12 Feb). Electrical inspection. Group and pair lists agreed (26 Feb). W1 plan approved. "Być jak Ignacy" registration (optional). | — | **G1: robot "working" by 26 Feb** (or BR-03). Lights working (DEP-12). |
+| **Mar 2027** | **Run W1** (both classes). Row set up. R planted and calibrated the same day. Light and temperature logs. Weekly IB checks start. Bottle filled before Easter (about 25–30 Mar). | **W1-A / W1-B "Theory and planting day"** (1–12 Mar, 2 h). Pairs start care visits. | **G2: 7 pots planted by 12 Mar** (by 19 Mar at the latest, BR-07) |
+| **Apr 2027** | Daily robot check. Weekly data and IB checks. Stage → leaf growth. **Supervised earthing up** in care visits. **Monday heights on the wall chart.** Specialist interview recorded (stretch). | Pair care visits + earthing up (no workshop) | — |
+| **May 2027** | Stage → flowering. Earthing up 2–3. Wall chart. Bridging-visit plan for 27–30 May. Interview by 31 May (stretch). **Watering stop by 28 May at the latest.** "Być jak Ignacy" documentation in before the 7 May evaluation closes (optional). W2 plan approved. | Pair care visits (critical stage), no workshop | Interview (stretch) |
+| **Jun 2027** | **Run W2.** Final analysis. Awards. **Spending report.** Thank-you list on the poster. Slides. Handover pack (including the EkoCzynni note). Store equipment. | **W2-A / W2-B "Harvest and results"** (1–11 Jun, buffer to 18 Jun, 2 h) | **G3:** harvest data complete **by 18 Jun**. **G4:** presentation, spending report and handover pack **by 25 Jun**. |
 
 **Critical paths:**
 - (1) **Funding (asks in Dec → GF 15 Jan) → purchases (lights, soil, parts) → G1 / G2**
 - (2) **Parts (8 Jan) → bench test → G1 26 Feb → planting**
-- (3) **Seed tubers (29 Jan) → chitting (from 1–12 Feb, 4–6 weeks) → planting by 12 Mar**
+- (3) **Seed tubers (29 Jan) → IB chitting (from 1–5 Feb, 4–6 weeks) → W1 planting by 12 Mar**
 
-If the winter holidays overlap with **S1 (1–12 Feb)**, S1 moves to the first school week after the holiday (up to 19 Feb) or BR-16 applies. If the holidays fall in late February, the bench test runs during the holiday with the teacher's agreement, or G1 moves to the last school day before the holiday (OQ-08).
+If the winter holidays overlap with early February, **chitting still starts 1–5 Feb** (it needs no class time; one IB member or the teacher sets it up). If the holidays fall in late February, the bench test runs during the holiday with the teacher's agreement, or G1 moves to the last school day before the holiday (OQ-08).
 
 ---
 
@@ -220,7 +221,7 @@ If the winter holidays overlap with **S1 (1–12 Feb)**, S1 moves to the first s
 ```
  Source                          -->  Record                                   -->  Folder               -->  Used for
  -------------------------------------------------------------------------------------------------------------------------
- Sessions S1–S3 × 2 (W1–W3)      -->  registers, timings, station plans        -->  /01_sessions/Sn-A|B/ -->  F-01…03, O-1
+ Workshops W1–W2 × 2            -->  registers, timings, station plans        -->  /01_sessions/Wn-A|B/ -->  F-01…03, O-1
  Quiz / survey                   -->  coded sheets per class                   -->  /02_assessment/      -->  O-3
  Feedback, logbook notes         -->  change log                               -->  /01_sessions/        -->  F-08, O-8
  Chitting & selection (BR-13)    -->  sprout logs, selection sheet (7 masses)  -->  /03_growing/         -->  F-07, F-20
@@ -262,13 +263,13 @@ If the winter holidays overlap with **S1 (1–12 Feb)**, S1 moves to the first s
 | **Other class can't access the room** | Visits missing for that class's pots | Agree fixed visit slots with the room's teacher | Move the row to a shared room | OQ-13 |
 | Drying out in May | Wilting, logbook gap | Back-up visit at once | Bridging visit (BR-10) | RSK-15 |
 | Aphids | Weekly check | Wipe or rinse leaves (gloves) | Recheck every 3 days | F-31 |
-| Session cancelled (either class) | Calendar | Reschedule within 10 school days | S1 → **2-session fallback** (BR-16). S2/S3 → shorter station blocks in care-visit times. | BR-07, BR-16 |
+| Workshop cancelled (either class) | Calendar | Reschedule within 10 school days | W1: planting by 19 Mar with one pair per group, theory as 2 short lessons. W2: harvest in care-visit slots, results lesson by 25 Jun. | BR-07 |
 | 2-hour session loses attention | Children restless; teacher feedback | Take the movement break early, shorten the station | Adjust station lengths for the other class's run | NF-05, RSK-24 |
-| S2/S3 overcrowded at the row | Too many children at the row | Strictly 1 group at a time; stations for the others | Split over 2 lessons | NF-04 |
+| W1/W2 overcrowded at the row | Too many children at the row | Strictly 1 group at a time; stations for the others | Split over 2 lessons | NF-04 |
 | Competition upsets a group | Feedback, teacher | Highlight the group's award and its learning | Review the award list | F-35, RSK-19 |
 | Seed tubers late | 29 Jan check | Order online | Chitting starts by 12 Feb at the latest | DEP-05 |
 | Very small or zero yield | Harvest | Record it honestly | Explain in the analysis | F-14, F-22 |
-| Specialist unavailable | 30 Apr | Drop the stretch goal | Answer the children's questions in W6 | DEP-08 |
+| Specialist unavailable | 30 Apr | Drop the stretch goal | Answer the children's questions in W2 | DEP-08 |
 | Consent missing | Consent list | No photos of that child | Hands and plants only | BR-05 |
 
 ---
@@ -277,44 +278,44 @@ If the winter holidays overlap with **S1 (1–12 Feb)**, S1 moves to the first s
 
 | Requirement | Component | When | Evidence |
 |---|---|---|---|
-| REQ-F-01…03 | C-01 | S1–S3 × 2 (4 in the fallback) | Registers, timings, 3 approved station plans |
-| REQ-F-04, F-05 | C-05 | S1 (or merged S2), S3 | Coded sheets |
-| REQ-F-06 | C-01, C-02 | S1 → S2 | Sprouting-cup observations in the logbooks |
-| REQ-F-07 | C-02, C-09 | S1 → planting (IB group in the fallback) | 21 labelled tubers, sprout logs in 7 logbooks |
+| REQ-F-01…03 | C-01 | W1, W2 × 2 classes (4 sessions) | Registers, timings, 2 approved plans |
+| REQ-F-04, F-05 | C-05 | Start of W1; W2 | Coded sheets |
+| REQ-F-06 | C-01, C-02 | Feb (IB chitting) → W1 Part 1 | Light vs dark demo tubers, photos |
+| REQ-F-07 | C-02, C-09 | 1–5 Feb → W1 (IB group) | 21 labelled tubers, sprout logs in 7 logbooks |
 | REQ-F-08 | C-01, C-05, C-09 | All sessions | Feedback, change log |
-| REQ-F-09, F-10 | C-02 | S2; tubers by 29 Jan | Planting record, row photo, receipt |
+| REQ-F-09, F-10 | C-02 | W1; tubers by 29 Jan | Planting record, row photo, receipt |
 | REQ-F-11 | C-02, C-09 | Mar–Jun | Visit logs per pot |
 | REQ-F-12 | C-02, C-09 | Apr–May, during supervised care visits | Logbook earthing-up entries |
-| REQ-F-13 | C-02 | From S2, weekly/monthly | Timer photo, light and temperature logs, light check (7 pots) |
-| REQ-F-14 | C-02, C-04 | S3 | Harvest table (7 pots) |
+| REQ-F-13 | C-02 | From W1, weekly/monthly | Timer photo, light and temperature logs, light check (7 pots) |
+| REQ-F-14 | C-02, C-04 | W2 | Harvest table (7 pots) |
 | REQ-F-15, F-16 | C-03 | Jan–26 Feb | Diagram, code, bench-test sign-off |
 | REQ-F-17, F-18 | C-03 | Feb, then Mar–Jun | Calibration, spill test, R logbook |
-| REQ-F-19 | C-03, C-01 | S1 (demo + predictions), S2 (install, robot-rules activity) | Prediction sheets, rule card |
-| REQ-F-20 | C-04 | S2 | Selection sheet (7 masses, spread), row photo |
-| REQ-F-21 | C-04, C-09 | Weekly; wall chart by 30 Apr | Data sheet, chart photo |
-| REQ-F-22, F-23 | C-04, C-07 | June; S3 (results reveal, group presentations) | Analysis (R vs mean and range, class, group, g/L, n = 1 statement), slides |
-| REQ-F-24, F-25 | C-06 | Questions at S2; by 31 May; shown at S3 | Consent, recording, URL |
-| REQ-F-26, F-27 | C-07 | S3; by 25 Jun | Poster, certificates, deck |
+| REQ-F-19 | C-03, C-01 | W1 Part 1 (big question, predictions), Part 2 (robot station) | Prediction sheets, rule card |
+| REQ-F-20 | C-04 | W1 | Selection sheet (7 masses, spread), row photo |
+| REQ-F-21 | C-04, C-09 | Weekly (Monday heights) | Data sheet, wall-chart photos |
+| REQ-F-22, F-23 | C-04, C-07 | June; W2 (R reveal, results table, group presentations) | Analysis (R vs mean and range, class, group, g/L, n = 1 statement), slides |
+| REQ-F-24, F-25 | C-06 | Questions at W1; by 31 May; shown at W2 | Consent, recording, URL |
+| REQ-F-26, F-27 | C-07 | W2; by 25 Jun | Poster, certificates, deck |
 | REQ-F-28, F-29 | C-08 | Monthly; after each session run | Journal, reflections |
 | REQ-F-30 | C-08 | By 25 Jun | Handover pack (including funding contacts and the EkoCzynni note) |
 | REQ-F-31 | C-02, C-09 | Weekly | Pest-check entries |
-| REQ-F-32 | C-09 | S1–S3 | Group and pair list, rotas, IB check signatures |
-| REQ-F-33 | C-10 | S2 | Take-home list, guides |
+| REQ-F-32 | C-09 | W1–W2 | Group and pair list, rotas, IB check signatures |
+| REQ-F-33 | C-10 | W1 | Take-home list, guides |
 | REQ-F-34 | C-03 | Each break of ≥ 2 days | R logbook fill entries |
-| REQ-F-35 | C-04, C-07 | Award list at S2; awards at S3 | Award list, league table |
+| REQ-F-35 | C-04, C-07 | Award list at W1; awards at W2 | Award list, league table |
 | REQ-F-36 | C-11 | By 4 Dec 2026 | Approved funding plan |
 | REQ-F-37 | C-11 | GF 15 Jan 2027 | Tracker + confirmations |
 | REQ-F-38 | C-11 | Before the sale | Permission, cash counts |
 | REQ-F-39 | C-11, C-07 | Within 10 school days of each donation; 25 Jun | Thank-you list, notes log, spending report |
 | REQ-F-40 | C-11 | Dec–May | zrzutka URL, proposal, registration |
-| REQ-NF-01, NF-02 | C-01, C-02, C-09, C-10 | S1–S3, every visit | Plans, poster, care card, guide |
-| REQ-NF-03 | C-02, C-03 | Before S2 | Inspection checklist |
-| REQ-NF-04 | C-01, C-02 | All sessions; S2/S3 turn rota | Registers, turn rota, bench rating |
-| REQ-NF-05 | C-01, C-05, C-09 | Before S1 | Teacher sign-off |
-| REQ-NF-06 | C-01, C-09 | By 4 Dec | Calendar (6 double-lesson slots), visit timings |
+| REQ-NF-01, NF-02 | C-01, C-02, C-09, C-10 | W1, W2, every visit | Plans, poster, care card, guide |
+| REQ-NF-03 | C-02, C-03 | Before W1 | Inspection checklist |
+| REQ-NF-04 | C-01, C-02 | All sessions; W1/W2 turn rota | Registers, turn rota, bench rating |
+| REQ-NF-05 | C-01, C-05, C-09 | Before W1 | Teacher sign-off |
+| REQ-NF-06 | C-01, C-09 | By 4 Dec | Calendar (4 double-lesson slots), visit timings |
 | REQ-NF-07 | C-11, C-08 | Ongoing | Budget sheet + receipts (≤ 450 PLN) |
 | REQ-NF-08 | C-05, C-06, C-08, C-11 | Ongoing | Consent list, donor consents |
-| REQ-NF-09 | C-01, C-09 | Before S1 | Group list, bilingual sheets |
+| REQ-NF-09 | C-01, C-09 | Before W1 | Group list, bilingual sheets |
 | REQ-NF-10 | C-02, C-03 | Purchasing; June | Purchase list, inventory |
 | REQ-NF-11 | C-04, C-05, C-09 | Ongoing | Protocol card, 7 identical logbooks |
 | REQ-NF-12 | C-06, C-07, C-11 | Before publication | Subtitles, slides, zrzutka text |
@@ -331,8 +332,8 @@ If the winter holidays overlap with **S1 (1–12 Feb)**, S1 moves to the first s
 - **A-AR-04:** The session windows are targets. Exact dates for both classes are fixed by 4 Dec 2026.
 - **A-AR-05:** The evidence folder sits in the school's cloud account. Logbook originals stay at the row and are scanned monthly.
 - **A-AR-06 *(revised)*:** The bottle and the electronics box fit behind or under pot R within its 30 cm slot, with the box higher than the bottle.
-- **A-AR-07 *(revised)*:** S2 and S3 are 120 min per class. In the "at the pots" station, 3 groups take about 8–10 min each at the row while the others rotate through the other stations. Joint A+B sessions happen only in a large room (OQ-17).
-- **A-AR-08 *(new)*:** Each class can be released for one double lesson (2 × 45 min + break) in each of the 3 windows.
+- **A-AR-07 *(revised)*:** W1 and W2 are 120 min per class. In the "at the pots" station, 3 groups take about 8–10 min each at the row while the others rotate through the other stations. Joint A+B sessions happen only in a large room (OQ-17).
+- **A-AR-08 *(new)*:** Each class can be released for one double lesson (2 × 45 min + break) in March and one in June.
 - **Open questions** are listed once, in `requirements.md` §11 (OQ-02b, 03, 04, 05, 08, 09, 10, 12–17). OQ-07 (table fit) is closed. OQ-11 (open celebration) is in `goals.md`.
 
 ---
@@ -341,9 +342,9 @@ If the winter holidays overlap with **S1 (1–12 Feb)**, S1 moves to the first s
 
 | Check | Result | Notes |
 |---|---|---|
-| Completeness | PASS | 11 components, each with inputs, outputs and an owner. The funding flow (C-11), group ownership and logbook flow (C-09), 3 two-hour sessions with stations, the 2-session fallback, and the IB-only Dec–Jan period are added. Every failure has a recovery. |
-| Consistency | PASS | Matches `requirements.md` v1.2: 7 pots, A1 A2 A3 R B1 B2 B3, pairs and logbooks, no servo, no teams, GF 15 Jan, G1 26 Feb, G2 12 Mar, G3 18 Jun, G4 25 Jun, cap 450 PLN, S1–S3 (W1–W3; W4–W6 removed), baseline at S1. |
+| Completeness | PASS | 11 components, each with inputs, outputs and an owner. The funding flow (C-11), group ownership and logbook flow (C-09), 2 two-hour workshops with stations, the W1/W2 cancellation rule, IB-group chitting, and the IB-only Dec–Feb period are added. Every failure has a recovery. |
+| Consistency | PASS | Matches `requirements.md` v1.2: 7 pots, A1 A2 A3 R B1 B2 B3, pairs and logbooks, no servo, no teams, GF 15 Jan, G1 26 Feb, G2 12 Mar, G3 18 Jun, G4 25 Jun, cap 450 PLN, W1–W2 (W3–W6 removed), baseline at the start of W1, chitting by the IB group. |
 | Clarity | PASS | Row dimensions, spacing, visit length and frequency, check frequency and turn times are all numbers. |
-| Conflicts | PASS | One "A" per RACI row. Money is always held by adults (A = teacher). "Class vs side of row" is flagged as a limitation. S2/S3 room capacity is handled by stations and turns. Each IB member runs one station, so every RACI row still has one A. |
+| Conflicts | PASS | One "A" per RACI row. Money is always held by adults (A = teacher). "Class vs side of row" is flagged as a limitation. W1/W2 room capacity is handled by stations and turns. Each IB member runs one station, so every RACI row still has one A. |
 | Dependencies | PASS | 3 critical paths (§5) tie DEP-04, 05, 06, 12, 13–15 to GF, G1 and G2. |
 | Testability | PASS | §8 maps all requirements, including F-35…40 and NF-14, to evidence. |
