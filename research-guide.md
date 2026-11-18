@@ -14,7 +14,7 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `wor
 1. Divide the topics between the group members. Suggested split: one person each for Topics 1, 2, 3 and 4. Topics 5–8 are shared.
 2. For every source you use, write the full reference (section 8 shows the format), the date you read it, and 3–5 key facts **in your own words**.
 3. Check each source with the CRAAP test (section 9) before you rely on it.
-4. Deadline: research for Topics 1–4 finished by **mid-January 2027**, before the robot build and Workshop 3. Topic 8 (money) should be started **first**, in December, because funding must be secured by 15 January 2027.
+4. Deadline: research for Topics 1–4 finished by **mid-January 2027**, before the robot build and S1. Topic 8 (money) should be started **first**, in December, because funding must be secured by 15 January 2027.
 
 ---
 
@@ -44,7 +44,7 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `wor
 - COBORU – Lista opisowa odmian 2026: ziemniak (official Polish variety list; see 'Vineta' and 'Impresja'): https://coboru.gov.pl/PlikiWynikow/39_2026_LZO_4_.pdf
 - Grow Your Own Potatoes – UK school potato programme (a useful model for our project): https://foodafactoflife.org.uk/news/grow-your-own-potatoes/
 
-**Output for the process journal:** a one-page "How to grow a potato in a pot" guide with pictures. It becomes the take-home sheet for parents in W4.
+**Output for the process journal:** a one-page "How to grow a potato in a pot" guide with pictures. It becomes the take-home sheet for parents in S2 (planting day).
 
 ---
 
@@ -119,7 +119,7 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `wor
 - **Parts list:** a parts list with prices.
 - **Code:** the code (screenshot or file) with comments.
 - **Calibration table:** sensor readings in dry compost, damp compost and wet compost.
-- **Test log:** at least 5 test runs before W3.
+- **Test log:** at least 5 test runs before S1 (the robot demo in early February).
 
 ---
 
@@ -171,13 +171,13 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `wor
 - International Potato Center (CIP) – *Facts and figures about the potato*: https://cipotato.org/wp-content/uploads/2017/04/Facts-and-Figures-Potato-Eng-2017.pdf
 - FAO – "Doubling global potato production in 10 years is possible" (Director-General's speech, 30 May 2022): https://sfcs.fao.org/newsroom/detail/doubling-global-potato-production-in-10-years-is-possible/en
 - UN – SDG 2 Zero Hunger (targets): https://unric.org/en/17goals/sdg-2/
-- Our World in Data – SDG 2 tracker (data and charts for W1): https://ourworldindata.org/sdgs/zero-hunger
+- Our World in Data – SDG 2 tracker (data and charts for S1): https://ourworldindata.org/sdgs/zero-hunger
 
-**Output for the process journal:** a one-paragraph justification for each global context, and the picture cards and map for W1.
+**Output for the process journal:** a one-paragraph justification for each global context, and the picture cards and map for S1.
 
 ---
 
-## Topic 6 – Safety (shared, must be done before W2)
+## Topic 6 – Safety (shared, must be done before S1)
 
 **Questions to answer**
 1. Which parts of the potato plant are toxic, and why? (Glycoalkaloids: solanine and chaconine.)
