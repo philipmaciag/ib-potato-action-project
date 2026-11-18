@@ -1,10 +1,20 @@
 # Workshop Plan
 
 **Project:** Educating children about food security and sustainable farming through a semester-long potato-growing project
-**Community:** MYP 1–2 students (about 20–25 children)
+**Community:** two MYP 1–2 classes (Class A and Class B). Each class is split into 3 groups of 5–8 children, so there are 6 groups and about 30–48 children.
 **Leaders:** the IB student group (about 4 students)
-**Setting:** indoors, one classroom of about 15 m². Six 10 L pots stand on one desk (about 100 × 70 cm) under an LED grow light that runs 12–14 hours a day on a timer.
 **Period:** December 2026 – June 2027
+
+**Setting:** indoors, in one classroom of about 15 m².
+- **The row:** 7 pots of 10 L stand in one row along a wall, about 2.1 m long and 35 cm deep including the trays.
+- **Light:** two LED grow light bars hang above the row on one timer, set to 12–14 hours a day.
+
+```
+  wall  ──────────────────────────────────────────────────────────
+         [A1]   [A2]   [A3]   [ R ]   [B1]   [B2]   [B3]
+        group  group  group  robot   group  group  group
+         Class A pots          pot       Class B pots
+```
 
 Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `research-guide.md`
 
@@ -12,46 +22,50 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `res
 
 ## 1. Overview
 
-There are two kinds of activity:
+**Who looks after which pot**
+- **The children:** each group adopts **one pot for the whole season** and waters it **themselves**, using the finger test and the watering table (section 3). This is how they learn.
+- **The robot:** the IB student group designs and builds it to water **pot R** automatically, with a moisture sensor and a small pump. It gives the children something to compare themselves with.
+- **The big question:** *Who grows potatoes better: us or the robot?* It comes with a friendly competition: Class A against Class B, and group against group.
 
-1. **Six workshops** (40 minutes each) that the student group runs for the whole MYP 1–2 class.
-2. **A care routine** (5–10 minutes, 2–3 times a week) carried out by the *team of the month*: 4–5 children who look after the children's 3 pots. A student leader supervises.
+**Two kinds of activity**
+1. **Six workshops, 40 minutes each, run separately for each class**, so there are **12 sessions in total**. In W4 (planting) and W6 (harvest), groups come to the pots in turns, because the room is small.
+2. **A care routine:** each group sends **a pair of children 2–3 times a week for 5–10 minutes** to look after its own pot. They record every visit in the pot's logbook. An IB student leader checks all pots once a week.
 
-| # | When | Workshop | Main hands-on activity | Children's team on duty |
-|---|---|---|---|---|
-| W1 | 7–18 Dec 2026 | Where does our food come from? | First survey and quiz, the potato's journey from the Andes to Poland | – |
-| W2 | 11–22 Jan 2027 | Inside a potato | Look at tubers and "eyes", set up a sprouting experiment | – |
-| W3 | 1–12 Feb 2027 | Meet the robot + chitting | Robot demo, finger test vs. sensor, every child chits a potato | Team 1 (February) |
-| W4 | 1–12 Mar 2027 | Planting day | Mix soil, plant 6 pots, assign robot and children pots by coin toss | Team 2 (March) |
-| W5 | 10–21 May 2027 | How is it growing? | Earthing up, measuring, graphing robot vs. children, specialist interview | Team 3 (April) → Team 4 (May) |
-| W6 | 1–11 Jun 2027 (buffer to 18 Jun) | Harvest and results | Dig up, count and weigh potatoes, final quiz, presentation | Team 5 (June) |
+| # | When | Workshop | Main hands-on activity |
+|---|---|---|---|
+| W1 | 7–18 Dec 2026 | Where does our food come from? | First survey and quiz; the potato's journey from the Andes to Poland |
+| W2 | 11–22 Jan 2027 | Inside a potato | Look at tubers and "eyes"; set up a sprouting experiment; **groups formed** |
+| W3 | 1–12 Feb 2027 | Meet the robot + chitting | Robot prototype demo; finger test vs. sensor; each group chits 3 seed potatoes |
+| W4 | 1–12 Mar 2027 | Planting day | Each group picks its best potato and plants its pot; the robot's potato goes into R |
+| W5 | 10–21 May 2027 | How is it growing? | Earthing up, measuring, graphing groups vs. robot, specialist interview |
+| W6 | 1–11 Jun 2027 (buffer to 18 Jun) | Harvest and results | Dig up, count and weigh; results table; final quiz; presentation |
 
-**How each workshop is built.** Every workshop follows the same four steps of the experiential learning cycle (Kolb): *do* something hands-on, *notice* what happened, *understand* the idea behind it, and *try* it again in a new way. Gardening is good for this: reviews of school-garden research found positive effects on science learning, especially when children use what they learn in a real task (Blair, 2009; Williams & Dixon, 2013).
+**How each workshop is built.** Every workshop follows the experiential learning cycle (Kolb): *do* something hands-on, *notice* what happened, *understand* the idea behind it, and *try* it again in a new way. Reviews of school-garden research found positive effects on science learning, especially when children use what they learn in a real task (Blair, 2009; Williams & Dixon, 2013).
 
 **Standard 40-minute structure**
 
 | Minutes | Step | What happens |
 |---|---|---|
-| 0–5 | Hook | A question, object or surprise (for example a mystery bag) |
-| 5–20 | Do | Hands-on activity in teams of 4–5 |
-| 20–30 | Notice and understand | Teams share what they saw, and the leaders explain the science |
-| 30–37 | Try | A short challenge or prediction that uses the new idea |
+| 0–5 | Hook | A question, object or surprise |
+| 5–20 | Do | Hands-on activity in the 3 groups (5–8 children each) |
+| 20–30 | Notice and understand | Groups share what they saw, and the leaders explain the science |
+| 30–37 | Try | A short challenge or prediction using the new idea |
 | 37–40 | Exit ticket | One sentence or drawing: "Today I learned…" (this is evidence) |
 
-**Roles for the student leaders (rotate every workshop)**
+**Roles for the student leaders (rotate every session)**
 
 | Role | Job |
 |---|---|
 | Lead | Runs the timing and introduces each step |
 | Demonstrator | Shows the activity and handles the knife, robot and other equipment |
-| Helper | Moves between teams and supports children who need help |
-| Recorder | Takes photos (only of children with consent), collects exit tickets and notes what worked |
+| Helpers (2) | Each supports one or two groups; with 5–8 children per group, every group needs an adult or leader nearby |
+| Recorder | Takes photos (only of children with consent), collects exit tickets and notes what worked. The lead or a helper covers this if only 4 leaders are present |
 
 ---
 
 ## 2. Workshops in detail
 
-### W1 – Where does our food come from? (7–18 Dec)
+### W1 – Where does our food come from? (7–18 Dec, once per class)
 
 **Learning goals.** By the end, children can:
 - say where potatoes come from (the Andes in South America)
@@ -59,7 +73,7 @@ There are two kinds of activity:
 - name the part of the potato plant that we eat
 
 **Materials**
-- Printed first survey and the 8-question quiz (Appendix A), one per child
+- Printed first survey and 8-question quiz (Appendix A), one per child
 - A world map
 - A "mystery bag" with a potato, a sweet potato and a carrot
 - Picture cards of the potato's journey: Andes → Spain (16th century) → Europe → Poland
@@ -67,15 +81,15 @@ There are two kinds of activity:
 **Steps**
 1. **Hook (5 min):** children feel inside the mystery bag and guess which item is a stem, which is a root, and which isn't related to the potato at all. Answer: the potato is a swollen underground stem (a tuber), the carrot is a root, and the sweet potato is a different plant.
 2. **First survey and quiz (10 min):** individual and anonymous, using numbers instead of names. Collect them and do not mark them in class.
-3. **Potato journey (10 min):** teams put the picture cards on the map in order.
+3. **Potato journey (10 min):** groups put the picture cards on the map in order.
 4. **Understand (10 min):** what food security is, and why potatoes matter. Potatoes are among the world's most important food crops, and over a billion people eat them (CIP; FAO). Link to UN Sustainable Development Goal 2: Zero Hunger.
 5. **Exit ticket (5 min):** "One food I eat that grows underground is…"
 
-**Evidence collected:** first surveys, first quiz results, photos and exit tickets.
+**Evidence collected:** first surveys and quizzes (kept separately for each class), photos and exit tickets.
 
 ---
 
-### W2 – Inside a potato (11–22 Jan)
+### W2 – Inside a potato (11–22 Jan, once per class)
 
 **Learning goals.** By the end, children can:
 - point out the eyes and sprouts on a potato
@@ -87,157 +101,160 @@ There are two kinds of activity:
 - A knife and cutting board, used by the demonstrator only
 - Magnifying glasses
 - Clear cups with toothpicks and water for the sprouting experiment
-- Labels and drawing sheets
+- Labels
+- Group name cards
 
 **Steps**
 1. **Hook (5 min):** "Can a potato grow without seeds?"
-2. **Do (15 min):** teams look at the potatoes with magnifying glasses, count the eyes and draw them. The demonstrator cuts one potato open. Each team sets up a cup experiment: a potato held by toothpicks with its lower half in water, placed on a windowsill.
+2. **Do (15 min):** groups look at the potatoes with magnifying glasses, count the eyes and draw them. The demonstrator cuts one potato open. Each group sets up a cup experiment: a potato held by toothpicks with its lower half in water, placed on a windowsill.
 3. **Understand (10 min):** what a tuber, an eye and a stolon are. A new plant grows from an eye, and one plant can produce many new tubers (CIP).
-4. **Safety rule (5 min):** potatoes that are green or sprouting contain more glycoalkaloids (solanine). Leaves, stems and berries must never be eaten (BfR). Children repeat the rule: **"Green = don't eat."**
-5. **Form the care teams (3 min):** announce Teams 1–5 (and Team 6, the data team, if there are 24 or more children) and which month each team looks after the plants.
+4. **Safety rule (4 min):** green or sprouting potatoes contain more glycoalkaloids (solanine). Leaves, stems and berries must never be eaten (BfR). Children repeat the rule: **"Green = don't eat."**
+5. **Form the groups (3 min):** each class is split into 3 groups. Each group chooses a name, and its pot is announced: A1–A3 for Class A, B1–B3 for Class B.
 6. **Exit ticket:** draw a potato and label one eye.
 
-**Follow-up:** each team checks its cup once a week and records the length of the sprout.
+**Follow-up:** each group checks its cup once a week and records the sprout length.
 
 ---
 
-### W3 – Meet the robot + chitting (1–12 Feb)
+### W3 – Meet the robot + chitting (1–12 Feb, once per class)
 
 **Learning goals.** By the end, children can:
 - explain how the robot "decides" when to water (sensor, then decision, then pump)
-- use the finger test themselves
-- set up a seed potato for chitting
+- do the finger test themselves
+- set up seed potatoes for chitting
 
 **Materials**
-- The robot prototype (fixed-tube version; the 180° arm must pass its bench test by 26 Feb)
+- The robot prototype (it must pass its bench test by 26 Feb)
 - A dry pot and a wet pot for the demonstration
-- Egg boxes and one certified seed potato per child, plus spares (about 30 potatoes of one variety)
-- A poster of the selection rule (BR-13 in requirements.md)
-- Name labels
+- Egg boxes, **3 certified seed potatoes per group**, and 3 for the robot
+- Group labels
 - Sprout log sheets
-- Team rota poster
+- A poster of the selection rule
 
 **Steps**
-1. **Hook (5 min):** the robot prototype is switched on next to a dry pot. Children predict what it will do, then watch.
-2. **Do (10 min):** each team does the finger test (2–3 cm deep) on both pots. Then they compare their answer with the robot's sensor reading, shown on the micro:bit display.
-3. **Understand (5 min):** the robot follows the same rule as the children: if the soil is dry, water; if not, wait. A robot is consistent but can't see pests or yellow leaves. A human can, but might forget.
-4. **Prediction (5 min):** "Who will grow bigger potatoes: the robot or us?" Each child writes a prediction. This is the experiment's hypothesis.
-5. **Chitting (12 min):** each child places a seed potato in an egg box with the most eyes facing up, labels it with their name, and puts it in a cool, bright place (Thrive; RHS). Show the rule that will be used to choose the best 6 potatoes in March (firm and healthy, 40–60 g, 2–5 short strong sprouts, then lots). Introduce the team rota (Teams 1–5, 4–5 children each) and Team 1's job for February: check the potatoes and fill in the sprout log weekly.
-6. **Exit ticket:** "I think the ___ will win because…"
+1. **Hook (5 min):** the robot is switched on next to a dry pot. Children predict what it will do, then watch.
+2. **Do (10 min):** each group does the finger test (2–3 cm deep) on both pots, then compares its answer with the robot's sensor reading on the micro:bit display.
+3. **Understand (5 min):** the robot follows the same rule as the children: if the soil is dry, water; if not, wait. A robot never forgets, but it can't see pests or yellow leaves. A human can, but might forget.
+4. **Prediction (5 min):** "Who will grow more potatoes: our group or the robot?" Each child writes a prediction. This is the experiment's hypothesis.
+5. **Chitting (12 min):** each group puts its 3 seed potatoes in an egg box, most eyes facing up, labels the box (for example "A2"), and places it in a cool, bright spot (Thrive; RHS). Show the **selection rule** for March: firm and healthy, 40–60 g, 2–5 short strong sprouts, then draw lots. The leaders chit the robot's 3 potatoes the same way.
+6. **Exit ticket:** "I think ___ will win because…"
 
-**Evidence collected:** prediction sheets, photos of the robot demo, the first sprout log entries.
+**Evidence collected:** predictions, robot demo photos, the first sprout log entries.
 
 ---
 
 ### W4 – Planting day (1–12 Mar)
 
+**Format:** the 7 pots are in one small room, so groups come **one or two at a time**, about 15 minutes each, for example during one double lesson per class. The robot pot R is planted by the IB group in front of the first groups.
+
 **Learning goals.** By the end, children can:
 - mix potting soil
 - plant a seed potato at the right depth
-- explain why the experiment must be a fair test
+- explain why the comparison must be fair
 
 **Materials**
-- 6 clear 10 L pots with black paper sleeves
-- 6 drip trays and a plastic mat
-- 2 × 50 L bags of universal potting compost
+- 7 clear 10 L pots with black paper sleeves
+- 7 drip trays and a long plastic mat along the wall
+- 2 × 50 L bags of potting compost
 - Perlite
 - Slow-release fertiliser
 - Gloves
-- A ruler
-- A coin
-- Pot labels (R1–R3, C1–C3)
-- The handover sheet (Appendix C)
-- Take-home instruction sheets for parents
+- Ruler and kitchen scale
+- Pot labels
+- One **pot logbook** per pot (Appendix C)
 
-**Steps**
-1. **Hook (5 min):** choose the best 6 chitted potatoes using the rule shown in W3. Selection is anonymous, by tuber code, so nobody's potato is picked for being theirs.
-2. **Mix soil (8 min):** about 70% potting compost and 20% perlite, plus fertiliser. Each team mixes one bucket.
-3. **Plant (12 min):**
-   - Fill each pot to about 10 cm.
-   - Place 1 seed potato with its sprouts up.
-   - Cover with about 10 cm of soil. The pot is now about half full.
-   - The RHS approach for containers is to start half full and add more soil as the stems grow (RHS).
-4. **Fair test (8 min):**
-   - **Pairs and coin toss:** the 6 potatoes are put into 3 pairs of similar weight. For each pair, a coin toss decides which potato goes to the robot (R) and which to the children (C). Children name the things that must stay the same: same soil, same potato size, same light, same pot.
-   - **Calibrate:** the demonstrator calibrates the robot's sensor in the robot pots.
-5. **Hand over (4 min):** Team 2 receives the care rota and the handover sheet.
-6. **Take home (3 min):** the remaining chitted potatoes go home with a one-page planting guide for parents.
+**Steps for each group**
+1. **Choose (3 min):** use the selection rule to pick the group's best potato and weigh it. The leaders check that all 7 chosen potatoes weigh 40–60 g, so the start is fair.
+2. **Mix and fill (4 min):** about 70% compost and 20% perlite, plus fertiliser. Fill the pot to about 10 cm.
+3. **Plant (4 min):** sprouts up, cover with about 10 cm of soil. The pot is now about half full; the RHS method is to add more soil later as the stems grow (RHS).
+4. **Fair test (2 min):** name what must stay the same for every pot: same soil, same pot, same light, potatoes of similar size. Point out the one difference: **who waters**.
+5. **Hand over the logbook (2 min):** the group writes the first entry and agrees its pair rota (who comes on which days).
 
-**Evidence collected:** planting photos, the coin-toss result, the first handover sheet, and the number of potatoes sent home.
+**After planting**
+- **Robot:** the robot's sensor is calibrated in pot R, and the robot is switched on.
+- **Spare potatoes:** the group's spare chitted potatoes can go home with a one-page planting guide for parents (optional).
+
+**Evidence collected:** planting photos, the weights of the 7 chosen potatoes, the first logbook entries.
 
 ---
 
-### W5 – How is it growing? (10–21 May)
+### W5 – How is it growing? (10–21 May, once per class)
 
 **Learning goals.** By the end, children can:
 - measure a plant's height
 - add soil around the stems (earthing up)
-- read a simple line graph comparing robot and children pots
+- read a simple chart comparing the group pots and the robot pot
 
 **Materials**
 - Rulers or tape measure
-- Spare potting compost
-- The weekly data so far (from the care logs, or from the data team)
-- A printed graph template
-- Video of the specialist interview (if recorded), with a laptop or projector
+- Spare compost
+- The weekly height data from all 7 logbooks
+- A printed chart template
+- Video of the specialist interview (if recorded)
 
 **Steps**
-1. **Hook (5 min):** lift the black paper on one clear pot. Can anyone see baby potatoes?
-2. **Do (12 min):**
-   - **Measure:** teams measure the stems of all 6 plants.
+1. **Hook (5 min):** lift the black paper on the group's pot. Can anyone see baby potatoes? (2 minutes at most, then put the paper back.)
+2. **Do (12 min), in turns at the pots:**
+   - **Measure:** each group measures its own plant and the robot's plant.
    - **Earth up:** if the stems are about 15 cm above the soil, add soil until only the top leaves show. Earthing up keeps the new potatoes covered so they don't turn green.
-3. **Understand (10 min):** plot the heights on the graph (R pots vs. C pots). Ask: "Is there a difference? Why might that be?" Then talk about how water matters most while the potatoes are forming (University of Idaho Extension).
-4. **Specialist (8 min):** show a 5–8 minute extract from the interview, then collect children's questions to send to the specialist.
-5. **Exit ticket:** "My prediction from February was… now I think…"
+3. **Understand (10 min):** plot all 7 heights on the chart. Compare Class A pots, Class B pots and R. Ask: "Is there a difference? Why might that be? Did any group forget to water?" Then explain why water matters most while the potatoes are forming (University of Idaho Extension).
+4. **Specialist (8 min):** show a 5–8 minute extract from the interview, then collect children's questions.
+5. **Exit ticket:** "My prediction in February was… now I think…"
 
-**Evidence collected:** the measurement sheet, the graph and the updated exit tickets.
+**Evidence collected:** the chart, measurement sheets and exit tickets.
 
 ---
 
 ### W6 – Harvest and results (1–11 Jun)
 
+**Format:** groups harvest their own pot in turns. The robot pot R is harvested last, in front of both classes if possible, or filmed for the class that isn't there.
+
 **Learning goals.** By the end, children can:
-- harvest potatoes carefully
-- weigh and count them
-- compare the results with their prediction
+- harvest carefully
+- weigh and count potatoes
+- compare the result with their prediction
 - present one finding
 
 **Materials**
 - A tarpaulin or large tray
 - Kitchen scale
 - Gloves
-- A results table for each pot (number of tubers, total weight, biggest tuber)
+- The results table (Appendix D)
 - The final quiz and survey
 - Certificates
 
-**Steps**
-1. **Hook (3 min):** drumroll, tip out the first robot pot.
-2. **Do (12 min):** tip each pot onto the tarpaulin. Teams find every potato, count and weigh them, and record the results. Put any green potatoes aside: they are not to be eaten.
-3. **Understand (8 min):** total the results for the R pots and the C pots. Who won? Was the test fair? What would we change next time?
-4. **Final quiz and survey (10 min):** the same 8 questions as in W1.
-5. **Present (7 min):** each team says one thing it learned. Team 5 presents the results to the class, and to parents if a parents' event is planned.
+**Steps for each group**
+1. **Dig (5 min):** tip the pot onto the tarpaulin and find every potato. Set aside any green potatoes: they are not to be eaten.
+2. **Count and weigh (5 min):** record the number of potatoes, the total weight and the biggest one in the results table.
+3. **Compare (5 min):** total water given (from the logbook) and grams of potato per litre of water.
+
+**Whole class afterwards (one 40-minute lesson per class)**
+1. **Results reveal (10 min):** the full table of all 7 pots. Who grew the most? How did the robot do? Which class won?
+2. **Understand (8 min):** was the comparison fair? There is only one robot pot, so a single result can be luck. What would we change next time?
+3. **Final quiz and survey (10 min):** the same 8 questions as in W1.
+4. **Present (10 min):** each group presents one finding. Certificates for every group, with titles like "Biggest harvest", "Best logbook", "Most water-efficient".
 
 **After the workshop**
 - **Washing and storage:** clean potatoes are washed and stored in a cool, dark place.
-- **Who gets the harvest:** the teacher decides whether it goes home or is cooked by adults in the school kitchen, following school food hygiene rules.
-- **Data:** the student group analyses the first and final quizzes and the experiment data for the final presentation.
+- **Who gets the harvest:** the teacher decides whether it goes home with the groups or is cooked by adults in the school kitchen, following school food hygiene rules.
+- **Data:** the IB group analyses the first and final quizzes (per class and overall) and the comparison data for its final presentation.
 
 ---
 
-## 3. Care routine for the team of the month
+## 3. Care routine for each group
 
 | | |
 |---|---|
-| How often | 2–3 times a week, 5–10 minutes (for example Monday, Wednesday, Friday at break) |
-| Who | The 4–5 children of the current team, with one student leader |
-| Only the C pots | The robot looks after R1–R3. Children may *check* the R pots but never water them |
+| How often | 2–3 times a week, 5–10 minutes (for example at a set break) |
+| Who | **A pair from the group**, taking turns following the group's own rota. With 5–8 children, each pair comes about once a week |
+| Which pot | **Only the group's own pot.** Nobody waters pot R; the robot does that |
+| Supervision | An IB student leader checks all 7 pots and logbooks once a week (for example every Monday) |
 
 **Each visit**
-1. Finger test in each C pot, 2–3 cm deep. Dry → water. Damp → don't water.
-2. Water using the measuring jug according to the table below, and record the amount in the log.
+1. Finger test, 2–3 cm deep. Dry → water. Damp → don't water.
+2. Water using the measuring jug according to the table below, and record the amount in the pot's logbook.
 3. Look under the leaves for aphids. Remove any yellow or dead leaves.
-4. Check the robot's water tank and refill it if it's below the marked line.
-5. Once a week (on Mondays) measure the height of all 6 plants.
+4. Mondays only: measure the plant's height and record it. The leader also records pot R.
 
 **How much water per 10 L pot**
 
@@ -248,11 +265,13 @@ There are two kinds of activity:
 | Flowering and potatoes forming | May | about 0.5–0.75 L | Every 2 days |
 | Leaves turning yellow | Late May | Less, then stop | Stop when leaves yellow, and by 28 May at the latest |
 
-**Changeover at the end of each month:** the old team fills in the handover sheet (Appendix C) and explains it to the new team in 5 minutes.
-
 **Holidays and long weekends**
-- Water the C pots well the day before.
-- The robot covers the R pots. For breaks longer than 4 days, a student leader or the teacher visits once.
+- Each group waters its pot well on the last school day before the break.
+- The robot covers pot R. For breaks longer than 4 days, an IB leader or the teacher visits once and records what they did in the logbooks.
+
+**Fair-play rules**
+- A forgotten visit is part of the result: write it in the logbook, don't hide it.
+- Leaders don't water a group's pot except on holiday visits.
 
 ---
 
@@ -262,7 +281,7 @@ There are two kinds of activity:
 - **Hygiene:** children wear gloves when handling soil and compost, and everyone washes their hands afterwards.
 - **Sharp tools:** only the demonstrator uses knives or scissors.
 - **Robot:** low voltage only (5 V or batteries). The electronics stay in a closed box above the water level. Children don't touch the wiring.
-- **Classroom:** keep cables off the floor, keep the pots on drip trays, and keep doors and walkways clear.
+- **The row:** cables run along the wall, never across the floor. The pots sit on trays on a mat, and the row must not block doors or walkways.
 - **Photos and video:** only of children whose parents have given written consent. Children are not identified by name in anything published, including the interview video.
 - **Allergies:** check for allergies to soil, mould or latex before the gloves are chosen.
 
@@ -271,9 +290,9 @@ There are two kinds of activity:
 ## 5. Including every child
 
 - **Picture-based materials:** worksheets use pictures and few words.
-- **Different jobs:** jobs in each team vary (measurer, waterer, recorder, reporter), so every child can take part in a way that suits them.
+- **Jobs within each group:** measurer, waterer, logbook writer, reporter. The jobs rotate, so every child does each one at least once.
 - **Bilingual key words:** key vocabulary is shown in English and Polish, for example *bulwa* (tuber), *kiełek* (sprout), *podlewanie* (watering) and *obsypywanie* (earthing up).
-- **Mobility:** children with limited mobility can do the measuring and recording at the desk.
+- **Mobility:** children with limited mobility can do the logbook and measuring at a desk.
 
 ---
 
@@ -307,29 +326,30 @@ The same quiz is used in W1 and W6. Score 1 point per correct answer, 8 in total
 - **Yes / no:** "Have you ever grown food yourself?"
 - **Open question:** "Where does the food in your fridge come from?"
 
-## Appendix C – Monthly handover sheet
+## Appendix C – Pot logbook (one per pot; one line per visit)
 
-| Item | Notes |
-|---|---|
-| Team number and month | |
-| Number of care visits done | |
-| Total water given per pot (C1 / C2 / C3) | |
-| Plant heights on the last Monday (all 6 pots) | |
-| Problems noticed (pests, yellow leaves, robot errors, tank empty) | |
-| Advice for the next team | |
-| Signed (old team / new team / student leader) | |
+**Pot:** ____ (A1–A3, B1–B3, or R) **Group name:** ________ **Pair rota:** ________
 
-## Appendix D – Weekly data sheet (data team or team of the month)
+| Date | Who (pair) | Soil dry? (Y/N) | Water given (L) | Height (cm, Mondays) | Pests / yellow leaves? | Notes |
+|---|---|---|---|---|---|---|
+| | | | | | | |
 
-| Date | Pot | Height (cm) | Water given (L) | Soil damp? (Y/N) | Notes |
-|---|---|---|---|---|---|
-| | R1 | | robot | | |
-| | R2 | | robot | | |
-| | R3 | | robot | | |
-| | C1 | | | | |
-| | C2 | | | | |
-| | C3 | | | | |
+*Pot R's logbook is kept by the IB group: robot watering events (from the micro:bit log or tank level), heights and any robot faults.*
+
+## Appendix D – Harvest results table
+
+| Pot | Class | Potatoes (count) | Total weight (g) | Biggest (g) | Total water (L) | g per L | Visits missed |
+|---|---|---|---|---|---|---|---|
+| A1 | A | | | | | | |
+| A2 | A | | | | | | |
+| A3 | A | | | | | | |
+| **R** | robot | | | | | | – |
+| B1 | B | | | | | | |
+| B2 | B | | | | | | |
+| B3 | B | | | | | | |
+| **Class A average** | | | | | | | |
+| **Class B average** | | | | | | | |
 
 ---
 
-**Sources referred to:** see `research-guide.md`, section 8 (full reference list).
+**Sources referred to:** see `research-guide.md`, section 9 (full reference list).

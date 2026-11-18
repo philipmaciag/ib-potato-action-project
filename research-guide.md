@@ -11,10 +11,10 @@ This guide follows the **Research** section of the Action Proposal. For each top
 Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `workshop-plan.md`
 
 **How to use it**
-1. Divide the topics between the group members. Suggested split: one person each for Topics 1, 2, 3 and 4. Topics 5–7 are shared.
+1. Divide the topics between the group members. Suggested split: one person each for Topics 1, 2, 3 and 4. Topics 5–8 are shared.
 2. For every source you use, write the full reference (section 8 shows the format), the date you read it, and 3–5 key facts **in your own words**.
 3. Check each source with the CRAAP test (section 9) before you rely on it.
-4. Deadline: research for Topics 1–4 finished by **mid-January 2027**, before the robot build and Workshop 3.
+4. Deadline: research for Topics 1–4 finished by **mid-January 2027**, before the robot build and Workshop 3. Topic 8 (money) should be started **first**, in December, because funding must be secured by 15 January 2027.
 
 ---
 
@@ -90,7 +90,7 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `wor
 **Questions to answer**
 1. How does a **capacitive** soil-moisture sensor work, and why is it better than a resistive one?
 2. How does a microcontroller (micro:bit or Arduino) switch a pump on and off safely, using a relay or transistor?
-3. How can a **servo** move the arm to each of the 3 robot pots (a 180° sweep)?
+3. Our robot waters **one pot (R)** with a fixed tube. How do we place the outlet so water lands on the soil, spreads evenly, and doesn't hit the sensor? (Optional extra: a servo that "points" or waves a flag when it waters, to make the robot more visible to the children.)
 4. What moisture threshold should trigger watering, and what is **hysteresis**? (It stops the pump switching on and off too often.)
 5. How do we calibrate the sensor in *our* compost, using one dry and one wet reading?
 6. How do we keep it safe: low voltage, electronics above the water, a closed box?
@@ -102,6 +102,7 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `wor
 - **Hysteresis:** water when the reading falls below a low threshold, and stop only when it rises above a high threshold. This gives stable watering cycles (Luis Llamas).
 - **Polish teachers' guide:** the **IoT4Schools** project (Erasmus+, led from Poland) has a free guide for teachers. Students in groups of 3–4 build a micro:bit irrigation prototype with a pump and relay over about 6–8 lessons. It also explains how to send data online.
 - **Water placement:** point the water outlet at the soil, **not** directly at the sensor (AutoWater project notes).
+- **Our design:** one pot, one sensor, one pump, one fixed tube. This is the simplest version in the guides above, so the group can spend its time on calibration, testing and logging rather than mechanics.
 
 **Sources**
 - IoT4Schools – *Using IoT Devices for Water Conservation and Preservation of School Gardens* (teachers' guide, Kofteros & Tsaliki, Erasmus+ project 2023-1-PL01-KA220-SCH-000154043): https://www.iot.fizyka.pw.edu.pl/wp-content/uploads/2026/04/gardening-system-guidelines.pdf
@@ -215,7 +216,41 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `wor
 
 ---
 
-## 8. Reference list (APA 7 style)
+## Topic 8 – Getting the money (shared, start in December)
+
+*From the AP actions: "Figure out a way to acquire the materials required for the workshops and the robot"*
+
+**Questions to answer**
+1. What exactly do we need, and what does it cost? Make a priced shopping list from real shops (soil, perlite, 7 pots or buckets, trays, 2 LED bars + timer, robot parts, certified seed potatoes).
+2. What can we **borrow or get free**? Examples: a micro:bit from the IT department, a kitchen scale, buckets from the school kitchen or a bakery, a donation of soil or seed potatoes from a local garden centre.
+3. Who in the school can fund small projects? Examples: the parents' council (Rada Rodziców), a school or city participatory budget.
+4. What fundraising is allowed at school, and what permission do we need?
+5. Are there competitions or grants open now that fit the project?
+
+**What we found so far (check the details)**
+- **Collections at school:** a collection held only among students on school grounds needs the headteacher's permission and is then not a public collection under the law on public collections (Portal Oświatowy). Ask for **written** permission before any bake sale or collection.
+- **Online crowdfunding:** zrzutka.pl is a free Polish platform with no fee, for raising money for a chosen cause. It suits family and community support.
+- **Participatory budgets:** the Ministry of Education has promoted student participatory budgets, where students propose projects and vote on them (MEN/GovTech campaign). Some Polish school budgets fund very small projects; Kraków's included one for 405 zł.
+- **Competition prize:** Fundacja ORLEN's programme "Być jak Ignacy" (2026/27 edition) can be joined at any time and offers cash prizes of up to 8,000 zł for schools. Evaluation runs until 7 May 2027. It's a prize, not money up front.
+- **Closed for this year:** EkoCzynni (Fundacja ORLEN, up to 10,000 zł for an eco-project) closed on 23 October 2026. Note it for next year's group.
+
+**Sources**
+- Portal Oświatowy – Czy dyrektor może prowadzić zbiórkę pieniężną wśród uczniów…: https://www.portaloswiatowy.pl/analizy-i-interpretacje/czy-dyrektor-moze-prowadzic-zbiorke-pieniezna-wsrod-uczniow-aby-wspomoc-uchodzcow-21309.html
+- Zrzutka.pl (crowdfunding platform): https://zrzutka.pl
+- MEN / GovTech – Kampania edukacyjna dotycząca budżetów partycypacyjnych (Uczniowski budżet partycypacyjny): https://www.gov.pl/attachment/881a5e22-490c-443c-9f21-91badeb1b889
+- Kraków – accepted school participatory budget projects (example of small projects): https://mlodziez.krakow.pl/wp-content/uploads/2025/02/Projekty-zaakceptowane-SZBO-ZSPM.pdf
+- Warto Wiedzieć – "Do 8 tys. zł dla szkół – konkurs dla młodych naukowców" (Być jak Ignacy): https://wartowiedziec.pl/edukacja-kultura-i-sport/81887-do-8-tys-zl-dla-szkol-konkurs-dla-mlodych-naukowcow
+- Warto Wiedzieć – "Ruszyła trzecia edycja programu EkoCzynni": https://wartowiedziec.pl/rozwoj-i-fundusze/82008-ruszyla-trzecia-edycja-programu-ekoczynni
+
+**Output for the process journal:**
+- **Budget:** a priced budget table (planned vs. actual).
+- **Funding plan:** who to ask, when, and what we offer in return (a thank-you on the poster, an invitation to the harvest).
+- **Permissions:** copies of permission letters.
+- **Thank-you list:** a list of everyone who donated or lent something.
+
+---
+
+## 9. Reference list (APA 7 style)
 
 Use your school's citation style if it's different. APA is shown here.
 
@@ -232,10 +267,13 @@ Use your school's citation style if it's different. APA is shown here.
 - King, B. A., & Stark, J. C. (n.d.). *Potato irrigation management* (BUL 789). University of Idaho Cooperative Extension System. https://objects.lib.uidaho.edu/uiext/uiext24576.pdf
 - Kofteros, A., & Tsaliki, F. (n.d.). *Using IoT devices for water conservation and preservation of school gardens* (IoT4Schools teachers' guide). https://www.iot.fizyka.pw.edu.pl/wp-content/uploads/2026/04/gardening-system-guidelines.pdf
 - Kolb, D. A. (1984). *Experiential learning: Experience as the source of learning and development*. Prentice Hall.
+- Fundacja ORLEN / Warto Wiedzieć. (2026, September 17). *Do 8 tys. zł dla szkół – konkurs dla młodych naukowców*. https://wartowiedziec.pl/edukacja-kultura-i-sport/81887-do-8-tys-zl-dla-szkol-konkurs-dla-mlodych-naukowcow
 - Llamas, L. (n.d.). *Automatic watering system with Arduino*. https://www.luisllamas.es/en/arduino-automatic-watering-system/
+- Ministerstwo Edukacji i Nauki & GovTech Polska. (n.d.). *Kampania edukacyjna dotycząca budżetów partycypacyjnych*. https://www.gov.pl/attachment/881a5e22-490c-443c-9f21-91badeb1b889
 - Makerguides. (n.d.). *How to use a capacitive soil moisture sensor with Arduino*. https://www.makerguides.com/capacitive-soil-moisture-sensor-with-arduino/
 - Microsoft MakeCode. (n.d.). *Plant watering: Make*. https://makecode.microbit.org/projects/plant-watering/make
 - National Capital Poison Center. (n.d.). *Are green potatoes safe to eat?* https://poison.org/articles/are-green-potatoes-safe-to-eat-191
+- Portal Oświatowy. (n.d.). *Czy dyrektor może prowadzić zbiórkę pieniężną wśród uczniów, aby wspomóc uchodźców*. https://www.portaloswiatowy.pl/analizy-i-interpretacje/czy-dyrektor-moze-prowadzic-zbiorke-pieniezna-wsrod-uczniow-aby-wspomoc-uchodzcow-21309.html
 - Plantenga, F. D. M., Siakou, M., Bergonzi, S., Heuvelink, E., Bachem, C. W. B., Visser, R. G. F., & Marcelis, L. F. M. (2016). Regulating flower and tuber formation in potato with light spectrum and day length. *Acta Horticulturae, 1134*, 267–276. https://doi.org/10.17660/ActaHortic.2016.1134.36
 - Royal Horticultural Society [RHS]. (n.d.). *How to grow potatoes*. https://www.rhs.org.uk/vegetables/potatoes/grow-your-own
 - RHS. (n.d.). *How to grow potatoes in containers* (School Gardening). https://rhs.org.uk/education-learning/school-gardening/resources/food-growing/how-to-grow-potatoes-in-containers
@@ -243,12 +281,13 @@ Use your school's citation style if it's different. APA is shown here.
 - Thrive. (n.d.). *Chitting potatoes*. https://www.thrive.org.uk/get-gardening/chitting-potatoes
 - United Nations Regional Information Centre. (n.d.). *Goal 2: Zero hunger*. https://unric.org/en/17goals/sdg-2/
 - Williams, D. R., & Dixon, P. S. (2013). Impact of garden-based learning on academic outcomes in schools: Synthesis of research between 1990 and 2010. *Review of Educational Research, 83*(2), 211–235. https://doi.org/10.3102/0034654313475824
+- Zrzutka.pl. (n.d.). *Zrzutka.pl – free online fundraising*. https://zrzutka.pl
 
 *Students should open each link, confirm the details (author, year, title) and add the date they accessed it. Some pages may have moved or changed.*
 
 ---
 
-## 9. Checking a source: the CRAAP test
+## 10. Checking a source: the CRAAP test
 
 | Letter | Question | Good sign |
 |---|---|---|
