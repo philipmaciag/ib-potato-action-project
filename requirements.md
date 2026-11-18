@@ -38,7 +38,7 @@ v1.1 moved the project from outdoor grow bags to an indoor 6-pot table. It intro
 
 MYP 1–2 students (ages 11–13) mostly see food as something that comes from a shop. Few have planted, cared for and harvested a crop. They also don't know how a staple crop like the potato connects to **food security**, meaning whether people can reliably get enough food. The students' Action Proposal states the need as *"practical knowledge regarding the growth of potatoes, how to grow your own food"*, because *"in the near future growing our own food could be useful."*
 
-The project's response is a series of workshops from December to June for **two MYP 1–2 classes**. **Each group of 5–8 children owns one potato pot** for the whole season. They chit, choose, plant, water, earth up and harvest it themselves. The IB student group builds a **simple watering robot** that cares for a seventh pot in the middle of the row. Children compare their care with the robot's, and the groups and classes compete in a friendly way. This is the *Scientific and Technical Innovation* element. As the AP asks, the group also **finds a way to get the materials**, through a funding plan with the parents' council, donations and a school sale.
+The project's response is a series of workshops from December to June for **two MYP 1–2 classes**. **Each group of 5–8 children owns one potato pot** for the whole season. They choose, plant, water, earth up and harvest it themselves (the IB group chits the tubers beforehand). The IB student group builds a **simple watering robot** that cares for a seventh pot in the middle of the row. Children compare their care with the robot's, and the groups and classes compete in a friendly way. This is the *Scientific and Technical Innovation* element. As the AP asks, the group also **finds a way to get the materials**, through a funding plan with the parents' council, donations and a school sale.
 
 **Why it matters:** the potato is one of the world's most important food crops and a traditional staple in Poland. The students check the exact facts and sources in `research-guide.md` (A-10). Growing it teaches food security, sustainability and the scientific method in a way children can see and touch.
 
@@ -257,6 +257,8 @@ The project's response is a series of workshops from December to June for **two 
 **Budget cap: 450 PLN** (REQ-NF-07). If the micro:bit cannot be borrowed (+100–130), a funding top-up or BR-14 step 4 is needed.
 
 ### 8.2 Funding plan (in order)
+
+> The detailed propositions, the school rules to check, the recommended timeline and the money log are in **`funding-propositions.md`**. That document satisfies the funding-plan deliverable of REQ-F-36 once the supervising teacher approves it. **Two compliance points to clear with the headteacher before any sale:** whether selling to parents or staff counts as a public collection, and whether the new school food regulation (in force from 1 Sep 2026) applies to a one-off bake sale. To be safe, the bake sale uses no-added-sugar recipes.
 
 | # | Source | What we ask for | Owner | Ask by | Decision needed by | Notes |
 |---|---|---|---|---|---|---|

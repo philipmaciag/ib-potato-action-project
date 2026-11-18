@@ -10,6 +10,7 @@ An IB student group teaches two MYP 1–2 classes how potatoes are planted, grow
 | [action-architecture.md](action-architecture.md) | Components, robot design, roles (RACI), timeline Dec 2026 – Jun 2027, failure handling |
 | [goals.md](goals.md) | Aim, SMART objectives, Service as Action learning outcomes, global contexts, SDGs |
 | [workshop-plan.md](workshop-plan.md) | Six workshops, care routine, safety, quiz, handover and data sheets |
+| [funding-propositions.md](funding-propositions.md) | Budget, school fundraising rules to check, nine funding ideas (incl. organic bake sale), recommended plan, money log |
 | [research-guide.md](research-guide.md) | Research questions and sources for every topic in the Action Proposal, including funding |
 
 Word (.docx) versions of each document are in the [`docx/`](docx/) folder.

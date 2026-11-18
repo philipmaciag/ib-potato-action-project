@@ -218,6 +218,8 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `wor
 
 ## Topic 8 – Getting the money (shared, start in December)
 
+*The full funding plan, with nine propositions, is in `funding-propositions.md`. This topic covers the research behind it.*
+
 *From the AP actions: "Figure out a way to acquire the materials required for the workshops and the robot"*
 
 **Questions to answer**
