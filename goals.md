@@ -99,7 +99,7 @@ Each objective has a **target** and a **minimum**. The minimum is the lowest res
 | Session length | 110–130 min, ≥ 3 stations | same | Timings | Each session |
 | Average attendance | ≥ 80% | ≥ 65% | Registers | After W2 |
 | Children in a group and a pair | 100% | 100% | Group list | W1 |
-| Tubers chitted and labelled | 21 (6 × 3 + 3), by the IB group | 21 | Sprout logs (≥ 4 entries) | 1–5 Feb → W1 |
+| Tubers chitted and labelled | 21 (6 × 3 + 3), by the IB group | 21 | Sprout logs (≥ 4 entries) | 25–29 Jan → W1 |
 | Pots planted | 7 by 12 Mar | 7 | Planting record | W1 |
 | Pots with harvest > 0 g | 7 of 7 | 6 of 7 | Harvest table | W2 |
 | Total harvest | ≥ 2.1 kg (expected 2–3.5 kg) | all 7 pots weighed | Harvest table | W2 |

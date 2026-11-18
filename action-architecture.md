@@ -22,7 +22,7 @@
  INVESTIGATION (Nov–Jan, IB group only)   research (research-guide.md), quiz, robot design, FUNDING PLAN
           |
  PREPARATION (Dec–Feb, IB group only)     asks + school sale + crowdfunding (GF 15 Jan) → purchases
-                                          CHITTING 21 tubers (from 1–5 Feb), workshop plans, robot bench test (G1 26 Feb)
+                                          CHITTING 21 tubers (from 25–29 Jan), workshop plans, robot bench test (G1 26 Feb)
           |
   +-------+-------------------------+------------------------------+
   |                                 |                              |
@@ -147,7 +147,7 @@ R = Responsible, A = Accountable (one per row), C = Consulted, I = Informed.
 
 Both workshops are **120 min** double lessons. Each runs **for Class A and for Class B in the same week** where possible (joint only in a large room, OQ-17). At the pot row, **1 group at a time** (REQ-NF-04). Each IB member runs one station. The group reflection is due within 3 school days of each run.
 
-**December–February: IB-group-only time.** No sessions with children. This time covers research (`research-guide.md`), funding (GF 15 Jan), **chitting the 21 labelled tubers from 1–5 Feb** with a weekly sprout log, the robot build and bench test (G1 26 Feb), workshop plans, logbooks, and group lists agreed with the class teachers.
+**December–February: IB-group-only time.** No sessions with children. This time covers research (`research-guide.md`), funding (GF 15 Jan), **chitting the 21 labelled tubers from 25–29 Jan** with a weekly sprout log, the robot build and bench test (G1 26 Feb), workshop plans, logbooks, and group lists agreed with the class teachers.
 
 ### 4.1 Workshops (2 per class = 4 sessions)
 
@@ -189,7 +189,7 @@ Both workshops are **120 min** double lessons. Each runs **for Class A and for C
 | Monday heights on the wall progress chart | every Monday from emergence | Data lead + pair on duty | Chart photo |
 | Funding tracker update | weekly in Nov–Jan, then monthly | Data & funding lead | Tracker |
 | Thank-you notes | within 10 school days of each donation | Data & funding lead | Sent-notes log |
-| Chitting + sprout log | weekly, 1–5 Feb → W1 | Growing & care lead | Sprout log in 7 logbooks |
+| Chitting + sprout log | weekly, 25–29 Jan → W1 | Growing & care lead | Sprout log in 7 logbooks |
 | Group reflection | ≤ 3 school days after each session run, plus monthly in Dec, Jan, Feb, Apr, May | Whole group | Reflection |
 
 ---
@@ -201,7 +201,7 @@ Both workshops are **120 min** double lessons. Each runs **for Class A and for C
 | **Nov 2026** | Requirements. Research plan. **Budget + funding plan.** Quiz pilot. Check winter-holiday dates. **Book 4 double-lesson slots.** Draft request letters. | — | — |
 | **Dec 2026** *(IB only)* | **By 4 Dec:** funding plan approved; letters to the parents' council and IT; **headteacher permission request**. **By 11 Dec:** garden centre / seed supplier ask. **School sale** after permission. **zrzutka.pl** launched by an adult by 14 Dec if needed. Research. Robot design. **Order parts by 8 Jan.** | — | **G0:** plan, budget, funding plan and slot calendar approved **by 4 Dec** |
 | **Jan 2027** *(IB only)* | micro:bit loan (8 Jan). Parts (15 Jan). **Funding gate on 15 Jan.** Build the robot and test it on a test pot. **Seed tubers by 29 Jan.** Logbooks printed. Thank-you notes. | — | **GF: funding ≥ planned spend by 15 Jan** (or BR-14) |
-| **Feb 2027** *(IB only)* | **Chit 21 labelled tubers from 1–5 Feb** (3 per group + 3 for R; light vs dark demo tubers). Weekly sprout log. 7-day bench test. Buy or borrow pots, soil, 2 LED bars and timer. Mix soil. Wall and socket approved (12 Feb). Electrical inspection. Group and pair lists agreed (26 Feb). W1 plan approved. "Być jak Ignacy" registration (optional). | — | **G1: robot "working" by 26 Feb** (or BR-03). Lights working (DEP-12). |
+| **Late Jan – Feb 2027** *(IB only)* | **Chit 21 labelled tubers from 25–29 Jan** (winter break 1–14 Feb) (3 per group + 3 for R; light vs dark demo tubers). Weekly sprout log. 7-day bench test. Buy or borrow pots, soil, 2 LED bars and timer. Mix soil. Wall and socket approved (12 Feb). Electrical inspection. Group and pair lists agreed (26 Feb). W1 plan approved. "Być jak Ignacy" registration (optional). | — | **G1: robot "working" by 26 Feb** (or BR-03). Lights working (DEP-12). |
 | **Mar 2027** | **Run W1** (both classes). Row set up. R planted and calibrated the same day. Light and temperature logs. Weekly IB checks start. Bottle filled before Easter (about 25–30 Mar). | **W1-A / W1-B "Theory and planting day"** (1–12 Mar, 2 h). Pairs start care visits. | **G2: 7 pots planted by 12 Mar** (by 19 Mar at the latest, BR-07) |
 | **Apr 2027** | Daily robot check. Weekly data and IB checks. Stage → leaf growth. **Supervised earthing up** in care visits. **Monday heights on the wall chart.** Specialist interview recorded (stretch). | Pair care visits + earthing up (no workshop) | — |
 | **May 2027** | Stage → flowering. Earthing up 2–3. Wall chart. Bridging-visit plan for 27–30 May. Interview by 31 May (stretch). **Watering stop by 28 May at the latest.** "Być jak Ignacy" documentation in before the 7 May evaluation closes (optional). W2 plan approved. | Pair care visits (critical stage), no workshop | Interview (stretch) |
@@ -210,9 +210,9 @@ Both workshops are **120 min** double lessons. Each runs **for Class A and for C
 **Critical paths:**
 - (1) **Funding (asks in Dec → GF 15 Jan) → purchases (lights, soil, parts) → G1 / G2**
 - (2) **Parts (8 Jan) → bench test → G1 26 Feb → planting**
-- (3) **Seed tubers (29 Jan) → IB chitting (from 1–5 Feb, 4–6 weeks) → W1 planting by 12 Mar**
+- (3) **Seed tubers (by 22 Jan) → IB chitting (from 25–29 Jan, 4–6 weeks) → W1 planting by 12 Mar**
 
-If the winter holidays overlap with early February, **chitting still starts 1–5 Feb** (it needs no class time; one IB member or the teacher sets it up). If the holidays fall in late February, the bench test runs during the holiday with the teacher's agreement, or G1 moves to the last school day before the holiday (OQ-08).
+**Confirmed for Warsaw (Mazowieckie): the winter break is 1–14 Feb 2027.** That's why chitting starts on 25–29 Jan, in the last school week before the break. Chitting needs no care beyond a cool, bright windowsill, so the tubers can stay at school over the break, or one IB member can take the egg boxes home. Robot work during the break is done at home if possible. After the break there are two school weeks (15–26 Feb) before the bench-test deadline G1 on 26 Feb.
 
 ---
 
@@ -281,7 +281,7 @@ If the winter holidays overlap with early February, **chitting still starts 1–
 | REQ-F-01…03 | C-01 | W1, W2 × 2 classes (4 sessions) | Registers, timings, 2 approved plans |
 | REQ-F-04, F-05 | C-05 | Start of W1; W2 | Coded sheets |
 | REQ-F-06 | C-01, C-02 | Feb (IB chitting) → W1 Part 1 | Light vs dark demo tubers, photos |
-| REQ-F-07 | C-02, C-09 | 1–5 Feb → W1 (IB group) | 21 labelled tubers, sprout logs in 7 logbooks |
+| REQ-F-07 | C-02, C-09 | 25–29 Jan → W1 (IB group) | 21 labelled tubers, sprout logs in 7 logbooks |
 | REQ-F-08 | C-01, C-05, C-09 | All sessions | Feedback, change log |
 | REQ-F-09, F-10 | C-02 | W1; tubers by 29 Jan | Planting record, row photo, receipt |
 | REQ-F-11 | C-02, C-09 | Mar–Jun | Visit logs per pot |

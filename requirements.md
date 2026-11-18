@@ -116,7 +116,7 @@ The project's response is a series of workshops from December to June for **two 
 | REQ-F-04 *(revised)* | Must | **8-question quiz** (max 8). **Pre** at the **start of W1, before any teaching**. **Post** in **W2**. Identical items, personal codes. | Matched-pairs table per class and pooled (REQ-NF-11) |
 | REQ-F-05 *(revised)* | Should | Pre-survey (start of W1) and post-survey (W2), ≤ 5 questions each, 1–5 smiley scale | Both collected. Means per question per class. |
 | REQ-F-06 *(revised: was sprouting experiment)* | Should | **Chitting demonstration** in W1 Part 1 ("inside a potato": tuber, eyes, chitting). The IB group shows tubers it chitted in **light vs dark** (≥ 2 tubers per condition, chitted from early February), plus 1 un-chitted tuber, so the children can see the difference. | Demo tubers and photos of both conditions in the W1 plan |
-| REQ-F-07 *(revised: chitting owner = IB group)* | Must | **Chitting by the IB group, starting 1–5 Feb 2027**: **21 certified seed tubers** (40–60 g), 3 per group, **labelled A1–A3 / B1–B3**, plus 3 labelled R. They sit in egg boxes in a light, cool place (about 10–15 °C) for 4–6 weeks until W1. The IB group writes a **weekly sprout log** (number of sprouts, longest sprout in mm) in each pot logbook, with **≥ 4 weekly entries** before W1. *(Children no longer chit in class.)* | 21 labelled tubers. ≥ 4 sprout-log entries in 7 of 7 logbooks by W1. |
+| REQ-F-07 *(revised: chitting owner = IB group)* | Must | **Chitting by the IB group, starting 25–29 Jan 2027 (the last school week before the Mazowieckie winter break)**: **21 certified seed tubers** (40–60 g), 3 per group, **labelled A1–A3 / B1–B3**, plus 3 labelled R. They sit in egg boxes in a light, cool place (about 10–15 °C) for 4–6 weeks until W1. The IB group writes a **weekly sprout log** (number of sprouts, longest sprout in mm) in each pot logbook, with **≥ 4 weekly entries** before W1. *(Children no longer chit in class.)* | 21 labelled tubers. ≥ 4 sprout-log entries in 7 of 7 logbooks by W1. |
 | REQ-F-08 *(revised)* | Must | **Two-way learning**: every workshop session ends with 5 min of feedback, and children's logbook notes count as feedback too. **≥ 2 documented changes** come from children's feedback, questions or logbook notes. | Feedback in 4 of 4 sessions. Change log ≥ 2. |
 
 ### 4.2 Indoor Growing System
@@ -225,7 +225,7 @@ The project's response is a series of workshops from December to June for **two 
 | ID | Constraint |
 |----|-----------|
 | CON-01 | **Indoor conditions:** short daylight in winter means LED lights are needed. Heating, radiators and sunny windows can push temperature above 25 °C. 15–20 °C is ideal. |
-| CON-02 | **School calendar:** Christmas break. **Winter holidays (2 weeks between mid-January and the end of February, depending on the voivodeship).** Easter (about 25–30 Mar 2027). 1 and 3 May. Corpus Christi (27 May 2027). Last school day 25 June 2027. **Two classes have separate timetables.** |
+| CON-02 | **School calendar 2026/27 (Mazowieckie, confirmed):** Christmas break 23–31 Dec 2026; **winter break 1–14 Feb 2027**; spring (Easter) break 25–30 Mar 2027; 1 and 3 May; Corpus Christi Thu 27 May 2027 (often a long weekend to 30 May); last school day 25 Jun 2027. Source: MEN school-year calendar 2026/27. |
 | CON-03 | **Crop biology:** very early varieties need about 10–12 weeks (indoors, allow about 14) from planting to an early harvest. Chitting takes 4–6 weeks. Plants grow to about 80–100 cm including the pot, with a 40–50 cm leaf spread. The main causes of failure are too little light, overwatering, and drying out during tuber formation. |
 | CON-04 *(revised)* | **Budget:** ≤ 450 PLN (§8.1). |
 | CON-05 *(revised)* | **Space:** a classroom of about 15 m². **One wall section ≥ 2.1 m long** with ≥ 80 cm free in front of it, ≥ 1 m from radiators, and a wall socket for the lights. Water from a tap nearby (about 150–175 L over the season). |
@@ -354,9 +354,9 @@ The funding tracker (one sheet) lists, per source: requested, promised, received
 - **OQ-03:** Who is the specialist?
 - **OQ-04:** May the harvest go home?
 - **OQ-05:** Is the SA deadline earlier than 25 June?
-- **OQ-08:** What are the voivodeship's winter-holiday dates in 2027? They affect **the chitting start (1–5 Feb)**, GF and G1 (bench test). They no longer affect any workshop.
+- **OQ-08:** ~~Winter-holiday dates~~ **Closed:** Mazowieckie winter break is 1–14 Feb 2027 (MEN calendar). Chitting moved to 25–29 Jan; GF (15 Jan) unaffected; G1 (26 Feb) leaves two school weeks after the break.
 - **OQ-09:** May the mains lights run unattended overnight and at weekends on the timer?
-- **OQ-10:** Is the school open on 28 May 2027 for a bridging visit?
+- **OQ-10:** Is the school open on Fri 28 May 2027 (the day after Corpus Christi, often a day off) for a bridging visit? If not, the bridging visit moves to Wed 26 May and pots are watered well before the long weekend.
 - **OQ-12 *(new)*:** **Exactly how many children are in Class A and in Class B?** This sets the group sizes, the number of pairs and the attendance base.
 - **OQ-13 *(new)*:** **Can the two classes come to the pots in turns?** In which room are the pots, and how does the other class get access for its 2–3 weekly care visits and for W1 and W2?
 - **OQ-14 *(new)*:** **Which wall, and which sockets?** We need its length (≥ 2.1 m), its distance to radiators and windows, the socket position (≥ 1 m from the water or above it), and whether a low bench or shelf is available or the floor is used.

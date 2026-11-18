@@ -38,7 +38,7 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `res
 - **Per class:** each workshop runs **once per class**, so there are **4 two-hour sessions** for the IB group, 8 hours in total. Each class's teacher only needs to give up **2 double lessons**. If a large room such as the hall or library is free, both classes can join one session. In that case each station needs 2 leaders, and the pot station runs as a queue.
 - **The IB group's preparation (no children involved):**
   - **December–February:** research, funding (secured by 15 January) and the robot build (bench test passed by 26 February).
-  - **Chitting, 1–5 February:** **21 certified seed potatoes**, 3 per group labelled A1–A3 and B1–B3, plus 3 for pot R.
+  - **Chitting, 25–29 January:** **21 certified seed potatoes**, 3 per group labelled A1–A3 and B1–B3, plus 3 for pot R.
 - **Between W1 and W2:**
   - **Care visits:** pairs from each group visit their pot 2–3 times a week for 5–10 minutes (section 3).
   - **Earthing up:** in April and May, an IB leader joins the care visits to supervise it.
@@ -209,7 +209,14 @@ Related documents: `requirements.md`, `action-architecture.md`, `goals.md`, `res
 | Flowering and potatoes forming | May | about 0.5–0.75 L | Every 2 days |
 | Leaves turning yellow | Late May | Less, then stop | Stop when leaves yellow, and by 28 May at the latest |
 
-**Holidays and long weekends**
+**Holidays and long weekends** (Warsaw, 2026/27 school year)
+
+| Break | Dates | What to do |
+|---|---|---|
+| Spring (Easter) break | 25–30 Mar 2027 | Plants are small and need little water. Water well on Wed 24 Mar |
+| May long weekend | 1–3 May 2027 | Water well on Fri 30 Apr |
+| Corpus Christi | Thu 27 May 2027 (often off until Sun 30 May) | Water well on Wed 26 May. A bridging visit on Fri 28 May if the school is open |
+
 - Each group waters its pot well on the last school day before the break.
 - The robot covers pot R. For breaks longer than 4 days, an IB leader or the teacher visits once and records what they did in the logbooks.
 
